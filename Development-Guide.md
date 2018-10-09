@@ -18,7 +18,7 @@ Procedure:
 * fork our project and create a new branch
 * clone it and check this branch out
 * apply your desired changes / extensions
-* run `composer run-script codeCheck` and `composer run-script codeFix" to identify / fix source code issues
+* run `composer run-script codeCheck` and `composer run-script codeFix` to identify / fix source code issues
 * commit and push it to remote
 * open a pull request (PR) - check results of Travis CI. There are possibly Code issues you can correct.
 
