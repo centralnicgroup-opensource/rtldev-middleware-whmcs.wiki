@@ -1,7 +1,7 @@
 If you have questions concerning our WHMCS Registrar Module, feel free to get in touch with us through:
 
 * [Slack](https://hexonet-sdk.slack.com/messages/CD9AVRQ6N)
-* [Stack Overflow](https://stackoverflow.com/questions/tagged/ispapi_whmcs)
+* [Stack Overflow](https://stackoverflow.com/questions/tagged/whmcs-ispapi-registrar)
 * The listed developers in the project [README](https://github.com/hexonet/whmcs-ispapi-registrar/blob/master/README.md#authors)
 * our Support, [see](https://hexonet.support)
 
