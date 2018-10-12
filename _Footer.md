@@ -1,8 +1,8 @@
-The Module's wiki and [README](https://github.com/hexonet/whmcs-ispapi-registrar/#readme) document contain a
+The Module's wiki and [README](../README.md) document contain a
 lot of information, please take your time and read these instructions carefully.
 
-We provide [detailed changes for each release](https://github.com/hexonet/whmcs-ispapi-registrar/releases).
-Be sure to read the [CONTRIBUTING](https://github.com/hexonet/whmcs-ispapi-registrar/blob/master/CONTRIBUTING.md)
+We provide [detailed changes for each release](../releases).
+Be sure to read the [CONTRIBUTING](../CONTRIBUTING.md)
 guidelines before reporting a new issue or opening a pull request (PR).
 
-If you have any questions about the usage or want to share something, see [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Contact-Us) how to get in contact with us.
+If you have any questions about the usage or want to share something, see [here](wiki/Contact-Us) how to get in contact with us.
