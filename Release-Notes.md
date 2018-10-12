@@ -1,3 +1,3 @@
-Have an eye on [this](https://github.com/hexonet/ispapi_whmcs/releases) page or the auto-generated [changelog](https://github.com/hexonet/ispapi_whmcs/blob/master/HISTORY.md).
+Have an eye on [this](https://github.com/hexonet/whmcs-ispapi-registrar/releases) page or the auto-generated [changelog](https://github.com/hexonet/whmcs-ispapi-registrar/blob/master/HISTORY.md).
 
-NOTE: We introduced sematic-release starting with v1.0.63. This is why older Release Versions do not appear in the [current changelog](HISTORY.md). But these versions appear in the [release overview](https://github.com/hexonet/ispapi_whmcs/releases) and in the [old changelog](HISTORY.old).
+NOTE: We introduced sematic-release starting with v1.0.63. This is why older Release Versions do not appear in the [current changelog](HISTORY.md). But these versions appear in the [release overview](https://github.com/hexonet/whmcs-ispapi-registrar/releases) and in the [old changelog](HISTORY.old).
