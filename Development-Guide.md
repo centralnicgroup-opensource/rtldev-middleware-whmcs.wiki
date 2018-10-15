@@ -4,6 +4,7 @@ Please read our [Contributing guide lines](../blob/master/CONTRIBUTING.md) first
 
 * Installed php on OS-side.
 * Installed [composer](https://getcomposer.org/download/).
+* Run `composer install` to load all required development dependencies
 
 For the latest WHMCS minimum system requirements, please refer to
 [https://docs.whmcs.com/System_Requirements](https://docs.whmcs.com/System_Requirements)
@@ -19,7 +20,7 @@ Procedure:
 * clone it and check this branch out
 * apply your desired changes / extensions
 * run `composer run-script codeCheck` and `composer run-script codeFix` to identify / fix source code issues
-* commit and push it to remote
+* commit and push it to remote. Please use these [commit guidelines](https://github.com/angular/angular.js/blob/master/DEVELOPERS.md#-git-commit-guidelines).
 * open a pull request (PR) - check results of Travis CI. There are possibly Code issues you can correct.
 
 **We care then about the rest.** - no need to worry about things like building current release and versioning.
