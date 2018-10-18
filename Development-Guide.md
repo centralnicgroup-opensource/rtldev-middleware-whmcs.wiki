@@ -20,7 +20,7 @@ Procedure:
 * clone it and check this branch out
 * apply your desired changes / extensions
 * run `composer run-script codeCheck` and `composer run-script codeFix` to identify / fix source code issues
-* commit and push it to remote. Please use these [commit guidelines](https://github.com/angular/angular.js/blob/master/DEVELOPERS.md#-git-commit-guidelines).
+* commit and push it to remote. Please use these [commit guidelines](https://github.com/angular/angular.js/blob/master/DEVELOPERS.md#-git-commit-guidelines). We suggest to use [commitizen](https://github.com/commitizen/cz-cli/blob/master/README.md).
 * open a pull request (PR) - check results of Travis CI. There are possibly Code issues you can correct.
 
 **We care then about the rest.** - no need to worry about things like building current release and versioning.
