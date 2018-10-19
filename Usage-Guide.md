@@ -1,1 +1,1 @@
-All you need can be found in our [README.md](../blob/master/README.md).
+All you need can be found in our [README.md](https://github.com/hexonet/whmcs-ispapi-registrar/blob/master/README.md).
