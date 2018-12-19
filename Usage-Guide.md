@@ -186,7 +186,7 @@ In order to support IDN domains, it is required to activate ‘Allow IDN Domains
 
 The registrar module fully supports the WHOIS Privacy service WHOISTRUSTEE.com:
 
-IMAGE
+![whois_privacy_page](https://www.hexonet.net/files/whmcs/registrar/whois_privacy_page.png)
 
 Support for WHOIS Privacy (aka ID Protection in WHMCS) been integrated into two ways:
 
@@ -204,13 +204,13 @@ The registrar module registers a new client area function, which will only be vi
 
 In the `Management Tools` section of a domain that got ID Protection enabled, there's a new item called `WHOIS Privacy`.
 
-IMAGE
+![whois_privacy_management](https://www.hexonet.net/files/whmcs/registrar/whois_privacy_management.png)
 
 Using that new function, a client can verify the current protection status, and enable or disable it automatically.
 
 The new WHOIS Privacy page looks as follows (protection is enabled in the example):
 
-IMAGE
+![ca_whois_privacy](https://www.hexonet.net/files/whmcs/registrar/ca_registrant_whois_privacy.png)
 
 
 ## Special features
@@ -219,7 +219,7 @@ IMAGE
 
 The new WHOIS Privacy page for .CA domain names looks as follows (protection is enabled in example):
 
-IMAGE
+![ca_whois_privacy](https://www.hexonet.net/files/whmcs/registrar/ca_registrant_whois_privacy.png)
 
 ### .CA Change of Registrant
 
@@ -311,8 +311,8 @@ and activate the **DNSSEC** checkbox.
 In the domain details, a new “DNSSEC Management” section will be displayed.
 This feature allows your customers to add DS and KEY records and set the maxSigLife.
 
+![dnssec](https://www.hexonet.net/files/whmcs/registrar/dnssec_management_support.png)
 
-IMAGE
 
 ## Ispapi Domain Import Addon
 
@@ -321,7 +321,7 @@ This package includes a domain importer addon. You can use it to automatically i
 To activate it, go in `Setup > Addon Modules` and activate the **Ispapi Domain Import**. 
 Once done, you will find a new menu item called Ispapi Domain Import under `Addon`
 
-IMAGE
+![import_addon](https://www.hexonet.net/files/whmcs/registrar/ispapi_domain_import_addon.png)
 
 Just enter the list of domains into the **Domains** field, or pull the list from your account, select a payment gateway, a default currency for new client accounts, and press **Import Domains**.
 
