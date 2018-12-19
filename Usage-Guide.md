@@ -210,7 +210,7 @@ Using that new function, a client can verify the current protection status, and 
 
 The new WHOIS Privacy page looks as follows (protection is enabled in the example):
 
-![ca_whois_privacy](https://www.hexonet.net/files/whmcs/registrar/ca_registrant_whois_privacy.png)
+![whois_privacy_page](https://www.hexonet.net/files/whmcs/registrar/whois_privacy_page.png)
 
 
 ## Special features
