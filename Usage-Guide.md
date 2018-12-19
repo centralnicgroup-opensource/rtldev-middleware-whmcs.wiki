@@ -25,7 +25,7 @@ If you want to use the “TestMode”, you have to create your OTE account here:
 
 IMAGE
 
-> **Make sure that the account you are using is set to renewal mode AUTOEXPIRE in your Control Panel, otherwise domains might be renewed without being paid for by the customer**
+> **Make sure that the account you are using is set to renewal mode AUTOEXPIRE in your Control Panel, otherwise, domains might be renewed without being paid for by the customer**
 
 ## Nameservers
 
@@ -59,7 +59,7 @@ IMAGE
 
 The registration of some extensions requires sometimes additional domain fields. (e.g. Legal Type and CIRA Agreement for .CA domain)
 
-In order to provide this additional fields on the registration page and map them with our module you have to extend the **$additionaldomainfields** array.
+In order to provide this additional fields on the registration page and map them with our module, you have to extend the **$additionaldomainfields** array.
 
 > Prior to WHMCS 7.0, this file was located at /includes/additionaldomainfields.php
 
@@ -136,7 +136,7 @@ For .it:
 
 ## HEXONET as Lookup Provider
 
-The HEXONET lookup provider yields high performance availability checks of the domains using our fast API. For the domains that are not supported by HEXONET, the lookup fallbacks to WHOIS. In order to utilize this feature, you just have to choose “HEXONET” (The one with the logo HEXONET ISPAPI) in the lookup provider suggestions.
+The HEXONET lookup provider yields high-performance availability checks of the domains using our fast API. For the domains that are not supported by HEXONET, the lookup fallbacks to WHOIS. In order to utilize this feature, you just have to choose “HEXONET” (The one with the logo HEXONET ISPAPI) in the lookup provider suggestions.
 
 ( `Setup > Products/Services > Domain Pricing` )
 
@@ -150,13 +150,13 @@ IMAGE
 
 The Suggestion Engine provides fast domain suggestions based on the searched domain or keyword.
 
-HEXONET is now providing Aftermarket and Registry premium domains support. (Without having to install our ISPAPI High Performance DomainChecker Module)
+HEXONET is now providing Aftermarket and Registry premium domains support. (Without having to install our ISPAPI High-Performance DomainChecker Module)
 
 In order to see premium domains suggestions in the search results, configure the “Premium Domains” section in WHMCS.
 
 IMAGE
 
-In order to configure your price markups for premium domains you can use the “Configure” button.
+In order to configure your price markups for premium domains, you can use the “Configure” button.
 
 IMAGE
 
@@ -166,7 +166,7 @@ IMAGE
 
 ## UTF-8 Support
 
-For **WHMCS < 5**, if the system charset for WHMCS is set to utf8, the ISPAPI module will enable some workarounds to support UTF-8 for domain registrations, transfers and contact updates.
+For **WHMCS < 5**, if the system charset for WHMCS is set to utf8, the ISPAPI module will enable some workarounds to support UTF-8 for domain registrations, transfers, and contact updates.
 
 For **WHMCS >= 5**, it uses the original unmodified parameters as provided by the system.
 
@@ -178,7 +178,7 @@ For registries that don't support umlauts, some characters will be mapped automa
 
 ## IDN Support
 
-In order to support IDN domains it is required to activate ‘Allow IDN Domains’ option in the WHMCS Admin area under:
+In order to support IDN domains, it is required to activate ‘Allow IDN Domains’ option in the WHMCS Admin area under:
 
 `Setup > General Settings > Domains > Allow IDN Domains`
 
@@ -188,19 +188,19 @@ The registrar module fully supports the WHOIS Privacy service WHOISTRUSTEE.com:
 
 IMAGE
 
-Support for WHOIS Privacy (aka ID Protection in WHMCS) been integrated in two ways:
+Support for WHOIS Privacy (aka ID Protection in WHMCS) been integrated into two ways:
 
 **Support for the new WHMCS 'toggle ID protection' functionality**
 
 Whenever the ID protection flag gets enabled or disabled in the WHMCS Admin area, the module synchronizes the new protection status to the domain.
 
-This functionality is compatible to the WHMCS API “domaintoggleidprotect” call.
+This functionality is compatible with the WHMCS API “domaintoggleidprotect” call.
 
 > If the ID Protection flag gets disabled in the Admin area, clients will not be able to re-enable WHOIS Privacy themselves, but it can only be re-enabled by an admin!
 
 ### Client area WHOIS Privacy management
 
-The registrar module registers a new client area function, which will only be visible when using a template thats compatible to the new WHMCS 5 default one.
+The registrar module registers a new client area function, which will only be visible when using a template that's compatible with the new WHMCS 5 default one.
 
 In the `Management Tools` section of a domain that got ID Protection enabled, there's a new item called `WHOIS Privacy`.
 
@@ -208,7 +208,7 @@ IMAGE
 
 Using that new function, a client can verify the current protection status, and enable or disable it automatically.
 
-The new WHOIS Privacy page looks as follows (protection is enabled in example):
+The new WHOIS Privacy page looks as follows (protection is enabled in the example):
 
 IMAGE
 
@@ -235,11 +235,11 @@ The change of Registrant of these TLDs requires a special procedure called TRADE
 
 Our registrar module is now supporting .SWISS registrations. (This function requires WHMCS 6.x)
 
-.SWISS domain names are different and cannot be registered with the normal AddDomain command. 
+.SWISS domain names are different and cannot be registered with the normal **AddDomain** command. 
 
-In order to apply for a .SWISS domain name it is always required to request a domain application with the AddDomainApplication command and to provide the class 'GOLIVE'.
+In order to apply for a .SWISS domain name it is always required to request a domain application with the **AddDomainApplication** command and to provide the class 'GOLIVE'.
 
-Moreover .SWISS registrations require 2 additional domain fields. Please add the following code at the end of the /resources/domains/additionalfields.php file:
+Moreover .SWISS registrations require 2 additional domain fields. Please add the following code at the end of the **/resources/domains/additionalfields.php** file:
 
 	## .SWISS DOMAIN REQUIREMENTS ##
 	$additionaldomainfields[".swiss"] = array();
@@ -265,10 +265,10 @@ This function uses HOOKS and in order to activate these hooks you have to go to:
 
  *  Customer register a .SWISS domain (like he will register a normal domain)
  *  Once the invoice paid, the domain application will be sent
- *  The domain will be set to PENDING until the application process has been completed
+ *  The domain will be set to **PENDING** until the application process has been completed
  *  A cron job is checking the application status once a day
-       - If the application is successful the domain will be set to ACTIVE and the customer will be able to manage it.
-       - If the application is failed, the domain will be set to CANCELLED and you will have to refund the customer manually.
+       - If the application is **successful** the domain will be set to **ACTIVE** and the customer will be able to manage it.
+       - If the application is **failed**, the domain will be set to **CANCELLED** and you will have to **refund the customer manually**.
 
 In order to work automatically the WHMCS Cron job has to be configured properly. Please have a look at this page: http://docs.whmcs.com/Crons
 
@@ -276,24 +276,64 @@ Further information regarding .SWISS is available in our wiki: https://wiki.hexo
 
 ### SRV Records support
 
-WHMCS doesn't allow SRV records. Our module makes it possible !
+WHMCS doesn't allow SRV records. Our module makes it possible!
 
-In order to activate that your have to update the clientareadomaindns.tpl file in your template directory.
+In order to activate that you have to update the clientareadomaindns.tpl file in your template directory.
 
 In this file you will find 2 <select> tags. In the first you will have to add the following code:
 
-> <option value="SRV"{if $dnsrecord.type eq "SRV"} selected="selected"{/if} >SRV</option>
+` <option value="SRV"{if $dnsrecord.type eq "SRV"} selected="selected"{/if} >SRV</option>`
 
 In the second you should add:
 
-> <option value="SRV">SRV</option>
+` <option value="SRV">SRV</option>`
 
-Between the 2 tags  there is an if statement, here you have to replace 
+Between the 2 tags, there is an if statement, here you have to replace 
 
-> {if $dnsrecord.type eq "MX"}
+`{if $dnsrecord.type eq "MX"}`
 
 with 
 
+`{if $dnsrecord.type eq "MX" || $dnsrecord.type eq "SRV"}`
+
+Now you are ready to support SRV records ! 
+
+### DNSSEC Management support
+
+>** Please be advised that HEXONET’s nameserver cluster doesn't support DNSSEC yet, so you will need to setup your own DNSSEC enabled nameservers for now.**
+
+In order to activate this feature, within the WHMCS Admin area, go to
+
+`Setup > Products/Services > Domain Registrars > ISPAPI`
+
+and activate the **DNSSEC** checkbox.
+
+In the domain details, a new “DNSSEC Management” section will be displayed.
+This feature allows your customers to add DS and KEY records and set the maxSigLife.
+
+
+IMAGE
+
+## Ispapi Domain Import Addon
+
+This package includes a domain importer addon. You can use it to automatically import domain names from your HEXONET account into your WHMCS.
+
+To activate it, go in `Setup > Addon Modules` and activate the **Ispapi Domain Import**. 
+Once done, you will find a new menu item called Ispapi Domain Import under `Addon`
+
+IMAGE
+
+Just enter the list of domains into the **Domains** field, or pull the list from your account, select a payment gateway, a default currency for new client accounts, and press **Import Domains**.
+
+For each domain, the tool will create a new WHMCS client account using the selected currency and the registrant info, if there's no existing WHMCS client account using the same email address.
+
+Also, it will use the current renewal prices as the recurring amounts of imported domain names, using the respective client account currency.
+
+## Support
+
+If you cannot find what you need here, please visit our online wiki or contact our support and we will be happy to assist you.
+- **Wiki:** wiki.hexonet.net
+- **Technical Support:** https://hexonet.support or help@hexonet.support
 
 
 
