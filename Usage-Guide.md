@@ -23,7 +23,7 @@ Activate the new registrar ”**ISPAPI v1.x.x**”, and enter your HEXONET crede
 
 If you want to use the “TestMode”, you have to create your OTE account here: https://www.hexonet.net/signup-ote 
 
-IMAGE
+![configuration](https://www.hexonet.net/files/whmcs/registrar/configuration.png)
 
 > **Make sure that the account you are using is set to renewal mode AUTOEXPIRE in your Control Panel, otherwise, domains might be renewed without being paid for by the customer**
 
@@ -33,7 +33,7 @@ If you want to use DNS, URL or Email forwarding, domains must resolve to the ISP
 
 You might want to enter them in `Setup > General Settings > Domains` as **Default Nameservers** for your customers:
 
-IMAGE
+![nameservers](https://www.hexonet.net/files/whmcs/registrar/nameservers.png)
 
 You can also create your own nameserver hostnames and use them, as long as they are registered and resolve to the correct IP addresses. 
 
@@ -53,7 +53,7 @@ If you would like to keep your HEXONET WHMCS modules up to date, you should acti
 
 To activate it, go in `Setup > Staff Management > Administrator Roles` select your administrator role and activate the “Hexonet” widget.
 
-IMAGE
+![widget](https://www.hexonet.net/files/whmcs/registrar/widgetactivation.png)
 
 ## Additional domain fields
 
@@ -140,13 +140,13 @@ The HEXONET lookup provider yields high-performance availability checks of the d
 
 ( `Setup > Products/Services > Domain Pricing` )
 
-IMAGE
+![hexoet_as_lookup](https://www.hexonet.net/files/whmcs/registrar/hexonet_as_lookup_provider.png)
 
 > This new lookup feature requires at least WHMCS version 7.3
 
 Configure the lookup provider by activating the suggestion engine for accurate and efficient search results. 
 
-IMAGE
+![lookup](https://www.hexonet.net/files/whmcs/registrar/configure_lookup_provider.png)
 
 The Suggestion Engine provides fast domain suggestions based on the searched domain or keyword.
 
@@ -154,11 +154,11 @@ HEXONET is now providing Aftermarket and Registry premium domains support. (With
 
 In order to see premium domains suggestions in the search results, configure the “Premium Domains” section in WHMCS.
 
-![premium_conf](https://www.hexonet.net/files/whmcs/registrar/premium_domains_configuration.png)
+![premium_domains](https://www.hexonet.net/files/whmcs/registrar/premiu_domains.png)
 
 In order to configure your price markups for premium domains, you can use the “Configure” button.
 
-IMAGE
+![premium_conf](https://www.hexonet.net/files/whmcs/registrar/premium_domains_configuration.png)
 
 # Search example
 
