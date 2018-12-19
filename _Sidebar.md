@@ -2,7 +2,7 @@
 
 ## Registrar Module
 * [Development Guide](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Development-Guide)
-* [Usage Guide](https://github.com/hexonet/whmcs-ispapi-registrar/blob/master/README.md)
+* [Usage Guide](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Usage-Guide)
 * [Release Notes](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Release-Notes)
 
 ### Contact Us
