@@ -154,7 +154,7 @@ HEXONET is now providing Aftermarket and Registry premium domains support. (With
 
 In order to see premium domains suggestions in the search results, configure the “Premium Domains” section in WHMCS.
 
-IMAGE
+![premium_conf](https://www.hexonet.net/files/whmcs/registrar/premium_domains_configuration.png)
 
 In order to configure your price markups for premium domains, you can use the “Configure” button.
 
@@ -162,7 +162,7 @@ IMAGE
 
 # Search example
 
-IMAGE
+![search_example](https://www.hexonet.net/files/whmcs/registrar/search_example.png)
 
 ## UTF-8 Support
 
@@ -186,7 +186,7 @@ In order to support IDN domains, it is required to activate ‘Allow IDN Domains
 
 The registrar module fully supports the WHOIS Privacy service WHOISTRUSTEE.com:
 
-![whois_privacy_page](https://www.hexonet.net/files/whmcs/registrar/whois_privacy_page.png)
+![whoistrustee](https://www.hexonet.net/files/whmcs/registrar/whois_trustee.gif)
 
 Support for WHOIS Privacy (aka ID Protection in WHMCS) been integrated into two ways:
 
