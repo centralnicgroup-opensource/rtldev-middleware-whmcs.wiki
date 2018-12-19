@@ -67,10 +67,26 @@ In order to provide this additional fields on the registration page and map them
 
 Our module supports the following config fields: **Ispapi-Name**, **Ispapi-Options**, **Ispapi-Replacements**, **Ispapi-IgnoreForCountries**, and **Ispapi-Eval**.
 
-    • **Ispapi-Name** (string): Name of the parameter in Ispapi 
+    *  **Ispapi-Name** (string): Name of the parameter in Ispapi 
 
-    • **Ispapi-Options** (string): Comma-separated list of parameter values, the order must match the ones in **Options**. The mapping of values from **Options** to **Ispapi-Options** is stored in **Ispapi-Replacements**
+    *  **Ispapi-Options** (string): Comma-separated list of parameter values, the order must match the ones in **Options**. The mapping of values from **Options** to **Ispapi-Options** is stored in **Ispapi-Replacements**
 
-    • **Ispapi-Replacements** (array): If the parameter value is a valid key of this array, it gets replaced by the respective value. Indirect use via Ispapi-Options is preferred, direct use makes sense to map older values for backward compatibility.
+    *  **Ispapi-Replacements** (array): If the parameter value is a valid key of this array, it gets replaced by the respective value. Indirect use via Ispapi-Options is preferred, direct use makes sense to map older values for backward compatibility.
 
-    • **Ispapi-Eval** (string): PHP code to execute, the parameter value after all replacements is stored in $value 
+    *  **Ispapi-Eval** (string): PHP code to execute, the parameter value after all replacements is stored in $value 
+
+In our module, you will find a file named “additionaldomainfields_sample.php” containing a lot of preconfigured extensions running with our systems. (updated on a regular basis) This file will assist you configuring the WHMCS additional domain fields.
+
+Examples:
+
+> // Maps the "Application Purpose" value on the Ispapi parameter
+// "X-US-NEXUS-APPPURPOSE". 
+// e.g. for "Government purposes": X-US-NEXUS-APPPURPOSE=P5 
+$additionaldomainfields[".us"][] = array( 
+                "Name" => "Application Purpose", 
+                "Type" => "dropdown", 
+                "Ispapi-Name" => "X-US-NEXUS-APPPURPOSE", 
+                "Ispapi-Options" => ",P1,P2,P3,P4,P5", 
+                "Options" => ",P1 - Business use for profit,P2 - Non-profit business; club; association; religious organization; etc.,P3 - Personal Use,P4 - Educational purposes,P5 - Government purposes", 
+                "Default" => "", 
+                "Required" => true
