@@ -4,7 +4,7 @@ Copy all files from the install/ subdirectory to your WHMCS directory, while kee
 
 E.g.
 
-`install/modules/registrars/ispapi/ispapi.php`
+`registrars/ispapi/ispapi.php`
 `=> $YOUR_WHMCS_ROOT/modules/registrars/ispapi/ispapi.php`
 
 ## Update
