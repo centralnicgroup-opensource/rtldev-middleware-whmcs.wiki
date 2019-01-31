@@ -1,10 +1,10 @@
 ## Installation
 
-Copy all files from the install/ subdirectory to your WHMCS directory, while keeping the folder structure intact. 
+Copy all files from the install/ subdirectory to your Blesta directory, while keeping the folder structure intact. 
 
 E.g.
 
-`registrars/ispapi/ispapi.php`
+`install/modules/registrars/ispapi/ispapi.php`
 `=> $YOUR_WHMCS_ROOT/modules/registrars/ispapi/ispapi.php`
 
 ## Update
