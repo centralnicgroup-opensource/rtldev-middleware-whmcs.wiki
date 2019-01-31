@@ -53,7 +53,7 @@ http://docs.whmcs.com/Domains_Tab#Domain_Sync_Enabled
 
 If you would like to keep your HEXONET WHMCS modules up to date, you should activate the “Hexonet” widget which will display a message with a download link as soon as a new version is available.
 
-To activate it, go in `Setup > Staff Management > Administrator Roles` select your administrator role and activate the “Hexonet” widget.
+To activate it, go in `Setup > Staff Management > Administrator Roles` and click on edit icon of your administrator role and activate “Hexonet Modules” under Widgets.
 
 ![widget](https://www.hexonet.net/files/whmcs/registrar/widgetactivation.png)
 
