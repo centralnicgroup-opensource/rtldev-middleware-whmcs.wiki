@@ -39,6 +39,8 @@ You can also create your own nameserver hostnames and use them, as long as they 
 
 ## Cronjob configuration
 
+Note: When installing WHMCS 7.6 and above, it is already enabled by default.
+
 In order to have your WHMCS always synchronized with our systems, you should make sure to run the WHMCS Domain Sync at least once per day: 
 
 `php -q $YOUR_WHMCS_ROOT/crons/domainsync.php`
