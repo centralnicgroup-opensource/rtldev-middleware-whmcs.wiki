@@ -318,18 +318,8 @@ This feature allows your customers to add DS and KEY records and set the maxSigL
 
 ## Ispapi Domain Import Addon
 
-This package includes a domain importer addon. You can use it to automatically import domain names from your HEXONET account into your WHMCS.
-
-To activate it, go in `Setup > Addon Modules` and activate the **Ispapi Domain Import**. 
-Once done, you will find a new menu item called Ispapi Domain Import under `Addon`
-
-![import_addon](https://www.hexonet.net/files/whmcs/registrar/ispapi_domain_import_addon.png)
-
-Just enter the list of domains into the **Domains** field, or pull the list from your account, select a payment gateway, a default currency for new client accounts, and press **Import Domains**.
-
-For each domain, the tool will create a new WHMCS client account using the selected currency and the registrant info, if there's no existing WHMCS client account using the same email address.
-
-Also, it will use the current renewal prices as the recurring amounts of imported domain names, using the respective client account currency.
+This module is no longer included in our registrar module.
+We have separated it as standalone add-on module which is available [here](https://github.com/hexonet/whmcs-ispapi-domainimport/).
 
 ## Support
 
