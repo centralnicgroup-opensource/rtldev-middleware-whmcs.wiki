@@ -55,7 +55,7 @@ If you would like to keep your HEXONET WHMCS modules up to date, you should acti
 
 To activate it, go in `Setup > Staff Management > Administrator Roles` and click on edit icon of your administrator role and activate “Hexonet Modules” under Widgets.
 
-![widget](https://www.hexonet.net/files/whmcs/registrar/widgetactivation.png)
+![widgetmodules](https://www.hexonet.net/files/whmcs/registrar/widgetmodules.png)
 
 ## Additional domain fields
 
