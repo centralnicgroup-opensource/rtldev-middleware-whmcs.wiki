@@ -4,6 +4,7 @@
 * [Development Guide](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Development-Guide)
 * [Usage Guide](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Usage-Guide)
 * [Release Notes](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Release-Notes)
+* [FAQs](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/FAQs)
 
 ### Contact Us
 * [Slack](https://hexonet-sdk.slack.com/messages/CD9AVRQ6N)
