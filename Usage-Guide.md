@@ -27,6 +27,77 @@ If you want to use the “TestMode”, you have to create your OTE account here:
 
 > **Make sure that the account you are using is set to renewal mode AUTOEXPIRE in your Control Panel, otherwise, domains might be renewed without being paid for by the customer**
 
+### Using restrictive role user
+
+It is also possible to use a restrictive role user. Here the list of commands ordered by whmcs module, that you need to whitelist to be able to use the modules.
+
+*whmcs-ispapi-pricingimporter*
+* CheckAuthentication
+* QueryUserClassList
+* StatusUser
+* StatusUserClass
+
+*whmcs-ispapi-registrar*
+* StatusDomainApplication
+* CheckDomains
+* QueryDomainSuggestionList
+* StatusUser
+* CheckAuthentication
+* SetEnvironment
+* StatusDomain
+* ModifyDomain
+* TradeDomain
+* StatusContact //may change with X-CA-DISCLOSURE removal
+* ModifyContact //may change with X-CA-DISCLOSURE removal
+* QueryDomainList
+* DENIC_CreateAuthInfo1
+* RequestDomainAuthInfo
+* ConvertIDN
+* QueryDNSZoneRRList
+* UpdateDNSZone
+* AddNameserver
+* ModifyNameserver
+* DeleteNameserver
+* AddDomain
+* AddDomainApplication
+* TransferDomain
+* RenewDomain
+* PushDomain
+* StatusDomainTransfer
+* StatusObjectLog
+* QueryObjectLogList
+
+*whmcs-ispapi-domainimport*
+* QueryDomainList
+
+*whmcs-ispapi-helper* (used by domainimport and premium dns module)
+* StatusDomain
+* StatusContact
+* CheckAuthentication
+
+*whmcs-ispapi-backorder*
+* CheckAuthentication
+* AddDomainApplication 
+
+*whmcs-ispapi-domainchecker*
+* CheckDomains
+* QueryDomainSuggestionList
+* ConvertIDN
+* CheckAuthentication
+* QueryDomainWhoisInfo
+
+*whmcs-ispapi-ssl*
+* StatusUser
+* CheckAuthentication
+* CreateSSLCert
+* QueryOrderList
+* ParseSSLCertCSR
+* QuerySSLCertDCVEmailAddressList
+* ExecuteOrder
+* StatusSSLCert
+* ResendSSLCertEmail
+* CheckAuthentication
+
 ## Nameservers
 
 If you want to use DNS, URL or Email forwarding, domains must resolve to the ISPAPI nameserver cluster (**ns1.ispapi.net, ns2.ispapi.net, ns3.ispapi.net**).
@@ -53,10 +124,10 @@ http://docs.whmcs.com/Domains_Tab#Domain_Sync_Enabled
 
 If you would like to keep your HEXONET WHMCS modules up to date, you should activate the “Hexonet” widget which will display a message with a download link as soon as a new version is available.
 
-To activate it, go in `Setup > Staff Management > Administrator Roles` and click on edit icon of your administrator role and activate “Hexonet Modules” under Widgets.
+To activate it, go in `Setup > Staff Management > Administrator Roles` and click on the edit icon of your administrator role and activate “Hexonet Modules” under Widgets.
 
 If the module version number is displayed in green, then you are running the latest release.
-Otherwise, we suggest to upgrade.
+Otherwise, we suggest upgrading.
 
 ![widgetmodules](https://www.hexonet.net/files/whmcs/registrar/widgetmodules.png)
 
@@ -183,7 +254,7 @@ For registries that don't support umlauts, some characters will be mapped automa
 
 ## IDN Support
 
-In order to support IDN domains, it is required to activate ‘Allow IDN Domains’ option in the WHMCS Admin area under:
+In order to support IDN domains, it is required to activate the ‘Allow IDN Domains’ option in the WHMCS Admin area under:
 
 `Setup > General Settings > Domains > Allow IDN Domains`
 
@@ -222,14 +293,14 @@ The new WHOIS Privacy page looks as follows (protection is enabled in the exampl
 
 ### .CA Registrant WHOIS Privacy
 
-The new WHOIS Privacy page for .CA domain names looks as follows (protection is enabled in example):
+The new WHOIS Privacy page for .CA domain names looks as follows (protection is enabled in the example):
 
 ![ca_whois_privacy](https://www.hexonet.net/files/whmcs/registrar/ca_registrant_whois_privacy.png)
 
 ### .CA Change of Registrant
 
 
-The Change of Registrant page for .CA domain names is available under the Management Tools of a .CA domain.
+The Change of Registrant page for .CA domain names are available under the Management Tools of a .CA domain.
 
 
 ### .IT .CH .SE .SG .LI Change of Registrant
@@ -271,7 +342,7 @@ This function uses HOOKS and in order to activate these hooks you have to go to:
  *  Customer register a .SWISS domain (like he will register a normal domain)
  *  Once the invoice paid, the domain application will be sent
  *  The domain will be set to **PENDING** until the application process has been completed
- *  A cron job is checking the application status once a day
+ *  A cronjob is checking the application status once a day
        - If the application is **successful** the domain will be set to **ACTIVE** and the customer will be able to manage it.
        - If the application is **failed**, the domain will be set to **CANCELLED** and you will have to **refund the customer manually**.
 
@@ -301,11 +372,11 @@ with
 
 `{if $dnsrecord.type eq "MX" || $dnsrecord.type eq "SRV"}`
 
-Now you are ready to support SRV records ! 
+Now you are ready to support SRV records! 
 
 ### DNSSEC Management support
 
->** Please be advised that HEXONET’s nameserver cluster doesn't support DNSSEC yet, so you will need to setup your own DNSSEC enabled nameservers for now.**
+>** Please be advised that HEXONET’s nameserver cluster doesn't support DNSSEC yet, so you will need to set up your own DNSSEC enabled nameservers for now.**
 
 In order to activate this feature, within the WHMCS Admin area, go to
 
@@ -322,7 +393,7 @@ This feature allows your customers to add DS and KEY records and set the maxSigL
 ## Ispapi Domain Import Addon
 
 This module is no longer included in our registrar module.
-We have separated it as standalone add-on module which is available [here](https://github.com/hexonet/whmcs-ispapi-domainimport/).
+We have separated it as a standalone add-on module which is available [here](https://github.com/hexonet/whmcs-ispapi-domainimport/).
 
 ## Support
 
