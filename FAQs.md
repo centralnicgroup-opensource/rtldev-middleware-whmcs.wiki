@@ -22,5 +22,8 @@ For pricing - on the control panel, navigate under your account > BILLING > Pric
 3. **Do you provide these: ID Protection, DNS Management, and Email Forwarding? Fees?**
 
 Yes, HEXONET provides the Add-On services. Pricing for ID protection you can find on Control panel by navigating through: BILLING > Prices & costs > Add-ons.
-DNS Mangement and Email forwarding are free if the DNS zone is managed by us otherwise they will be charged. If the DNS zone is not managed by HEXONET, it will run as premium DNS zone. Therefore, costs of premium DNS zone includes for DNS Management and Email Forwarding.
+DNS Mangement and Email forwarding are free if the DNS zone is managed by us otherwise they will be charged. If the DNS zone is not managed by HEXONET, it will run as a premium DNS zone. Therefore, costs of premium DNS zone includes for DNS Management and Email Forwarding.
 
+4. **How do I add my own nameserver via WHMCS?**
+
+After registering the domain name, navigate to Domain management page of the domain on the client area. Click on 'Private Nameservers' and register your nameserver by providing relevant information.
