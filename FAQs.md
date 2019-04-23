@@ -6,8 +6,21 @@
 * To have quick access for the additional fields you can have a look [here](https://github.com/hexonet/whmcs-ispapi-registrar/blob/master/registrars/ispapi/additionaldomainfields_sample.php)
 * **IMPORTANT NOTE** : There is another file called `dist.additionalfields.php` under the path <your whmcs>/resources/domains/. **DO NOT** modify this file. It comes by default with your WHMCS installation.
 
-**Hints:**
+    **Hints:**
 * Sometimes it can happen that one can forget to put the required code in between the php tags in the file additionalfields.php. 
 
     example: `<?php .......your code ...... ?>`
 * Make sure the file name is exactly `additionalfields.php`
+
+
+2. **Do you provide Grace Period and Redemption Period. What are their duration and fees?**
+
+The redemption period is nothing but Restorable period and also we call it a 'Deletion Restorable Period'. You can find the duration of this period on our wiki for each TLD. For example, https://wiki.hexonet.net/wiki/COM see 'Deletion Restorable Period'.
+For pricing - on the control panel, navigate under your account > BILLING > Prices & costs > Domains > see 'Restore' column for pricing.
+
+
+3. **Do you provide these: ID Protection, DNS Management, and Email Forwarding? Fees?**
+
+Yes, HEXONET provides the Add-On services. Pricing for ID protection you can find on Control panel by navigating through: BILLING > Prices & costs > Add-ons.
+DNS Mangement and Email forwarding are free if the DNS zone is managed by us otherwise they will be charged. If the DNS zone is not managed by HEXONET, it will run as premium DNS zone. Therefore, costs of premium DNS zone includes for DNS Management and Email Forwarding.
+
