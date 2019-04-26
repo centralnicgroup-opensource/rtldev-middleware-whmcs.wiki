@@ -1,3 +1,5 @@
+## Domain Registration
+
 **1. I am unable to register special domains like .ca, .de, .it, etc,. Your API gives an error message: Missing required information. How can I solve this issue and be able to register domains?**
 
 * To learn about special cases of any TLD, you can search for it on our wiki and read the document: [wiki](https://wiki.hexonet.net/wiki/Main_Page)
@@ -27,6 +29,8 @@ DNS Mangement and Email forwarding are free if the DNS zone is managed by us oth
 **4. How do I add my own nameserver via WHMCS?**
 
 After registering the domain name, navigate to Domain management page of the domain on the client area. Click on 'Private Nameservers' and register your nameserver by providing relevant information.
+
+## Domain Transfer
 
 **5. Why unable to transfer/register .dk domains on OTE?**
 
