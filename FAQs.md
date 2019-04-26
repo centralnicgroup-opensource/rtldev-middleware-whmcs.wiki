@@ -14,6 +14,7 @@
     example: `<?php .......your code ...... ?>`
 * Make sure the file name is exactly `additionalfields.php`
 
+## Support and pricing
 
 **2. Do you provide Grace Period and Redemption Period. What are their duration and fees?**
 
@@ -25,6 +26,8 @@ For pricing - on the control panel, navigate under your account > BILLING > Pric
 
 Yes, HEXONET provides the Add-On services. Pricing for ID protection you can find on Control panel by navigating through: BILLING > Prices & costs > Add-ons.
 DNS Mangement and Email forwarding are free if the DNS zone is managed by us otherwise they will be charged. If the DNS zone is not managed by HEXONET, it will run as a premium DNS zone. Therefore, costs of premium DNS zone includes for DNS Management and Email Forwarding.
+
+## Nameserver
 
 **4. How do I add my own nameserver via WHMCS?**
 
