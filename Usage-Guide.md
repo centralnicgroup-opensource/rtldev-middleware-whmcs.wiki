@@ -120,16 +120,9 @@ More information about the Domain Sync can be found here:
 
 http://docs.whmcs.com/Domains_Tab#Domain_Sync_Enabled
 
-## Widget activation
+## Widgets
 
-If you would like to keep your HEXONET WHMCS modules up to date, you should activate the “Hexonet” widget which will display a message with a download link as soon as a new version is available.
-
-To activate it, go in `Setup > Staff Management > Administrator Roles` and click on the edit icon of your administrator role and activate “Hexonet Modules” under Widgets.
-
-If the module version number is displayed in green, then you are running the latest release.
-Otherwise, we suggest upgrading.
-
-![widgetmodules](https://www.hexonet.net/files/whmcs/registrar/widgetmodules.png)
+We have several widgets that are available [here](https://github.com/hexonet?utf8=%E2%9C%93&q=whmcs-ispapi-widget-&type=&language=).
 
 ## Additional domain fields
 
