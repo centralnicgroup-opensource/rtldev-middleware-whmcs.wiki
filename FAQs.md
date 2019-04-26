@@ -1,4 +1,4 @@
-1. **I am unable to register special domains like .ca, .de, .it, etc,. Your API gives an error message: Missing required information. How can I solve this issue and be able to register domains?**
+**1. I am unable to register special domains like .ca, .de, .it, etc,. Your API gives an error message: Missing required information. How can I solve this issue and be able to register domains?**
 
 * To learn about special cases of any TLD, you can search for it on our wiki and read the document: [wiki](https://wiki.hexonet.net/wiki/Main_Page)
 * In order to see the reason for your failed domain registration, navigate on your WHMCS admin area > Utilities > Logs > Module Log. Make sure that you have already Enabled debug logging.   
@@ -13,17 +13,22 @@
 * Make sure the file name is exactly `additionalfields.php`
 
 
-2. **Do you provide Grace Period and Redemption Period. What are their duration and fees?**
+**2. Do you provide Grace Period and Redemption Period. What are their duration and fees?**
 
 The redemption period is nothing but Restorable period and also we call it a 'Deletion Restorable Period'. You can find the duration of this period on our wiki for each TLD. For example, https://wiki.hexonet.net/wiki/COM see 'Deletion Restorable Period'.
 For pricing - on the control panel, navigate under your account > BILLING > Prices & costs > Domains > see 'Restore' column for pricing.
 
 
-3. **Do you provide these: ID Protection, DNS Management, and Email Forwarding? Fees?**
+**3. Do you provide these: ID Protection, DNS Management, and Email Forwarding? Fees?**
 
 Yes, HEXONET provides the Add-On services. Pricing for ID protection you can find on Control panel by navigating through: BILLING > Prices & costs > Add-ons.
 DNS Mangement and Email forwarding are free if the DNS zone is managed by us otherwise they will be charged. If the DNS zone is not managed by HEXONET, it will run as a premium DNS zone. Therefore, costs of premium DNS zone includes for DNS Management and Email Forwarding.
 
-4. **How do I add my own nameserver via WHMCS?**
+**4. How do I add my own nameserver via WHMCS?**
 
 After registering the domain name, navigate to Domain management page of the domain on the client area. Click on 'Private Nameservers' and register your nameserver by providing relevant information.
+
+**5. Why unable to transfer/register .dk domains on OTE?**
+
+The .DK OT&E is unstable and often down. Maybe it will work again later.
+(They use it as their development system.)
