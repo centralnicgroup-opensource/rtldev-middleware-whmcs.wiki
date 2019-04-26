@@ -39,3 +39,8 @@ After registering the domain name, navigate to Domain management page of the dom
 
 The .DK OT&E is unstable and often down. Maybe it will work again later.
 (They use it as their development system.)
+
+**6. (For incoming gTLD transfer - GDPR) When trying to change nameservers to the transferred domains, received an error from API: 'Missing required attribute; TOO FEW ADMIN CONTACTS (min=1)'**
+
+You need to update the contact details right after the transfer. (HBS-4652)
+[we will not create empty contacts to circumvent the limitation that we need valid contact details for all domains.]
