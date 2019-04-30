@@ -61,7 +61,7 @@ Installing WHMCS is simple and fully explained [here](http://docs.whmcs.com/Inst
 The ISPAPI Registrar Module connects WHMCS to your HEXONET account to start
 processing live domain name registrations.
 
-Installation:
+**Installation**:
 
 * Latest module version is available [here](https://github.com/hexonet/whmcs-ispapi-registrar/raw/master/whmcs-ispapi-registrar-latest.zip)
 
@@ -77,7 +77,7 @@ the reseller to sell lucrative premium domain names.
 
 • Demo site is available at http://try-whmcs.hexonet.net/ (demo/demo)
 
-Installation:
+**Installation**:
 
 • Latest module version is available [here](https://github.com/hexonet/whmcs-ispapi-domainchecker/raw/master/whmcs-ispapi-domainchecker-latest.zip).
 
