@@ -79,6 +79,9 @@ Key Features:
 
 Installation:
 
-* Latest module version is available at: https://www.hexonet.net/files/whmcs/ispapi/ispapi_whmcs-latest.zip
+* Latest module version is available at https://www.hexonet.net/files/whmcs/ispapi/ispapi_whmcs-latest.zip
 * Documentation is included in the zip package.
 
+# Support
+
+If you need any further assistance, technical support at support@hexonet.net.
