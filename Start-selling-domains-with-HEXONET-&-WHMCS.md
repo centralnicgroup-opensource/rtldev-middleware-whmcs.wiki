@@ -50,38 +50,22 @@ Most current Linux based web servers (Apache) with PHP & MySQL installed will be
 capable of running WHMCS. Other environments such as Windows-based configurations
 may experience compatibility issues and are not supported.
 
-The following table shows the minimum and recommended system requirements for
-running WHMCS 7.5.0 and later:
+The minimum and recommended system requirements for running WHMCS 7.5.0 and later can be found [here](https://docs.whmcs.com/System_Requirements)
 
 WHMCS Installation Instructions:
-Installing is simple and fully explained at http://docs.whmcs.com/Installing_WHMCS
+Installing is simple and fully explained [here](http://docs.whmcs.com/Installing_WHMCS) 
 
 ## Step 3: Install the ISPAPI Registrar Module
 
 The ISPAPI Registrar Module connects WHMCS to your HEXONET account to start
 processing live domain name registrations.
 
-Key Features:
-
-* Domain registration
-* Domain transfer (with AuthInfo code support)
-* Domain management
-* Domain renewal
-* DNS management
-* Email forwarding
-* URL forwarding
-* Support for Whois Privacy / ID Protection
-* Support for IDNs
-* Support for SRV records
-* Support for DNSSEC Management
-* Supported testing environment
-* and MORE!
-
 Installation:
 
-* Latest module version is available at https://www.hexonet.net/files/whmcs/ispapi/ispapi_whmcs-latest.zip
-* Documentation is included in the zip package.
+* Latest module version is available [here](https://github.com/hexonet/whmcs-ispapi-registrar/raw/master/whmcs-ispapi-registrar-latest.zip)
+
+* Documentation is included in the zip package. It can also be found [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Usage-Guide)
 
 # Support
 
-If you need any further assistance, technical support at support@hexonet.net.
+If you need any further assistance, technical support at  https://hexonet.support
