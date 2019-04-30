@@ -35,7 +35,7 @@ To prepare domain name resellers as well as resellers to test their online busin
 systems, HEXONET also provides free of charge, OT&E (testing) accounts. With these
 accounts, all functionality and transactional processes can be tested thoroughly.
 
-To create your OT&E test account please go to - https://www.hexonet.net/signup-ote
+To create your OT&E test account please visit - https://www.hexonet.net/signup-ote
 
 To create your PRODUCTION account please visit - https://www.hexonet.net/sign-up
 
