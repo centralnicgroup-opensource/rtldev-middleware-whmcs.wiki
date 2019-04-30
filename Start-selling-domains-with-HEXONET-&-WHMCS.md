@@ -54,7 +54,7 @@ The minimum and recommended system requirements for running WHMCS 7.5.0 and late
 
 **WHMCS Installation Instructions:**
 
-Installing is simple and fully explained [here](http://docs.whmcs.com/Installing_WHMCS) 
+Installing WHMCS is simple and fully explained [here](http://docs.whmcs.com/Installing_WHMCS) 
 
 ## Step 3: Install the ISPAPI Registrar Module
 
