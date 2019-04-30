@@ -33,7 +33,7 @@ DNS Mangement and Email forwarding are free if the DNS zone is managed by us oth
 
 After registering the domain name, navigate to Domain management page of the domain on the client area. Click on 'Private Nameservers' and register your nameserver by providing relevant information.
 
-## Domain Transfer
+## .DK domains
 
 **5. Why unable to transfer/register .dk domains on OTE?**
 
@@ -45,9 +45,7 @@ The .DK OT&E is unstable and often down. Maybe it will work again later.
 You need to update the contact details right after the transfer. (HBS-4652)
 [we will not create empty contacts to circumvent the limitation that we need valid contact details for all domains.]
 
-## .DK Domain Registration
-
 **7. Error occurred for all .dk domain registrations:**
 **Invalid attribute value; INVALID CONTACT [OWNERCONTACT (Unaccepted value for contact:fax (Value does not look like (?^:^\+[0-9]{1,3}[. ][0-9]{1,14}$)) (you specified value as ''))]**
 
-The reason for the issue were changes on registry-side. We changed their interface to be more strict when validating company and fax data. We have applied a fix in our Backend-System to not submit a fax number when it comes as empty string from any platform (like WHMCS). Therefore this issue no longer exists.
+The reason for the issue were changed on registry-side. We changed their interface to be more strict when validating company and fax data. We have applied a fix in our Backend-System to not submit a fax number when it comes as empty string from any platform (like WHMCS). Therefore this issue no longer exists.
