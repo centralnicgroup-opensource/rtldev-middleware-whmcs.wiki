@@ -64,7 +64,24 @@ Installation:
 
 * Latest module version is available [here](https://github.com/hexonet/whmcs-ispapi-registrar/raw/master/whmcs-ispapi-registrar-latest.zip)
 
-* Documentation is included in the zip package. It can also be found [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Usage-Guide)
+* Documentation is included in the zip package.
+
+## Step 4: Install the ISPAPI High Performance DomainChecker Module (Optional)
+
+The ISPAPI High Performance DomainChecker Module enables extremely quick domain
+availability checks utilizing HEXONET's registrar API. Additionally, this module also allows
+the reseller to sell lucrative premium domain names.
+
+**Live Demo:**
+
+• Demo site is available at http://try-whmcs.hexonet.net/ (demo/demo)
+
+Installation:
+
+• Latest module version is available [here](https://github.com/hexonet/whmcs-ispapi-domainchecker/raw/master/whmcs-ispapi-domainchecker-latest.zip).
+
+• Documentation is included in the zip package.
+
 
 # Support
 
