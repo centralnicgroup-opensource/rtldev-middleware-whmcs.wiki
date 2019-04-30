@@ -52,7 +52,8 @@ may experience compatibility issues and are not supported.
 
 The minimum and recommended system requirements for running WHMCS 7.5.0 and later can be found [here](https://docs.whmcs.com/System_Requirements)
 
-WHMCS Installation Instructions:
+**WHMCS Installation Instructions:**
+
 Installing is simple and fully explained [here](http://docs.whmcs.com/Installing_WHMCS) 
 
 ## Step 3: Install the ISPAPI Registrar Module
