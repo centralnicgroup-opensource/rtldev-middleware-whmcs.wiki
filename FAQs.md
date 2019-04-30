@@ -45,7 +45,7 @@ The .DK OT&E is unstable and often down. Maybe it will work again later.
 You need to update the contact details right after the transfer. (HBS-4652)
 [we will not create empty contacts to circumvent the limitation that we need valid contact details for all domains.]
 
-## Domain Registration
+## .DK Domain Registration
 
 **7. Error occurred for all .dk domain registrations:**
 **Invalid attribute value; INVALID CONTACT [OWNERCONTACT (Unaccepted value for contact:fax (Value does not look like (?^:^\+[0-9]{1,3}[. ][0-9]{1,14}$)) (you specified value as ''))]**
