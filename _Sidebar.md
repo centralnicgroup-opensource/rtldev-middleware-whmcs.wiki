@@ -2,6 +2,7 @@
 
 ## Registrar Module
 * [Start selling domains with HEXONET & WHMCS](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Start-selling-domains-with-HEXONET-&-WHMCS)
+* [How to secure your WHMCS installation](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/How-to-secure-your-WHMCS-installation)
 * [Development Guide](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Development-Guide)
 * [Usage Guide](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Usage-Guide)
 * [Release Notes](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Release-Notes)
