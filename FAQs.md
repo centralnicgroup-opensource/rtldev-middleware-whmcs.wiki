@@ -1,6 +1,6 @@
 ## Domain Registration
 
-### 1. **I am unable to register special domains like .ca, .de, .it, etc,. Your API gives an error message: Missing required information. How can I solve this issue and be able to register domains?**
+**1. I am unable to register special domains like .ca, .de, .it, etc,. Your API gives an error message: Missing required information. How can I solve this issue and be able to register domains?**
 
 * To learn about special cases of any TLD, you can search for it on our wiki and read the document: [wiki](https://wiki.hexonet.net/wiki/Main_Page)
 * In order to see the reason for your failed domain registration, navigate on your WHMCS admin area > Utilities > Logs > Module Log. Make sure that you have already Enabled debug logging.   
@@ -16,31 +16,38 @@
 
 ## Support and pricing
 
-### 2. **Do you provide Grace Period and Redemption Period. What are their duration and fees?**
+**2. Do you provide Grace Period and Redemption Period. What are their duration and fees?**
 
 The redemption period is nothing but Restorable period and also we call it a 'Deletion Restorable Period'. You can find the duration of this period on our wiki for each TLD. For example, https://wiki.hexonet.net/wiki/COM see 'Deletion Restorable Period'.
 For pricing - on the control panel, navigate under your account > BILLING > Prices & costs > Domains > see 'Restore' column for pricing.
 
 
-### 3. **Do you provide these: ID Protection, DNS Management, and Email Forwarding? Fees?**
+**3. Do you provide these: ID Protection, DNS Management, and Email Forwarding? Fees?**
 
 Yes, HEXONET provides the Add-On services. Pricing for ID protection you can find on Control panel by navigating through: BILLING > Prices & costs > Add-ons.
 DNS Mangement and Email forwarding are free if the DNS zone is managed by us otherwise they will be charged. If the DNS zone is not managed by HEXONET, it will run as a premium DNS zone. Therefore, costs of premium DNS zone includes for DNS Management and Email Forwarding.
 
 ## Nameserver
 
-### 4. **How do I add my own nameserver via WHMCS?**
+**4. How do I add my own nameserver via WHMCS?**
 
 After registering the domain name, navigate to Domain management page of the domain on the client area. Click on 'Private Nameservers' and register your nameserver by providing relevant information.
 
 ## Domain Transfer
 
-### 5. **Why unable to transfer/register .dk domains on OTE?**
+**5. Why unable to transfer/register .dk domains on OTE?**
 
 The .DK OT&E is unstable and often down. Maybe it will work again later.
 (They use it as their development system.)
 
-### 6. **(For incoming gTLD transfer - GDPR) When trying to change nameservers to the transferred domains, received an error from API: 'Missing required attribute; TOO FEW ADMIN CONTACTS (min=1)'**
+**6. (For incoming gTLD transfer - GDPR) When trying to change nameservers to the transferred domains, received an error from API: 'Missing required attribute; TOO FEW ADMIN CONTACTS (min=1)'**
 
 You need to update the contact details right after the transfer. (HBS-4652)
 [we will not create empty contacts to circumvent the limitation that we need valid contact details for all domains.]
+
+## Domain Registration
+
+**7. Error occurred for all .dk domain registrations:**
+**Invalid attribute value; INVALID CONTACT [OWNERCONTACT (Unaccepted value for contact:fax (Value does not look like (?^:^\+[0-9]{1,3}[. ][0-9]{1,14}$)) (you specified value as ''))]**
+
+The reason for the issue were changes on registry-side. We changed their interface to be more strict when validating company and fax data. We have applied a fix in our Backend-System to not submit a fax number when it comes as empty string from any platform (like WHMCS). Therefore this issue no longer exists.
