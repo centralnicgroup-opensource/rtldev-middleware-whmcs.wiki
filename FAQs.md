@@ -49,3 +49,9 @@ The reason for the issue was changed on registry-side. We changed their interfac
 
 Disable 'ID Protection' for .CA tld under <Your WHMCS admin area> Setup > Products/Services > Domain Pricing.
 .CA TLDs do not support id protection. X-ACCEPT-WHOISTRUSTEE-TAC this parameter contains the value of id protection.
+
+**9. .CA domain registration throws an error: DESCRIPTION=Object does not exist; Create the host on the Registry system before you assign it to a domain**
+
+Your nameservers do not exist yet. Please create them and then try to register the domain.
+This needs to be done at your domain managing registrar.
+
