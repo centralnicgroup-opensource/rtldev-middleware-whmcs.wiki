@@ -1,5 +1,3 @@
-## Domain Registration
-
 **1. I am unable to register special domains like .ca, .de, .it, etc,. Your API gives an error message: Missing required information. How can I solve this issue and be able to register domains?**
 
 * To learn about special cases of any TLD, you can search for it on our wiki and read the document: [wiki](https://wiki.hexonet.net/wiki/Main_Page)
@@ -14,9 +12,8 @@
     example: `<?php .......your code ...... ?>`
 * Make sure the file name is exactly `additionalfields.php`
 
-## Support and pricing
 
-**2. Do you provide Grace Period and Redemption Period. What are their duration and fees?**
+**2. Do you provide the Grace Period and Redemption Period? What are their duration and fees?**
 
 The redemption period is nothing but Restorable period and also we call it a 'Deletion Restorable Period'. You can find the duration of this period on our wiki for each TLD. For example, https://wiki.hexonet.net/wiki/COM see 'Deletion Restorable Period'.
 For pricing - on the control panel, navigate under your account > BILLING > Prices & costs > Domains > see 'Restore' column for pricing.
@@ -27,13 +24,11 @@ For pricing - on the control panel, navigate under your account > BILLING > Pric
 Yes, HEXONET provides the Add-On services. Pricing for ID protection you can find on Control panel by navigating through: BILLING > Prices & costs > Add-ons.
 DNS Mangement and Email forwarding are free if the DNS zone is managed by us otherwise they will be charged. If the DNS zone is not managed by HEXONET, it will run as a premium DNS zone. Therefore, costs of premium DNS zone includes for DNS Management and Email Forwarding.
 
-## Nameserver
 
 **4. How do I add my own nameserver via WHMCS?**
 
 After registering the domain name, navigate to Domain management page of the domain on the client area. Click on 'Private Nameservers' and register your nameserver by providing relevant information.
 
-## .DK domains
 
 **5. Why unable to transfer/register .dk domains on OTE?**
 
@@ -48,4 +43,9 @@ You need to update the contact details right after the transfer. (HBS-4652)
 **7. Error occurred for all .dk domain registrations:**
 **Invalid attribute value; INVALID CONTACT [OWNERCONTACT (Unaccepted value for contact:fax (Value does not look like (?^:^\+[0-9]{1,3}[. ][0-9]{1,14}$)) (you specified value as ''))]**
 
-The reason for the issue were changed on registry-side. We changed their interface to be more strict when validating company and fax data. We have applied a fix in our Backend-System to not submit a fax number when it comes as empty string from any platform (like WHMCS). Therefore this issue no longer exists.
+The reason for the issue was changed on registry-side. We changed their interface to be more strict when validating company and fax data. We have applied a fix in our Backend-System to not submit a fax number when it comes as empty string from any platform (like WHMCS). Therefore this issue no longer exists.
+
+**8. .CA domain registration throws an error: Invalid attribute value; X-ACCEPT-WHOISTRUSTEE-TAC not supported. How to solve this issue?**
+
+Disable 'ID Protection' for .CA tld under <Your WHMCS admin area> Setup > Products/Services > Domain Pricing.
+.CA TLDs do not support id protection. X-ACCEPT-WHOISTRUSTEE-TAC this parameter contains the value of id protection.
