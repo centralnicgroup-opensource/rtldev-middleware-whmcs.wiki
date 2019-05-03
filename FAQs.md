@@ -55,3 +55,12 @@ Disable 'ID Protection' for .CA tld under <Your WHMCS admin area> Setup > Produc
 Your nameservers do not exist yet. Please create them and then try to register the domain.
 This needs to be done at your domain managing registrar.
 
+**10. Setting up SSL certificate throws an error in the client area: Object not found:ORDERID. How can I solve this issue?** 
+
+The CSR maybe has already been provided to the certificate. You can use the already provided CSR or reissue the certificate with the new CSR you want to use.
+In order to use already provided CSR, you just need to simply validate the email you received at validation email you provided during the setup of SSL.
+For reissuing the certificate with new CSR, I will investigate further on how to achieve that.
+Note: Reissuing CSR for active certificates is possible(On the control panel). 
+
+**11. How to reissue CSR for an inactive SSL certificate?**
+
