@@ -63,4 +63,7 @@ To initiate usertransfer, please navigate to <your WHMCS admin area> Clients > s
 
  If it is only a transfer domain from one user another user (under a reseller account - one HEXONET account), it's not possible by executing 'TransferDomain' command at WHMCS. It will fail.  A manual work needs to be done to change the contact info. Currently, we do not have a solution for this issue since its a rarely occurred case in WHMCS.
 
+**12. I am using WHMCS 7.6.*. I have configured correct credentials in the ISPAPI registrar module config settings. Still, it shows an error: "Disconnected". How can I fix this issue?**
 
+WHMCS version 7.6 has a bug in the registrar module configuration page. You are already connected to our API even though WHMCS shows 'Disconnected'. In order to make sure that the connection was established, you can try to register a domain name with your account or you can use a test account if you have one.
+To avoid this issue, you need to upgrade your WHMCS to the new version.
