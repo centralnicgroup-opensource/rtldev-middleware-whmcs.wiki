@@ -349,7 +349,7 @@ WHMCS doesn't allow SRV records. Our module makes it possible!
 
 In order to activate that you have to update the clientareadomaindns.tpl file in your template directory.
 
-In this file you will find 2 <select> tags. In the first you will have to add the following code:
+In this file you will find 2 `<select>` tags. In the first you will have to add the following code:
 
 ` <option value="SRV"{if $dnsrecord.type eq "SRV"} selected="selected"{/if} >SRV</option>`
 
