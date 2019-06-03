@@ -108,6 +108,10 @@ You might want to enter them in `Setup > General Settings > Domains` as **Defaul
 
 You can also create your own nameserver hostnames and use them, as long as they are registered and resolve to the correct IP addresses. 
 
+## Firewall configuration
+
+We connect to `http://coreapi.1api.net/api/call.cgi` or `https://coreapi.1api.net/api/call.cgi`, depending on your registrar module configurartion. This means ports 80 and 443 have to be open.
+
 ## Cronjob configuration
 
 Note: When installing WHMCS 7.6 and above, it is already enabled by default.
