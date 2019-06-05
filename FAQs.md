@@ -67,3 +67,11 @@ To initiate usertransfer, please navigate to <your WHMCS admin area> Clients > s
 
 WHMCS version 7.6 has a bug in the registrar module configuration page. You are already connected to our API even though WHMCS shows 'Disconnected'. In order to make sure that the connection was established, you can try to register a domain name with your account or you can use a test account if you have one.
 To avoid this issue, you need to upgrade your WHMCS to the new version.
+
+**13. I have registered the domain test.icu, but everytime I see the Domain details, I get this warning:**
+
+**`Registrar Warning: Click to Review and then Contact your Service Provider**`
+    `**Registrar Transfer Lock: This domain cannot be transferred`**
+
+It is a regular transferlock after new registration. Usually all gTLDs and nTLDs have this transferlock for 60days after new registration. Sometimes also after transfer. After the 60d it will be removed automatically.
+you can check the 60d transferlock always via the whois. If the lock is also called "servertransferprohibited" in the whois and in our system, and the domain is new registered/transferred, you know that is the registry lock.
