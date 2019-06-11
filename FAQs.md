@@ -76,7 +76,7 @@ To avoid this issue, you need to upgrade your WHMCS to the new version.
 It is a regular transferlock after new registration. Usually, all gTLDs and nTLDs have this transferlock for 60days after new registration. Sometimes also after transfer. After the 60d it will be removed automatically.
 you can check the 60d transferlock always via the whois. If the lock is also called "servertransferprohibited" in the whois and in our system, and the domain is new registered/transferred, you know that is the registry lock.
 
-**14. Why .EU domains have wrong expirations dates on WHMCS?**
+**14. Why .EU domains have different expirations dates on WHMCS?**
 
 .EU is a special TLD that we handle differently than other TLDs:
 
