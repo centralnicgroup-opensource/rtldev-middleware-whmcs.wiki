@@ -13,62 +13,62 @@
 * Make sure the file name is exactly `additionalfields.php`
 
 
-###2. Do you provide the Grace Period and Redemption Period? What are their duration and fees?
+### 2. Do you provide the Grace Period and Redemption Period? What are their duration and fees?
 
 The redemption period is nothing but Restorable period and also we call it a 'Deletion Restorable Period'. You can find the duration of this period on our wiki for each TLD. For example, https://wiki.hexonet.net/wiki/COM see 'Deletion Restorable Period'.
 For pricing - on the control panel, navigate under your account > BILLING > Prices & costs > Domains > see 'Restore' column for pricing.
 
 
-###3. Do you provide these: ID Protection, DNS Management, and Email Forwarding? Fees?
+### 3. Do you provide these: ID Protection, DNS Management, and Email Forwarding? Fees?
 
 Yes, HEXONET provides the Add-On services. Pricing for ID protection you can find on Control panel by navigating through: BILLING > Prices & costs > Add-ons.
 DNS Mangement and Email forwarding are free if the DNS zone is managed by us otherwise they will be charged. If the DNS zone is not managed by HEXONET, it will run as a premium DNS zone. Therefore, costs of premium DNS zone includes for DNS Management and Email Forwarding.
 
 
-###4. How do I add my own nameserver via WHMCS?
+### 4. How do I add my own nameserver via WHMCS?
 
 After registering the domain name, navigate to Domain management page of the domain on the client area. Click on 'Private Nameservers' and register your nameserver by providing relevant information.
 
 
-###5. Why unable to transfer/register .dk domains on OTE?
+### 5. Why unable to transfer/register .dk domains on OTE?
 
 The .DK OT&E is unstable and often down. Maybe it will work again later.
 (They use it as their development system.)
 
-###6. (For incoming gTLD transfer - GDPR) When trying to change nameservers to the transferred domains, received an error from API: 'Missing required attribute; TOO FEW ADMIN CONTACTS (min=1)'
+### 6. (For incoming gTLD transfer - GDPR) When trying to change nameservers to the transferred domains, received an error from API: 'Missing required attribute; TOO FEW ADMIN CONTACTS (min=1)'
 
 You need to update the contact details right after the transfer. (HBS-4652)
 [we will not create empty contacts to circumvent the limitation that we need valid contact details for all domains.]
 
-###7. Error occurred for all .dk domain registrations:
+### 7. Error occurred for all .dk domain registrations:
 **Invalid attribute value; INVALID CONTACT [OWNERCONTACT (Unaccepted value for contact:fax (Value does not look like (?^:^\+[0-9]{1,3}[. ][0-9]{1,14}$)) (you specified value as ''))]**
 
 The reason for the issue was changed on registry-side. We changed their interface to be more strict when validating company and fax data. We have applied a fix in our Backend-System to not submit a fax number when it comes as empty string from any platform (like WHMCS). Therefore this issue no longer exists.
 
-###8. .CA domain registration throws an error: Invalid attribute value; X-ACCEPT-WHOISTRUSTEE-TAC not supported. How to solve this issue?
+### 8. .CA domain registration throws an error: Invalid attribute value; X-ACCEPT-WHOISTRUSTEE-TAC not supported. How to solve this issue?
 
 Disable 'ID Protection' for .CA tld under <Your WHMCS admin area> Setup > Products/Services > Domain Pricing.
 .CA TLDs do not support id protection. X-ACCEPT-WHOISTRUSTEE-TAC this parameter contains the value of id protection.
 
-###9. .CA domain registration throws an error: DESCRIPTION=Object does not exist; Create the host on the Registry system before you assign it to a domain
+### 9. .CA domain registration throws an error: DESCRIPTION=Object does not exist; Create the host on the Registry system before you assign it to a domain
 
 Your nameservers do not exist yet. Please create them and then try to register the domain.
 This needs to be done at your domain managing registrar.
 
-###10. I want to transfer my domain to another HEXONET user. How can I initiate this transfer from WHMCS?
+### 10. I want to transfer my domain to another HEXONET user. How can I initiate this transfer from WHMCS?
 
 To initiate usertransfer, please navigate to <your WHMCS admin area> Clients > select your client > Domains > select the domain > click on 'Transfer' button > enter the Auth code > click on 'Yes'
 
-###11. I want to transfer a domain from one customer to another in my WHMCS. How can I initiate this transfer from WHMCS?
+### 11. I want to transfer a domain from one customer to another in my WHMCS. How can I initiate this transfer from WHMCS?
 
  If it is only a transfer domain from one user another user (under a reseller account - one HEXONET account), it's not possible by executing 'TransferDomain' command at WHMCS. It will fail.  A manual work needs to be done to change the contact info. Currently, we do not have a solution for this issue since its a rarely occurred case in WHMCS.
 
-###12. I am using WHMCS 7.6.*. I have configured correct credentials in the ISPAPI registrar module config settings. Still, it shows an error: "Disconnected". How can I fix this issue?
+### 12. I am using WHMCS 7.6.*. I have configured correct credentials in the ISPAPI registrar module config settings. Still, it shows an error: "Disconnected". How can I fix this issue?
 
 WHMCS version 7.6 has a bug in the registrar module configuration page. You are already connected to our API even though WHMCS shows 'Disconnected'. In order to make sure that the connection was established, you can try to register a domain name with your account or you can use a test account if you have one.
 To avoid this issue, you need to upgrade your WHMCS to the new version.
 
-###13. I have registered the domain test.icu, but everytime I see the Domain details, I get this warning:
+### 13. I have registered the domain test.icu, but everytime I see the Domain details, I get this warning:
 
 **`Registrar Warning: Click to Review and then Contact your Service Provider**`
     `**Registrar Transfer Lock: This domain cannot be transferred`**
@@ -76,7 +76,7 @@ To avoid this issue, you need to upgrade your WHMCS to the new version.
 It is a regular transferlock after new registration. Usually, all gTLDs and nTLDs have this transferlock for 60days after new registration. Sometimes also after transfer. After the 60d it will be removed automatically.
 you can check the 60d transferlock always via the whois. If the lock is also called "servertransferprohibited" in the whois and in our system, and the domain is new registered/transferred, you know that is the registry lock.
 
-###14. Why .EU domains have different expirations dates on WHMCS?
+### 14. Why .EU domains have different expirations dates on WHMCS?
 
 .EU is a special TLD that we handle differently than other TLDs:
 
