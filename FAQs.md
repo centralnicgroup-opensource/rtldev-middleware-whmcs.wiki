@@ -73,5 +73,19 @@ To avoid this issue, you need to upgrade your WHMCS to the new version.
 **`Registrar Warning: Click to Review and then Contact your Service Provider**`
     `**Registrar Transfer Lock: This domain cannot be transferred`**
 
-It is a regular transferlock after new registration. Usually all gTLDs and nTLDs have this transferlock for 60days after new registration. Sometimes also after transfer. After the 60d it will be removed automatically.
+It is a regular transferlock after new registration. Usually, all gTLDs and nTLDs have this transferlock for 60days after new registration. Sometimes also after transfer. After the 60d it will be removed automatically.
 you can check the 60d transferlock always via the whois. If the lock is also called "servertransferprohibited" in the whois and in our system, and the domain is new registered/transferred, you know that is the registry lock.
+
+**14. Why .EU domains have wrong expirations dates on WHMCS?**
+
+.EU is a special TLD that we handle differently than other TLDs:
+
+In general we set the "expiry date" to the date until the domain was paid, usually, this is in sync with the expiration date of the domain in our system and at the registry.
+.EU domains, however, have the specialty that we purge them from our system 1 day before the expiration date because of registry policies.
+In these cases where we purge the domain before it's expiration date we do not set the "expiry date" to the "paid until" date but to the "accounting date". The accounting date is the date on which our system will try to allocate funds for an upcoming autorenewal. For .EU the accounting date is set to 1 week prior to the expiration date. This is being done to ensure that in WHCMS an expiry date is shown that lies before the date the domain is actually being purged from our system.
+
+The sync mechanism checks these conditions and has, therefore, set the expiry date to "accounting date"
+
+For more information on the different periods of the domain life cycle please take a look at the 'periods' section in our Wiki:
+https://wiki.hexonet.net/wiki/EU
+You can click on each period to get further information about the meaning of them.
