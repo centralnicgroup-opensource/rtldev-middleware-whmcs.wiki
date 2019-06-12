@@ -89,3 +89,37 @@ The sync mechanism checks these conditions and has, therefore, set the expiry da
 For more information on the different periods of the domain life cycle please take a look at the 'periods' section in our Wiki:
 https://wiki.hexonet.net/wiki/EU
 You can click on each period to get further information about the meaning of them.
+
+### 15. Is it not possible for customers to order .uk from our WHMCS and then the order can be processed by you after matching their details?
+
+Unfortunately, .UK RoR is not possible via WHMCS. You would need to initiate the process via the control panel. If the domain is managed under HEXONET and you would want to register again at HEXONET, send an AddDomain command with same registrant contact handle (contact data) of the domain plus Auth/EPP code of the CO.UK domain.
+
+If the domain is under different registrar and you would want to register at HEXONET, send an Addomain command with same registrant contact data. Then the registrant will receive an email for a confirmation.
+
+Please navigate on the control panel to 'API Access' and enter the command and required information.
+
+
+To register a .UK domain where the .CO.UK domain is at HEXONET:
+
+     command = AddDomain
+     domain = (DOMAIN)
+     ownercontact0 = (CONTACT) You should use the same contact ID than the .CO.UK one.
+     admincontact0 = (CONTACT)
+     techcontact0 = (CONTACT)
+     billingcontact0 = (CONTACT)
+     nameserver0 = (NAMESERVER)
+     nameserver1 = (NAMESERVER)
+     auth = <TEXT> You should use the auth code of the .CO.UK domain.
+
+To register a .UK domain where the .CO.UK domain is not at HEXONET:
+
+     command = AddDomain
+     domain = (DOMAIN)
+     ownercontact0 = (CONTACT) You should use the same contact Information than the .CO.UK ones.
+     admincontact0 = (CONTACT)
+     techcontact0 = (CONTACT)
+     billingcontact0 = (CONTACT)
+     nameserver0 = (NAMESERVER)
+     nameserver1 = (NAMESERVER)
+
+The registrant of the .CO.UK domain will get an email that should be confirmed.
