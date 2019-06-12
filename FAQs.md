@@ -90,7 +90,7 @@ For more information on the different periods of the domain life cycle please ta
 https://wiki.hexonet.net/wiki/EU
 You can click on each period to get further information about the meaning of them.
 
-### 15. Is it not possible for customers to order .uk from our WHMCS and then the order can be processed by you after matching their details?
+### 15. Is it not possible for customers to order .uk from our WHMCS and then the order can be processed by you after matching their details? (RoR only applicable until the first week of July 2019)
 
 Unfortunately, .UK RoR is not possible via WHMCS. You would need to initiate the process via the control panel. If the domain is managed under HEXONET and you would want to register again at HEXONET, send an AddDomain command with same registrant contact handle (contact data) of the domain plus Auth/EPP code of the CO.UK domain.
 
