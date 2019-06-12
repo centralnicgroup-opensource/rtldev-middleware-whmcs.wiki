@@ -123,3 +123,11 @@ To register a .UK domain where the .CO.UK domain is not at HEXONET:
      nameserver1 = (NAMESERVER)
 
 The registrant of the .CO.UK domain will get an email that should be confirmed.
+
+**RoR .UK domains explained:**
+
+Currently and until 25th June 2019 at 06:00 BST, all the customer now have a .co.uk are able to buy the same domain in .uk. This domain is reserved for them only.
+So if you have test.co.uk at the moment, you will be able to buy test.uk, this domain is only reserved for you. 
+
+After 25th June 2019 at 06:00 BST you will lose this right and all the unregistered .uk domains will be available for all customers. 
+They will release the domains to the registrars who subscribed to this process in 5 batches, from July 1 to 5. 
