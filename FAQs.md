@@ -147,3 +147,32 @@ If your domain names are already managed by HEXONET, just follow the procedure (
 Can you please check your situation based on this article?: https://help.whmcs.com/
 Maybe activity logs provide something.
 If you're not using the current version of WHMCS, please try also an upgrade.
+
+### 18. When trying to register a .de domain with ID protection through WHMCS, we get the following error:
+Invalid attribute value; X-DE-ACCEPT-TRUSTEE-TAC not supported
+It doesn't seem like the WHMCS module uses X-DE-ACCEPT-TRUSTEE-TAC as it should. Is there any way to fix this?
+
+In our wiki, you find domain extensions and their configurations listed.
+https://wiki.hexonet.net/
+Check the "Addons" section for the domain extension, for .DE: https://wiki.hexonet.net/wiki/DE#Addons
+
+Uncheck the ID Protection Addon checkbox for domain extension .DE in the Domain Pricing Overview.
+You find this by navigating to `Setup > Products/Services > Domain Pricing`.
+
+### 19. What's the difference between WHOISTrustee and Trustee?
+
+Many country-based registries do not assign domain names the same way, and may require a "local presence" or "proxy service". This means registration could require a company/individual to be located in a particular country, or may require an administrative contact with a physical address in that particular country.
+
+So using our trustee service (which is NOT free of charge), would allow you to order such a ccTLD domain name if you're not located in a particular country.
+
+### 20. Here some short explanation about the ID Protecction Service: 
+https://www.eukhost.com/kb/what-is-domain-id-protection/
+
+It is available for the most gtlds at least, but using the ID Protection Service got superfluous as of GDPR. We and a lot of registries do no longer show sensitive information in whois data.
+
+To find if a TLD supports ID protection, execute the following command in the control panel:
+
+     COMMAND = QueryDomainOptions
+     DOMAIN0 = mydomain.com
+
+Check the Response then for Property "X-PROXY", if there's a value returned in there. the service is available.
