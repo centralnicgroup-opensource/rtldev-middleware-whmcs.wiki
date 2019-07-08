@@ -141,3 +141,9 @@ If your domain names are not yet managed by HEXONET, you have two possibilities:
 (2) If you have a lot of domains to transfer, a better idea might be to Transfer all domains first to HEXONET using our Control Panel and then using our WHMCS domain import addon (see the module list above). Before importing in WHMCS, just make sure all domain data is correct after having the transfer finished (-> contact details).
 
 If your domain names are already managed by HEXONET, just follow the procedure (2), but skip the step of transferring domain names using our Control Panel.
+
+### 17. When requested search results for a certain TLD (eg: .CO), it always displayed as not available (its not the case for rest of the TLDs). We have validated and the prices are entered correctly in Our WHMCS.ISPAPI is selected as a lookup provider.
+
+Can you please check your situation based on this article?: https://help.whmcs.com/
+Maybe activity logs provide something.
+If you're not using the current version of WHMCS, please try also an upgrade.
