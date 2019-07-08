@@ -130,4 +130,14 @@ Currently and until 25th June 2019 at 06:00 BST, all the customer now have a .co
 So if you have test.co.uk at the moment, you will be able to buy test.uk, this domain is only reserved for you. 
 
 After 25th June 2019 at 06:00 BST you will lose this right and all the unregistered .uk domains will be available for all customers. 
-They will release the domains to the registrars who subscribed to this process in 5 batches, from July 1 to 5. 
+They will release the domains to the registrars who subscribed to this process in 5 batches, from July 1 to 5.
+
+### 16. We have integrated the WHMCS billing system and intend to move our domain names to our hexonet reseller. How we can proceed?
+
+If your domain names are not yet managed by HEXONET, you have two possibilities:
+
+(1) Transfer every domain by "Single Transfer" into WHMCS ("Transfer" button on the entry page of your WHMCS instance). This is the best way if you just have a few domains.
+
+(2) If you have a lot of domains to transfer, a better idea might be to Transfer all domains first to HEXONET using our Control Panel and then using our WHMCS domain import addon (see the module list above). Before importing in WHMCS, just make sure all domain data is correct after having the transfer finished (-> contact details).
+
+If your domain names are already managed by HEXONET, just follow the procedure (2), but skip the step of transferring domain names using our Control Panel.
