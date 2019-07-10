@@ -52,7 +52,7 @@ Disable 'ID Protection' for .CA tld under <Your WHMCS admin area> Setup > Produc
 
 ### 9. .CA domain registration throws an error: DESCRIPTION=Object does not exist; Create the host on the Registry system before you assign it to a domain
 
-Your nameservers do not exist yet. Please create them and then try to register the domain.
+It might be the case that your nameservers do not exist yet. Please create them and then try to register the domain.
 This needs to be done at your domain managing registrar.
 
 ### 10. I want to transfer my domain to another HEXONET user. How can I initiate this transfer from WHMCS?
@@ -176,3 +176,9 @@ To find if a TLD supports ID protection, execute the following command in the co
      DOMAIN0 = mydomain.com
 
 Check the Response then for Property "X-PROXY", if there's a value returned in there. the service is available.
+
+### 22. How can I use my own nameservers for domain registrations? / 'Any domains registered can they be set to automatically be pointed to my custom DNS names so they work with my hosting account.'
+
+Yes, you can use your own nameservers. Login into your HEXONET account on the control panel > Click on your account name(top right corner of the page) > click on PRODUCTS > Domain Name Settings -> here you can configure your account with required information.
+
+Please also configure your default nameservers in your WHMCS.
