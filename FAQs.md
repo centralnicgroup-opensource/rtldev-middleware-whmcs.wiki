@@ -77,6 +77,7 @@ It is a regular transferlock after new registration. Usually, all gTLDs and nTLD
 you can check the 60d transferlock always via the whois. If the lock is also called "servertransferprohibited" in the whois and in our system, and the domain is new registered/transferred, you know that is the registry lock.
 
 ### 14. Why .EU domains have different expirations dates on WHMCS?
+(The following solution is only applicable until the version 1.8.1. From v1.8.2 the module's behaviour changed. See: Q#24)
 
 .EU is a special TLD that we handle differently than other TLDs:
 
@@ -197,7 +198,7 @@ Pricing importer module - v1.4 and < v1.4
 
 ####################################################################################
 
-With whmcs version 6x the following module versions are compatible:
+With whmcs versions 6x the following module versions are compatible:
 
 Registrar module - v1.0.52 and < v1.0.52
 
@@ -206,3 +207,11 @@ DomainChecker module - v7.2.3 and < v7.2.3
 Backorder module - v1.1.1 and < v1.1.1
 
 Pricing importer module - v2.3 and < v2.3
+
+### 24. _sync method updated since v1.8.2. What is the update?
+
+There had been a change in the ispapi registrar module included in v1.8.2 where we changed the sync of the expirydate for exceptional tlds. This is about the following line: https://github.com/hexonet/whmcs-ispapi-registrar/blob/master/registrars/ispapi/ispapi.php#L2522
+
+Q#14 about .eu is not applicable from this version any more.
+
+
