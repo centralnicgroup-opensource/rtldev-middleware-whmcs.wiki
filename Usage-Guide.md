@@ -392,38 +392,11 @@ This feature allows your customers to add DS and KEY records and set the maxSigL
 This module is no longer included in our registrar module.
 We have separated it as a standalone add-on module which is available [here](https://github.com/hexonet/whmcs-ispapi-domainimport/).
 
-
-##  Which version of our modules are compatible with WHMCS 5.X or 6.X?
-
-With WHMCS version 5x the following module versions are compatible:
-
-Registrar module - v1.0.43 and < v1.0.43
-
-DomainChecker module - v1.9.1 and < v1.9.1
-
-Backorder module - current available versions work only on (from 1.0.0) > WHMCS 5
-
-Pricing importer module - v1.4 and < v1.4
-
-####################################################################################
-
-With whmcs version 6x the following module versions are compatible:
-
-Registrar module - v1.0.52 and < v1.0.52
-
-DomainChecker module - v7.2.3 and < v7.2.3
-
-Backorder module - v1.1.1 and < v1.1.1
-
-Pricing importer module - v2.3 and < v2.3
-
-
 ## Support
 
 If you cannot find what you need here, please visit our online wiki or contact our support and we will be happy to assist you.
 - **Wiki:** wiki.hexonet.net
 - **Technical Support:** https://hexonet.support or help@hexonet.support
-
 
 
 
