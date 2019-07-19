@@ -210,8 +210,15 @@ Pricing importer module - v2.3 and < v2.3
 
 ### 24. _sync method updated since v1.8.2. What is the update?
 
-There had been a change in the ispapi registrar module included in v1.8.2 where we changed the sync of the expirydate for exceptional tlds. This is about the following line: https://github.com/hexonet/whmcs-ispapi-registrar/blob/master/registrars/ispapi/ispapi.php#L2522
+There had been a change in the ispapi registrar module included in v1.8.2 where we changed the sync of the expirydate for exceptional TLDs. This is about the following line: https://github.com/hexonet/whmcs-ispapi-registrar/blob/master/registrars/ispapi/ispapi.php#L2522
 
-Q#14 about .eu is not applicable from this version any more.
+Q#14 about .eu is not applicable from this version anymore.
 
+### 25. Can we somehow make all domains use our nameservers directly after transfer?
+
+During transfer checkout, the nameserver fields will be pre-filled with your default nameservers if you configured them in your WHMCS. Customer can then checkout with the pre-filled your default nameservers. Please configure your nameservers in your WHMCS.
+
+### 26. Does WHMCS support changing nameservers while transfer in domains?
+
+Yes, during the transfer checkout, the customer can choose the nameservers. The default nameservers configured in WHMCS are pre-filled.
 
