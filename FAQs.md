@@ -222,3 +222,11 @@ During transfer checkout, the nameserver fields will be pre-filled with your def
 
 Yes, during the transfer checkout, the customer can choose the nameservers. The default nameservers configured in WHMCS are pre-filled.
 
+### 27. We're using your ISPAPI registrar module for WHMCS.
+It seems like whenever a client orders a transfer of a domain, and the transfer is completed, the domain is still using the old nameservers. This is confusing for a lot of our clients.
+Can we somehow make all domains use our nameservers directly after transfer?
+
+Our API accepts the new values (i.e nameservers in your case) with transferdomain command. But our system does not process those new values for certain reasons. If the new nameservers that come in with transferdomain are not configured for any reason, the domain will go offline after a successful transfer. To avoid such issues, we do not process those nameservers.
+
+Unfortunately, you have to modify the nameservers manually after the successful transfer of a domain.
+(HM-563)
