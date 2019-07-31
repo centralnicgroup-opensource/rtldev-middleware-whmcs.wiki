@@ -228,3 +228,7 @@ Our API accepts the new values (i.e nameservers in your case) with transferdomai
 
 Unfortunately, you have to modify the nameservers manually after the successful transfer of a domain.
 (HM-563)
+
+### 28. Additional fields are not required during transfers (in most cases). How can I remove them/hide them during transfer orders?
+
+Additional fields are not needed during domain transfers. But this is by default presented by WHMCS. They explained the [here](https://requests.whmcs.com/topic/additional-fields-in-domain-transfers). Via our API the additional fields during the transfers are ignored.
