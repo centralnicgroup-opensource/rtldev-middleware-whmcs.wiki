@@ -232,3 +232,5 @@ Unfortunately, you have to modify the nameservers manually after the successful 
 ### 28. Additional fields are not required during transfers (in most cases). How can I remove them/hide them during transfer orders?
 
 Additional fields are not needed during domain transfers. But this is by default presented by WHMCS. They explained the [here](https://requests.whmcs.com/topic/additional-fields-in-domain-transfers). Via our API the additional fields during the transfers are ignored.
+NOTE: Workaround to remove the additional fields during transfers is not supported by our API nor by WHMCS.(565) (In the conf/cart pages, it is impossible to know if the order placed is for transfer domain or register domain)
+WHMCS has to change this behavior.
