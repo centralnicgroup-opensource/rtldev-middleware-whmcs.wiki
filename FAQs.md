@@ -234,3 +234,31 @@ Unfortunately, you have to modify the nameservers manually after the successful 
 Additional fields are not needed during domain transfers. But this is by default presented by WHMCS. They explained the [here](https://requests.whmcs.com/topic/additional-fields-in-domain-transfers). Via our API the additional fields during the transfers are ignored.
 NOTE: Workaround to remove the additional fields during transfers is not supported by our API nor by WHMCS.(565) (In the conf/cart pages, it is impossible to know if the order placed is for transfer domain or register domain)
 WHMCS has to change this behavior.
+
+
+### 29. As far as I know the price of any registration/renewal for more than one year is multiplied by the number of that year. For example, registering a .com domain for one year is 10.89 USD, so 5 year is 10.89*5. Does this rule apply to all of the domains accepting more than one year process? are there any exceptions?
+
+Prices must be calculated based on relations.
+
+On the control panel please execute 'StatusUser' command to see the pricing relations.
+
+      COMMAND = StatusUser
+
+For any product (Domain, SSL, PremiumDNS) registration prices are calculated by considering Setup + Annual Price.
+Renewal price is nothing but 'Annual price' here.
+
+This is for one-year registration and renewal price calculation.
+
+For two year registration period=> 2*(Setup + Annual prices). The same procedure of calculation, of course, for rest of the years (3,4,5..10)
+
+There are exceptions. If you find the price relation particularly for any year, you need to take that price (setup+annual). For example,  PRICE_CLASS_DOMAIN_COM_ANNUAL2, meaning, this is a price relation for 2years. Condition for this kind of relation is that SETUP relation should be also as follows: PRICE_CLASS_DOMAIN_COM_SETUP2. Otherwise, this kind of pricing relation should be ignored and apply the above-explained calculation.
+
+If you would like to check the supported registration periods by any domain, please execute 'QueryDomainOptions' command on the control panel.
+
+(For example, .DE domains only support 1Y and 1M registration periods).
+
+     COMMAND = QueryDomainOptions
+     DOMAIN0 = example.com
+
+You can use the control panel to calculate pricing for different registration periods. It may be helpful for you.
+Control Panel > Bottom left ""Reseller Controls" > "Reseller Settings" > "Price Plan"> "Plan Editor"
