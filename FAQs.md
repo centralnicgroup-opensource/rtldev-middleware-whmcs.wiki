@@ -262,3 +262,11 @@ If you would like to check the supported registration periods by any domain, ple
 
 You can use the control panel to calculate pricing for different registration periods. It may be helpful for you.
 Control Panel > Bottom left ""Reseller Controls" > "Reseller Settings" > "Price Plan"> "Plan Editor"
+
+### 30. We have customers who are using o365 for mails and the would often contact us to add some more entries on their dns. Can you please let us know how can we add the SRV option?
+
+Our ISPAPI registrar module makes it possible to support SRV record into your WHMCS.
+
+Please visit the following link for more information:
+
+https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Usage-Guide#srv-records-support
