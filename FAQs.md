@@ -270,3 +270,5 @@ Our ISPAPI registrar module makes it possible to support SRV record into your WH
 Please visit the following link for more information:
 
 https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Usage-Guide#srv-records-support
+
+WHMCS does not support this record type yet: https://requests.whmcs.com/topic/add-srv-records-through-dns-management-interface-in-clientarea-in-whmcs
