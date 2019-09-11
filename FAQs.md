@@ -139,7 +139,7 @@ If your domain names are not yet managed by HEXONET, you have two possibilities:
 
 (1) Transfer every domain by "Single Transfer" into WHMCS ("Transfer" button on the entry page of your WHMCS instance). This is the best way if you just have a few domains.
 
-(2) If you have a lot of domains to transfer, a better idea might be to Transfer all domains first to HEXONET using our Control Panel and then using our WHMCS domain import addon (see the module list above). Before importing in WHMCS, just make sure all domain data is correct after having the transfer finished (-> contact details).
+(2) If you have a lot of domains to transfer, a better idea might be to Transfer all domains first to HEXONET using our Control Panel and then using our WHMCS domain import addon. Before importing in WHMCS, just make sure all domain data is correct after having the transfer finished (-> contact details).
 
 If your domain names are already managed by HEXONET, just follow the procedure (2), but skip the step of transferring domain names using our Control Panel.
 
