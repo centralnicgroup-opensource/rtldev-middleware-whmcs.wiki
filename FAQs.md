@@ -273,8 +273,7 @@ https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Usage-Guide#srv-records-s
 
 WHMCS does not support this record type yet: https://requests.whmcs.com/topic/add-srv-records-through-dns-management-interface-in-clientarea-in-whmcs
 
-### 31. I am able to register .DK domain as an invidual/private client. Once the company name entered and tried to register, the system gives an error:  INVALID CONTACT [OWNERCONTACT (Missing required attribute; VATID REQUIRED FOR ORGANIZATION)]. It seems that your system thinks, organization is trying to register the .DK domain.
-How can I solve this issue?
+### 31. I am able to register .DK domain as an invidual/private client. Once the company name entered and tried to register, the system gives an error:  INVALID CONTACT [OWNERCONTACT (Missing required attribute; VATID REQUIRED FOR ORGANIZATION)]. It seems that your system thinks, organization is trying to register the .DK domain. How can I solve this issue?
 
 When a company name found in the user contact details, the contact is considered as an organization. Therefore, our system looks for VAT ID.
 
