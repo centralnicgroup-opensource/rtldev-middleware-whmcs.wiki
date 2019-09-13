@@ -281,3 +281,9 @@ When a company name found in the user contact details, the contact is considered
 In order to send VAT ID from WHMCS, please have configure .DK domain additional fields in to your whmcs.
 
 If you would like to register as an individual, please do not include organization name.
+
+### 32. There is a problem with searching domains. No matter what I search I get : “xxx.aaa.pro is unavailable”. Is that an issue with your plugin or whmcs?
+
+XXX is a TLD. 
+TLDs are not supported as domain names. In addition, .PRO requires at least 4 characters to be a valid domain name.
+
