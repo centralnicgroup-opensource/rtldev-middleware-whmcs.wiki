@@ -286,7 +286,7 @@ If you would like to register as an individual, please do not include organizati
 XXX is a TLD. 
 TLDs are not supported as domain names. In addition, .PRO requires at least 4 characters to be a valid domain name.
 
-### 32.  We lost control of the renewal process and the customer is lost between us, you and dk-hostmaster. We would like to gain control over the domain again. How can we do it?
+### 32.  We lost control of the renewal process of a .DK domain and the customer is lost between us, you and dk-hostmaster. We would like to gain control over the domain again. How can we do it?
 
 .DK domain is a special TLD.
 
