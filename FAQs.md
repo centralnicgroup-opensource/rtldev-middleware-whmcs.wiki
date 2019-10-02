@@ -275,14 +275,30 @@ WHMCS does not support this record type yet: https://requests.whmcs.com/topic/ad
 
 ### 31. I am able to register .DK domain as an invidual/private client. Once the company name entered and tried to register, the system gives an error:  INVALID CONTACT [OWNERCONTACT (Missing required attribute; VATID REQUIRED FOR ORGANIZATION)]. It seems that your system thinks, organization is trying to register the .DK domain. How can I solve this issue?
 
-When a company name found in the user contact details, the contact is considered as an organization. Therefore, our system looks for VAT ID.
+When a company name found in the user contact details, the contact is considered as an organization. Therefore, our system looks for a VAT ID.
 
-In order to send VAT ID from WHMCS, please have configure .DK domain additional fields in to your whmcs.
+In order to send VAT ID from WHMCS, please have configured.DK domain additional fields into your whmcs.
 
 If you would like to register as an individual, please do not include organization name.
 
-### 32. There is a problem with searching domains. No matter what I search I get : “xxx.aaa.pro is unavailable”. Is that an issue with your plugin or whmcs?
+### 32. There is a problem with searching domains. No matter what I search I get: “xxx.aaa.pro is unavailable”. Is that an issue with your plugin or whmcs?
 
 XXX is a TLD. 
 TLDs are not supported as domain names. In addition, .PRO requires at least 4 characters to be a valid domain name.
+
+### 32.  We lost control of the renewal process and the customer is lost between us, you and dk-hostmaster. We would like to gain control over the domain again. How can we do it?
+
+.DK domain is a special TLD.
+
+In order to get the domain under HEXONET management/yours, execute the TransferDomain command in the control panel. Auth code is not required in this case.
+
+Why not via WHMCS?: Because WHMCS enforces the Auth code to be submitted with transfers and the transfer request may get rejected in case of auth submission.
+
+Please execute the following in the control panel:
+
+     Command = TransferDomain
+     Domain = <your domain>
+
+Once the transfer is successful, you can import and manage the domain into your WHMCS by using our ISPAPI Domain import addon or entry manually.
+
 
