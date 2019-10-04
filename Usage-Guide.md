@@ -104,13 +104,6 @@ Inter-Registrar Transfer Policy (IRTP). It governs the domain name transfers bet
 
 Have a read more about IRTP [here](https://wiki.hexonet.net/wiki/IRTP)
 
-TODO
-Option one
-how to configure
-Option two
-what happens exactly by setting up this option
-also, explain about parameters
-
 IRTP handling is supported in WHMCS. We have adapted our ISPAPI registrar module to support it.
 We have introduced two Options in the registrar module configuration settings.
 
