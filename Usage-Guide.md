@@ -98,6 +98,27 @@ It is also possible to use a restrictive role user. Here the list of commands or
 * ResendSSLCertEmail
 * CheckAuthentication
 
+### Domain Contact Verification / IRTP
+
+Inter-Registrar Transfer Policy (IRTP). It governs the domain name transfers between ICANN registrars. The IRTP includes changes to domain ownership. Small changes to a domain name’s registrar first name, last name, organization, and email address trigger the validation process.
+
+Have a read more about IRTP [here](https://wiki.hexonet.net/wiki/IRTP)
+
+IRTP handling is supported in WHMCS. We have adapted our ISPAPI registrar module to support it.
+We have introduced two Options in the registrar module configuration settings.
+
+TODO:
+
+"You have to obtain verifiable DA status to act on behalf of the new registrant of a domain name. To do that:
+
+    navigate on the control panel: Reseller Settings > Domain Settings. Under the "gTLD Inter-Registrar Transfer Policy" section first read the terms, implement the legal changes, and finally verify your Designated Agent status and your wish to alter the ModifyDomain command for IRTP compliance.
+
+    Whenever your customer evokes a material change of registrant, the Reseller must submit the change as the DA for the new registrant.
+
+    The prior (old) registrant will always be sent an authorization email, and they will have fourteen (14) days to confirm the change.
+
+    The opt-out of the sixty (60) transfer lock is enabled for module Resellers by default. However, if a Reseller wishes to opt-IN (disable the automatic opt-out) to the registrar transfer lock so that they can immediately process Change of Registrant requests with added security (for Change of Registrant when email addresses are not working), resellers can simply enable the checkbox stating "Disable the automatic opt-out. Registrant changes are processed in realtime, but domains will also get transfer-locked for 60 days. Dependant on fallback being enabled."
+
 ## Nameservers
 
 If you want to use DNS, URL or Email forwarding, domains must resolve to the ISPAPI nameserver cluster (**ns1.ispapi.net, ns2.ispapi.net, ns3.ispapi.net**).
