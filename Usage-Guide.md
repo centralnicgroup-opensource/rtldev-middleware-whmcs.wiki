@@ -106,7 +106,7 @@ Have a read more about IRTP [here](https://wiki.hexonet.net/wiki/IRTP)
 
 IRTP handling is supported in WHMCS since version 7.6. We have adapted our ISPAPI registrar module to support the feature.
 
-We have introduced two options in the registrar module configuration settings. (<WHMCS admin area> Setup > Products/Services > Domain Registrars > ISPAPI > Configure)
+We have introduced two options in the registrar module configuration settings. (`<WHMCS admin area> Setup > Products/Services > Domain Registrars > ISPAPI > Configure`)
 
      Options One: Check to use IRTP feature from our API.
      Options Two: Check to act as Designated Agent for all contact changes. Ensure you understand your role and responsibilities before checking this option.
