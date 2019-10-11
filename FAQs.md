@@ -307,3 +307,6 @@ In general, we set the 'expiry date' to the date until the domain was paid. usua
 Your domain is now under the renewal grace period. Meaning your domain will be deleted from our system after 44 days from the expiration date. Please have read our Wiki - https://wiki.hexonet.net/wiki/CA (see Periods section)
 The expiration date in our system will be synced with the date at the registry after 44 days if you renew the domain until then. If not the domain will get deleted from our system and at the registry on that date. (Failure period)
 
+### 35. My domain got renewed even though my HEXONET account is set to 'AUTOEXPIRE'. Why?
+
+If the domain was already registered before setting the default renewal mode to AUTOEXPIRE, this setting won't affect that domain.
