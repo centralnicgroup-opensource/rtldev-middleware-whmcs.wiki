@@ -115,7 +115,7 @@ We have introduced two options in the registrar module configuration settings. (
 
 In order to handle the IRTP process from our API, you have obtained verifiable DA status to act on behalf of the new registrant of a domain name.
 
-* "navigate on the control panel: `Reseller Settings > Domain Settings`. Under the "gTLD Inter-Registrar Transfer Policy" section first read the terms, implement the legal changes, and finally verify your Designated Agent status and your wish to alter the ModifyDomain command for IRTP compliance.
+* "navigate on the control panel: `Reseller Controls > Product Settings > Domain Settings`. Under the "gTLD Inter-Registrar Transfer Policy" section first read the terms, implement the legal changes, and finally verify your Designated Agent status and your wish to alter the ModifyDomain command for IRTP compliance.
 
 * Whenever your customer evokes a material change of registrant, the Reseller must submit the change as the DA for the new registrant.
 
