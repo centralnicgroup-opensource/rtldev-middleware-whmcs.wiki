@@ -25,7 +25,11 @@ If you want to use the “TestMode”, you have to create your OTE account here:
 
 ![configuration](https://www.hexonet.net/files/whmcs/registrar/configuration.png)
 
-> **Make sure that the account you are using is set to renewal mode AUTOEXPIRE in your Control Panel, otherwise, domains might be renewed without being paid for by the customer**
+> **Make sure that the account you are using is set to renewal mode 'Expire Domain' (AUTOEXPIRE) in your Control Panel, otherwise, domains might be renewed without being paid for by the customer**
+
+To set renewal mode, navigate on Control Panel: click on your user name at top right ` > Products > Domain Name Settings > Renewal Mode for New Domains > select 'Expire Domain' > click on 'Save'`
+
+Note: The renewal mode setting is only applied on the new domain registrations in your account.
 
 ### Using restrictive role user
 
