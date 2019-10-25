@@ -310,3 +310,7 @@ The expiration date in our system will be synced with the date at the registry a
 ### 35. My domain got renewed even though my HEXONET account is set to 'AUTOEXPIRE'. Why?
 
 If the domain was already registered before setting the default renewal mode to AUTOEXPIRE, this setting won't affect that domain.
+
+### 36. For my domain the registrar shown as "1 Api GmbH" instead of HEXONET. Why is that?
+
+It is our in-house registrar company, so that is why it shows up as the official registrar.
