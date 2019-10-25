@@ -319,4 +319,15 @@ It is our in-house registrar company, so that is why it shows up as the official
 
 WHMCS checks for credit balance of your client first to automate transfer operation triggered by him/her.
 Without client's credit balance, the transfer would not be triggered automatically.
- 
+
+### 38. I am not able to register .ONG domains via WHMCS. Why?
+
+.ONG domain registration is a special case. You need to register .NGO domain to get .ONG domain. The both TLDs are technically bundled. 
+For more information please have a read here - https://wiki.hexonet.net/wiki/NGO
+
+
+.ONG domain can automatically be registered when a .NGO domain is registered.
+But .ONG domain cannot be (seen)/maintained in our system. Since .ONG and .NGO are bundled, managing .NGO domain also effects the .ONG domain maintenance automatically.
+
+If you want to particularly manage/have it in your account a .ONG domain, the domain should be using HEXONET nameservers and DNS zone. If that is the case we can manually import the .ONG domain into our system and make it possible for you to maintain it.
+
