@@ -314,3 +314,9 @@ If the domain was already registered before setting the default renewal mode to 
 ### 36. For my domain the registrar shown as "1 Api GmbH" instead of HEXONET. Why is that?
 
 It is our in-house registrar company, so that is why it shows up as the official registrar.
+
+### 37. None of renew and transfer request done automatically from whmcs when users place and order for transfer and renew, I have to renew it manually by hexonet panel or click on renew on whmcs. My cronjobs are running perfectly. Domainy Sync is checked in WHMCS. Why these operations are not automated when an order is placed?
+
+WHMCS checks for credit balance of your client first to automate transfer operation triggered by him/her.
+Without client's credit balance, the transfer would not be triggered automatically.
+ 
