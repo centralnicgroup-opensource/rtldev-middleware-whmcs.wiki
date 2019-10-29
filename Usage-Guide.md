@@ -180,7 +180,7 @@ In order to provide this additional fields on the registration page and map them
 
 > From WHMCS 7.0 on, to add new additional domains fields, create a new file named additionalfields.php within the /resources/domains/ directory.
 
-### Activate our default configuration (available since v2.x.x)###
+### Activate our default configuration (available since v2.x.x) ###
 
 Add the below code at the end of the above mentioned additionaldomainfields.php:
 
