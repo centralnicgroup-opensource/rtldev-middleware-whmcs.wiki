@@ -172,82 +172,38 @@ We have several widgets that are available [here](https://github.com/hexonet?utf
 
 ## Additional domain fields
 
-The registration of some extensions requires sometimes additional domain fields. (e.g. Legal Type and CIRA Agreement for .CA domain)
+The registration of some domain extensions requires sometimes additional domain fields (e.g. Legal Type and CIRA Agreement for .CA domain).
 
-In order to provide this additional fields on the registration page and map them with our module, you have to extend the **$additionaldomainfields** array.
+In order to provide this additional fields on the registration page and map them with our module, you have to  inject our HEXONET specific configuration in the **$additionaldomainfields** array.
 
 > Prior to WHMCS 7.0, this file was located at /includes/additionaldomainfields.php
 
 > From WHMCS 7.0 on, to add new additional domains fields, create a new file named additionalfields.php within the /resources/domains/ directory.
 
-Our module supports the following config fields: **Ispapi-Name**, **Ispapi-Options**, **Ispapi-Replacements**, **Ispapi-IgnoreForCountries**, and **Ispapi-Eval**.
+### Activate our default configuration ###
 
- * **Ispapi-Name** (string): Name of the parameter in Ispapi 
+Add the below code at the end of the above mentioned additionaldomainfields.php:
 
- * **Ispapi-Options** (string): Comma-separated list of parameter values, the order must match the ones in **Options**. The mapping of values from **Options** to **Ispapi-Options** is stored in **Ispapi-Replacements**
+```php
+$ipath = implode(DIRECTORY_SEPARATOR, array(ROOTDIR, "modules", "registrars", "ispapi", "additionalfields.php"));
+if (file_exists($ipath)){
+        include $ipath;
+}
+```
+
+This will activate the logic to load HEXONET's default configuration of additional domain fields.
+If you want to customize a configuration, just copy the code of the appropriate domain extension out of the folder `/modules/registrars/ispapi/additionalfields` and add it AFTER the above code and apply your customizing.
+
+Our module supports the following configuration properties (just for your understanding):
+
+ * **Ispapi-Name** (string): Name of the parameter in our backend system API 
+
+ * **Ispapi-Options** (string): Comma-separated list of parameter values, the order must match the ones provided in property **Options**. The mapping of values from **Options** to **Ispapi-Options** is stored in **Ispapi-Replacements**
 
  * **Ispapi-Replacements** (array): If the parameter value is a valid key of this array, it gets replaced by the respective value. Indirect use via Ispapi-Options is preferred, direct use makes sense to map older values for backward compatibility.
 
  * **Ispapi-Eval** (string): PHP code to execute, the parameter value after all replacements is stored in $value 
 
-In our module, you will find a file named “additionaldomainfields_sample.php” containing a lot of preconfigured extensions running with our systems. (updated on a regular basis) This file will assist you configuring the WHMCS additional domain fields.
-
-Examples:
-
-	// Maps the "Application Purpose" value on the Ispapi parameter
-	// "X-US-NEXUS-APPPURPOSE". 
-	// e.g. for "Government purposes": X-US-NEXUS-APPPURPOSE=P5 
-	$additionaldomainfields[".us"][] = array( 
-                	"Name" => "Application Purpose", 
-                	"Type" => "dropdown", 
-                	"Ispapi-Name" => "X-US-NEXUS-APPPURPOSE", 
-                	"Ispapi-Options" => ",P1,P2,P3,P4,P5", 
-                	"Options" => ",P1 - Business use for profit,P2 - Non-profit business; club; association; religious organization; etc.,P3 - Personal Use,P4 - Educational purposes,P5 - Government purposes", 
-                	"Default" => "", 
-                	"Required" => true
-
-	// Maps the "Nexus Country" value on the Ispapi parameter
-	// "X-US-NEXUS-VALIDATOR", converting to uppercase. 
-	// e.g. for "de": X-US-NEXUS-VALIDATOR=DE 
-	$additionaldomainfields[".us"][] = array( 
-        	"Name" => "Nexus Country", 
-        	"Type" => "text", 
-        	"Description" => "<div>Specify the two-letter country-code of the registrant (if Nexus Category is either C31 or C32).</div>", 
-        	"Size" => "2", 
-        	"Default" => "", 
-        	"Required" => false, 
-        	"Ispapi-Name" => "X-US-NEXUS-VALIDATOR", 
-        	"Ispapi-Eval" => '$value = strtoupper($value);' 
-	);
-
-For .it:
-
-	// Custom local presence service for .it 
-	$my_local_presence = array( 
-		"FIRSTNAME" => "John", 
-		"LASTNAME" => "Doe", 
-		"ORGANIZATION" => "Local Presence", 
-		"STREET" => "Via Presence 123", 
-		"CITY" => "Milano", 
-		"STATE" => "MI", 
-		"ZIP" => "12345", 
-		"COUNTRY" => "IT", 
-		"PHONE" => "+39.123456", 
-		"EMAIL" => 'info@localprecense.it' 
-	); 
-
-	$additionaldomainfields[".it"][] = array( 
-		"Name" => "Local Presence", 
-		"Type" => "dropdown", 
-		"Options" => ",Use Local Presence Service", 
-		"Default" => "", 
-		"Required" => false, 
-		"Ispapi-Options" => "0,1", 
-		"Ispapi-Eval" => 'if ( $value ) { 
-		        $command["OWNERCONTACT0"] = $my_local_presence; 
-		        $command["ADMINCONTACT0"] = $my_local_presence; 
-		}' 
-	);
 
 ## HEXONET as Lookup Provider
 
