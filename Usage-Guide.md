@@ -192,8 +192,13 @@ if (file_exists($ipath)){
 ```
 
 This will activate the logic to load HEXONET's default configuration of additional domain fields.
-If you want to customize a configuration, just copy the code of the appropriate domain extension out of the folder `/modules/registrars/ispapi/additionalfields` and add it AFTER the above code and apply your customizing.
+
+### Customize our default configuration ###
+If you want to customize an additional domain field configuration, just copy the code of the appropriate domain extension out of the folder `/modules/registrars/ispapi/additionalfields` and add it *AFTER* the above code and apply your customizing.
+
 Ensure to replace `$tld` in the copied code snippet with the lower case domain extension e.g. `.com` otherwise it won't work.
+
+### Special configuration properties ###
 
 Our module supports the following configuration properties (just for your understanding):
 
