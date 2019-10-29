@@ -195,7 +195,7 @@ This will activate the logic to load HEXONET's default configuration of addition
 
 ### Customize our default configuration ###
 
-If you want to customize an additional domain field configuration, just copy the code of the appropriate domain extension out of the folder `/modules/registrars/ispapi/additionalfields` and add it *AFTER* the above code and apply your customizing.
+If you want to customize an additional domain field configuration, just copy the code of the appropriate domain extension out of the folder `/modules/registrars/ispapi/additionalfields` and add it *AFTER* the above mentioned code and apply your customizing. Please do not apply changes to our default configuration files as these changes will be lost when upgrading our registrar module to a newer version.
 
 Ensure to replace `$tld` in the copied code snippet with the lower case domain extension e.g. `.com` otherwise it won't work.
 
