@@ -180,7 +180,7 @@ In order to provide this additional fields on the registration page and map them
 
 > From WHMCS 7.0 on, to add new additional domains fields, create a new file named additionalfields.php within the /resources/domains/ directory.
 
-### Activate our default configuration ###
+### Activate our default configuration (available since v2.x.x)###
 
 Add the below code at the end of the above mentioned additionaldomainfields.php:
 
@@ -194,6 +194,7 @@ if (file_exists($ipath)){
 This will activate the logic to load HEXONET's default configuration of additional domain fields.
 
 ### Customize our default configuration ###
+
 If you want to customize an additional domain field configuration, just copy the code of the appropriate domain extension out of the folder `/modules/registrars/ispapi/additionalfields` and add it *AFTER* the above code and apply your customizing.
 
 Ensure to replace `$tld` in the copied code snippet with the lower case domain extension e.g. `.com` otherwise it won't work.
