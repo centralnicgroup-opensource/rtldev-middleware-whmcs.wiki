@@ -216,11 +216,11 @@ Q#14 about .eu is not applicable from this version anymore.
 
 ### 25. Can we somehow make all domains use our nameservers directly after transfer?
 
-During transfer checkout, the nameserver fields will be pre-filled with your default nameservers if you configured them in your WHMCS. Customer can then checkout with the pre-filled your default nameservers. Please configure your nameservers in your WHMCS.
+27
 
 ### 26. Does WHMCS support changing nameservers while transfer in domains?
 
-Yes, during the transfer checkout, the customer can choose the nameservers. The default nameservers configured in WHMCS are pre-filled.
+27
 
 ### 27. We're using your ISPAPI registrar module for WHMCS. It seems like whenever a client orders a transfer of a domain, and the transfer is completed, the domain is still using the old nameservers. This is confusing for a lot of our clients. Can we somehow make all domains use our nameservers directly after transfer?
 
