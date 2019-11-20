@@ -35,6 +35,19 @@ Note: The renewal mode setting is only applied on the new domain registrations i
 
 It is also possible to use a restrictive role user. Here the list of commands ordered by whmcs module, that you need to whitelist to be able to use the modules.
 
+*whmcs-ispapi-premiumdns*
+* StatusUser
+* CreatePremiumDNS
+* StatusDNSZone
+* UpgradePremiumDNS
+* PayPremiumDNSRenewal
+* UpdateDNSZone
+* QueryDomainRepositoryInfo
+* StatusDomain
+* StatusPremiumDNS
+* QueryDNSZoneStats
+* ModifyDomain
+
 *whmcs-ispapi-pricingimporter*
 * CheckAuthentication
 * QueryUserClassList
