@@ -18,7 +18,7 @@ This role user will only be able to execute the WHMCS needed commands.
 
 * Copy and paste the following block of commands in the "Access Control" section:
 
-    _Please remove any default commands listed in the Control Panel input field. We recommend using only the  commands listed [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Usage-Guide#using-restrictive-role-user). e.g.
+Please remove **any** default commands listed in the Control Panel input field. We recommend using only the  commands listed [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Usage-Guide#using-restrictive-role-user). e.g.
 
             CheckDomains():ALLOW
             CheckAuthentication():ALLOW 
