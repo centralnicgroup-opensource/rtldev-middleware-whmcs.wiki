@@ -18,40 +18,12 @@ This role user will only be able to execute the WHMCS needed commands.
 
 * Copy and paste the following block of commands in the "Access Control" section:
 
-    _Please remove any default commands listed in the Control Panel input field. We recommend using only the following commands._
+    _Please remove any default commands listed in the Control Panel input field. We recommend using only the  commands listed [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Usage-Guide#using-restrictive-role-user). e.g.
 
-            CheckDomain():ALLOW
             CheckDomains():ALLOW
             CheckAuthentication():ALLOW 
             QueryDomainSuggestionList():ALLOW
             AddDomain():ALLOW
-            TransferDomain():ALLOW
-            StatusDomain():ALLOW
-            TradeDomain():ALLOW
-            ModifyDomain():ALLOW
-            PushDomain():ALLOW
-            DeleteDomain():ALLOW
-            RenewDomain():ALLOW
-            PayDomainRenewal():ALLOW
-            StatusDomainTransfer():ALLOW
-            StatusContact():ALLOW
-            ModifyContact():ALLOW
-            DENIC_CreateAuthInfo1():ALLOW
-            QueryDNSZoneRRList():ALLOW
-            UpdateDNSZone():ALLOW
-            AddNameserver():ALLOW
-            ModifyNameserver():ALLOW
-            DeleteNameserver():ALLOW
-            QueryObjectLogList():ALLOW
-            StatusObjectLog():ALLOW
-            ConvertIDN():ALLOW
-            AddDomainApplication():ALLOW
-            StatusDomainApplication():ALLOW
-            RequestDomainAuthInfo():ALLOW
-            StatusUser():ALLOW
-            StatusAccount():ALLOW
-            SetEnvironment():ALLOW
-            ExecuteOrder():ALLOW
 
 * Continue to the "IP Restriction" step and enter the IP of your server (which contains your WHMCS installation)
 * Login to your WHMCS Backend and replace your Hexonet username with your role user.
