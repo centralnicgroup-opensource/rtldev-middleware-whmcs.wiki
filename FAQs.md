@@ -331,3 +331,6 @@ But .ONG domain cannot be (seen)/maintained in our system. Since .ONG and .NGO a
 
 If you want to particularly manage/have it in your account a .ONG domain, the domain should be using HEXONET nameservers and DNS zone. If that is the case we can manually import the .ONG domain into our system and make it possible for you to maintain it.
 
+### 39. I am unable to transfer premium domains via whmcs using your registrar module. The api throws the following error: Retry Response: Missing required attribute; CLASS=PREMIUM_DONUTS_BBB+ required for Transfer of Premium Domain. How can solve this?
+
+Unfortunately, WHMCS does not support Premium Domain Transfers. Once the WHMCS supports this feature, we can include the functionality in our registrar module.
