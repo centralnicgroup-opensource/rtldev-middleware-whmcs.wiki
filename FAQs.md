@@ -334,3 +334,23 @@ If you want to particularly manage/have it in your account a .ONG domain, the do
 ### 39. I am unable to transfer premium domains via whmcs using your registrar module. The api throws the following error: Retry Response: Missing required attribute; CLASS=PREMIUM_DONUTS_BBB+ required for Transfer of Premium Domain. How can solve this?
 
 Unfortunately, WHMCS does not support Premium Domain Transfers. Once the WHMCS supports this feature, we can include the functionality in our registrar module.
+
+### 40. Whois lookup is not supported for .africa. This is the warning we are getting >> WHOIS Lookups cannot be performed for the TLD .africa
+
+
+The whois URL for .africa provided by WHMCS is outdated. 
+
+Please create a 'whois.json' file under <path your WHMCS>resources/domains/    (this path is only available from WHMCS version 7.0) 
+
+and add the following code:
+
+    [
+        {
+            "extensions": ".africa",
+            "uri": "socket://africa-whois.registry.net.za",
+            "available": "Available"
+        }
+    ]
+
+Note: DO NOT modify dist.whois.json.
+
