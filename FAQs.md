@@ -342,7 +342,7 @@ The whois URL for .africa provided by WHMCS is outdated.
 
 Please create a 'whois.json' file under <path your WHMCS>resources/domains/    (this path is only available from WHMCS version 7.0) 
 
-and add the following code:
+and add the following code: example:
 
     [
         {
@@ -353,4 +353,36 @@ and add the following code:
     ]
 
 Note: DO NOT modify dist.whois.json.
+
+### 41. After the .COM domain transferred successfully, the domain has no contact data in your system. I tried to update and send modify domain command via WHMCS, but your API gives the following error: ... TOO FEW ADMIN CONTACTS
+Another issue: I am not able to update the nameservers after domain transfer. API throws the same error as above. What is the reason for missing contacts? How can I fix it?
+
+The origin of all the issues you've recognized, is: The registry behind .COM/.NET is a so-called THIN registry. That means we cannot simply get the contact data from the registry after the transfer is finished. In that case, our backend system tries to get the contact data from WHOIS. If the WHOIS does not contain contact data, it's impossible to create contacts in our system for domains. This is a rather common issue we have as the WHOIS doesn’t contain much information any more since GDPR. So finally, transferred domains in such a case have probably no contacts assigned. 
+
+That's why you're getting errors like "... TOO FEW ADMIN CONTACTS" when updating/adding nameservers or "Missing required attribute: COUNTRY of OWNERCONTACT0".
+
+WHMCS contact update page tries also to update all data of the registrant which conflicts with IRTP for several extensions as a Trade is then necessary.
+
+So, the only working way is to transfer the domains and then to add the missing contacts in the way(Bulk Updating using our Control Panel).
+
+Then, it is possible to update the domains as desired.
+
+Your workaround currently is to update the contacts manually after the transfer (using Bulk commands in Control Panel).
+
+### 42. Could you please update your module, if the contact doesn't exist for a domain, to create a default contact that inherits the WHMCS user profile?
+
+We have discussed this deeply with our backend engineers and our conclusion is that they have to check possibilities on their side to solve that problem.
+
+If they cannot find a solution, the next step is to check the possibilities in our whmcs ISPAPI registrar module.
+
+NOTE: Theoretically, updating ADMIN/TECH/BILLING contacts for domains could be possible, but not registrant contacts due to IRTP policies. Please notice that this is nothing that can be simply and in short realized.
+
+Your workaround currently is to update the contacts manually after the transfer (using Bulk commands in Control Panel).
+
+
+### 43. Can you please improve the error output in the direction to the customer? For example: Updating nameserver when the contact data is missing. Then the API throws the following error: ... TOO FEW ADMIN CONTACTS. Which is not understandable to our normal customers.
+
+This is probably a future project - to get ALL error outputs covered, but nothing that can be covered in short as it comes with a lot more effort than just realizing a mapping of API code and description to a translation key.
+(e.g. several of our commands might result in the same error code and description, but the error output has still to be specific to command / the section the customer is visiting).
+
 
