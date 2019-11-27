@@ -354,8 +354,7 @@ and add the following code: example:
 
 Note: DO NOT modify dist.whois.json.
 
-### 41. After the .COM domain transferred successfully, the domain has no contact data in your system. I tried to update and send modify domain command via WHMCS, but your API gives the following error: ... TOO FEW ADMIN CONTACTS
-Another issue: I am not able to update the nameservers after domain transfer. API throws the same error as above. What is the reason for missing contacts? How can I fix it?
+### 41. After the .COM domain transferred successfully, the domain has no contact data in your system. I tried to update and send modify domain command via WHMCS, but your API gives the following error: ... TOO FEW ADMIN CONTACTS. Another issue: I am not able to update the nameservers after domain transfer. API throws the same error as above. What is the reason for missing contacts? How can I fix it?
 
 The origin of all the issues you've recognized, is: The registry behind .COM/.NET is a so-called THIN registry. That means we cannot simply get the contact data from the registry after the transfer is finished. In that case, our backend system tries to get the contact data from WHOIS. If the WHOIS does not contain contact data, it's impossible to create contacts in our system for domains. This is a rather common issue we have as the WHOIS doesn’t contain much information any more since GDPR. So finally, transferred domains in such a case have probably no contacts assigned. 
 
