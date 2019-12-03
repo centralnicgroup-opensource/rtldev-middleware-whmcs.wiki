@@ -83,6 +83,7 @@ It is also possible to use a restrictive role user. Here the list of commands or
 * StatusDomainTransfer
 * StatusObjectLog
 * QueryObjectLogList
+* **NEW v1.12.3** QueryEventList
 
 *whmcs-ispapi-domainimport*
 * QueryDomainList
