@@ -35,6 +35,17 @@ Note: The renewal mode setting is only applied on the new domain registrations i
 
 It is also possible to use a restrictive role user. Here the list of commands ordered by whmcs module, that you need to whitelist to be able to use the modules.
 
+In our control panel click on your username and then navigate to `Settings > Share Access`. Create/edit your role user and add the below commands to the textarea of the `Access Control` section.
+Please follow the syntax explained e.g.
+
+```
+QueryDomainList():DENY
+QueryExtendedDomainList():DENY
+DeleteDomain():DENY
+RenewDomain(domain = *.uk, period = 1):DENY
+RenewDomain():ALLOW
+```
+
 *whmcs-ispapi-premiumdns*
 * StatusUser
 * CreatePremiumDNS
