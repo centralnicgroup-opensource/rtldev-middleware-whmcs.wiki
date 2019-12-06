@@ -384,4 +384,6 @@ Your workaround currently is to update the contacts manually after the transfer 
 This is probably a future project - to get ALL error outputs covered, but nothing that can be covered in short as it comes with a lot more effort than just realizing a mapping of API code and description to a translation key.
 (e.g. several of our commands might result in the same error code and description, but the error output has still to be specific to command / the section the customer is visiting).
 
+### 44. When I tried to add a CNAME record, your registrar module additionally adds my DNS zone as well. eg: hexo.com. is my DNS zone. Under the Data column, I enter a hostname help.hexo.com and click on Save. After saving the record, the Data column contains- help.hexo.com.hexo.com. Why my zone is added at the end of my hostname? how can I fix this issue?
 
+CNAME records map to another name, not to an IP address. Besides this, you should never use a CNAME record for your root domain name.   Once you enter the Hostname, please make sure that you enter a "." at the end of the hostname. Entering priority 100 should be a good default value.
