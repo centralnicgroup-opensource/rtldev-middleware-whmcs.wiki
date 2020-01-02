@@ -235,8 +235,9 @@ For some of the additional domain fields, it makes sense to prefill them with da
 
 Create a new custom field through `Setup > Client Custom Fields` using the below configuration:
 
-Field Name: DK-Hostmaster User ID
-Field Type: Text Box
+**Field Name**: DK-Hostmaster User ID
+
+**Field Type**: Text Box
 
 No further configuration settings necessary.
 
