@@ -224,6 +224,24 @@ If you want to customize an additional domain field configuration, just copy the
 
 Ensure to replace `$tld` in the copied code snippet with the lower case domain extension e.g. `.com` otherwise it won't work.
 
+### Auto-prefill fields
+
+For some of the additional domain fields, it makes sense to prefill them with data out of client details:
+
+* VAT ID input fields
+* DK Hostmaster User ID input fields
+
+#### DK Hostmaster User ID
+
+Create a new custom field through `Setup > Client Custom Fields` using the below configuration:
+
+Field Name: DK-Hostmaster User ID
+Field Type: Text Box
+
+No further configuration settings necessary.
+
+In case your clients provide their data, it will be pre-filled accordingly.
+
 ### Special configuration properties ###
 
 Our module supports the following configuration properties (just for your understanding):
