@@ -389,3 +389,38 @@ This is probably a future project - to get ALL error outputs covered, but nothin
 ### 44. When I tried to add a CNAME record, your registrar module additionally adds my DNS zone as well. eg: hexo.com. is my DNS zone. Under the Data column, I enter a hostname help.hexo.com and click on Save. After saving the record, the Data column contains- help.hexo.com.hexo.com. Why my zone is added at the end of my hostname? how can I fix this issue?
 
 CNAME records map to another name, not to an IP address. Besides this, you should never use a CNAME record for your root domain name.   Once you enter the Hostname, please make sure that you enter a "." at the end of the hostname. Entering priority 100 should be a good default value.
+
+### 45. Recently, we transferred a few domains from Enom and we now need to push the correct registrant data as it only has GDPR gibberish. However, when I have attempted to do so from inside WHMCS, it just shows the success message, but nothing actually changes.
+
+Looks like there is a bug when using the contact picker inside WHMCS to update contact details because when I try to pick an existing contact on the client’s account with us, it ends up submitting:
+COMMAND=ModifyDomain
+
+DOMAIN=charliesdesserts.com
+
+OWNERCONTACT0FIRSTNAME=
+
+OWNERCONTACT0LASTNAME=
+
+OWNERCONTACT0ORGANIZATION=
+
+OWNERCONTACT0STREET=.......................
+
+You then inexplicably reply with:
+
+[RESPONSE]
+
+DESCRIPTION=Command completed successfully
+
+CODE=200
+
+When I instead used the “Use Following Details” and filled out each contact by hand, it worked. That doesn’t explain why the hexonet UI chose the wrong function unless I managed to do something wrong.
+
+==> Answer:(Jan.06.2019) - 527271
+This is a known issue for .com/.net/.cc/.tv domain names with active WHOIS privacy service (-> GDPR!).
+
+When transferring domains to HEXONET, our backend system cannot fetch contact data out of whois data as there, no data is provided by the registry. In addition, the registry doesn't provide any other possibility to lookup contact data. Because of this, transferred domains have no/invalid contact data assigned. This requires a contact data update before you can continue with any other update in whmcs like nameserver update or DNS changes.
+
+To cover this in a semi-automated way we have recently applied changes to the ISPAPI registrar module. It identifies such cases in the `_Sync` method and auto-updates such problematic domain cases using the whmcs client data. So, we suggest you upgrade to the latest release available here:
+https://github.com/hexonet/whmcs-ispapi-registrar/releases
+
+That said, it is not a WHMCS issue in general, just something that affects the transfer process because of introduced GDPR (at registry side, probably enforced by ICANN).
