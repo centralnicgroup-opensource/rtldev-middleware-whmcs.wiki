@@ -424,3 +424,23 @@ To cover this in a semi-automated way we have recently applied changes to the IS
 https://github.com/hexonet/whmcs-ispapi-registrar/releases
 
 That said, it is not a WHMCS issue in general, just something that affects the transfer process because of introduced GDPR (at registry side, probably enforced by ICANN).
+
+### 46. I've noticed that while testing, my DNS Zone wasn't created for the purchased domain. WHMCS register the domain but stopped showing the DNS  link. On Hexonet side, the nameservers are being identified as External.
+I'm using different names for the nameserver (ns5.test.network, ns6.test.network and ns7.test.network), but it matches the same IPs os ns1, ns2 and ns3. hexonet.net.
+What could be the problem? Previously it was working fine.
+
+from a source code point of view, it might just be an issue that you have not activated the dns management addon for your domain name in the registration process.
+
+I've checked the log entry of your domain registration and looks like that was the case.
+
+The DNS Management addon finally adds the parameter INTERNALDNS with value 1 to the AddDomain command which is finally processed by our backend system.
+
+This parameter cares about creating an internal DNS zone.
+
+
+### 47. I registered a new domain (test.com & testq.com) with DNS Management Addon, but still, the DNS Zone wasn't created. The same happens if I enable DNS management on the domain (blup.com) which was off.
+
+(This is just documented for info and as a reference) + related to 46.
+
+The internaldns parameter has reached our backend system. probably timing issue - OT&E system might be a bit slower with rolling these things out in the background.
+
