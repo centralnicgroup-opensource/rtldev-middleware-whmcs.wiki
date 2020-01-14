@@ -444,3 +444,9 @@ This parameter cares about creating an internal DNS zone.
 
 The internaldns parameter has reached our backend system. probably timing issue - OT&E system might be a bit slower with rolling these things out in the background.
 
+### 48. I am not able to change nameserver for my .de domain name. I tried via the control panel and WHMCS. How can I update nameservers on my domain name?
+
+Before you can update the nameservers via WHMCS, you need to create the zone at your nameserver (using Control panel) It's a DENIC specific case. DENIC does nameserver checks. 
+For information: https://wiki.hexonet.net/wiki/DE#Nameserver
+https://www.denic.de/en/service/tools/nast/
+Once create the zone, you will be able to update the nameservers for your domain, even via WHMCS.
