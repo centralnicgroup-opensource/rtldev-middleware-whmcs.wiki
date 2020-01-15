@@ -452,4 +452,4 @@ Error description: `Command failed; 53300102912 Nameserver error [ERROR: 901 Une
 Before you can update the nameservers via WHMCS, you need to create the zone at your nameserver (using Control panel) It's a DENIC specific case. DENIC does nameserver checks. 
 For information: https://wiki.hexonet.net/wiki/DE#Nameserver
 https://www.denic.de/en/service/tools/nast/
-Once create the zone, you will be able to update the nameservers for your domain, even via WHMCS.
+Once create the zone, you will be able to update the nameservers for your domain, even via WHMCS. (Tier-1 support)
