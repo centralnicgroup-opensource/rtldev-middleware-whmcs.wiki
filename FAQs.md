@@ -461,3 +461,5 @@ There can be several issues for this:
 * 2-Factor authentication is active - which can't be supported in WHMCS. detailed read [here](https://github.com/hexonet/whmcs-ispapi-registrar/issues/128). Deactivate it, or better create a restrictive role user as described [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/How-to-secure-your-WHMCS-installation).
 * the public ip-address used by your WHMCS system needs to be white-listed in case you have ip restrictions configured in our control panel
 * the api node has to be reachable, not blocked by a firewall. we connect to `https://api.ispapi.net`.
+
+Why can't we provide the specific reason to you? To harden our authentication process against hackers, we don't provide information about why it is exactly failing.
