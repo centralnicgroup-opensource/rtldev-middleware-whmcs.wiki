@@ -38,12 +38,12 @@ The .DK OT&E is unstable and often down. Maybe it will work again later.
 ### 6. (For incoming gTLD transfer - GDPR) When trying to change nameservers to the transferred domains, received an error from API: 'Missing required attribute; TOO FEW ADMIN CONTACTS (min=1)'
 
 You need to update the contact details right after the transfer. (HBS-4652)
-[we will not create empty contacts to circumvent the limitation that we need valid contact details for all domains.]
+[we will not create empty contacts to circumvent the limitation that we need valid contact details for all domains.] (update: contact data will be updated automatically with the latest version of the ISPAPI registrar module. 23-01-2020. Required to check further details)
 
 ### 7. Error occurred for all .dk domain registrations:
 **Invalid attribute value; INVALID CONTACT [OWNERCONTACT (Unaccepted value for contact:fax (Value does not look like (?^:^\+[0-9]{1,3}[. ][0-9]{1,14}$)) (you specified value as ''))]**
 
-The reason for the issue was changed on registry-side. We changed their interface to be more strict when validating company and fax data. We have applied a fix in our Backend-System to not submit a fax number when it comes as empty string from any platform (like WHMCS). Therefore this issue no longer exists.
+The reason for the issue was changed on the registry-side. We changed their interface to be more strict when validating company and fax data. We have applied a fix in our Backend-System to not submit a fax number when it comes as empty string from any platform (like WHMCS). Therefore this issue no longer exists.
 
 ### 8. .CA domain registration throws an error: Invalid attribute value; X-ACCEPT-WHOISTRUSTEE-TAC not supported. How to solve this issue?
 
@@ -61,14 +61,14 @@ To initiate usertransfer, please navigate to <your WHMCS admin area> Clients > s
 
 ### 11. I want to transfer a domain from one customer to another in my WHMCS. How can I initiate this transfer from WHMCS?
 
- If it is only a transfer domain from one user another user (under a reseller account - one HEXONET account), it's not possible by executing 'TransferDomain' command at WHMCS. It will fail.  A manual work needs to be done to change the contact info. Currently, we do not have a solution for this issue since its a rarely occurred case in WHMCS.
+ If it is only one domain to transfer from one user to another (under a reseller account(one HEXONET account)), it's not possible by executing 'TransferDomain' command at WHMCS. It will fail.  A manual work needs to be done to change the contact info. Currently, we do not have a solution for this issue since its a rarely occurred case in WHMCS. (update: contact data will be updated automatically with latest version of the ISPAPI registrar module. 23-01-2020. Required to check further details)
 
 ### 12. I am using WHMCS 7.6.*. I have configured correct credentials in the ISPAPI registrar module config settings. Still, it shows an error: "Disconnected". How can I fix this issue?
 
 WHMCS version 7.6 has a bug in the registrar module configuration page. You are already connected to our API even though WHMCS shows 'Disconnected'. In order to make sure that the connection was established, you can try to register a domain name with your account or you can use a test account if you have one.
 To avoid this issue, you need to upgrade your WHMCS to the new version.
 
-### 13. I have registered the domain test.icu, but everytime I see the Domain details, I get this warning:
+### 13. I have registered the domain test.icu, but every time I see the Domain details, I get this warning:
 
 **`Registrar Warning: Click to Review and then Contact your Service Provider**`
     `**Registrar Transfer Lock: This domain cannot be transferred`**
@@ -216,11 +216,11 @@ Q#14 about .eu is not applicable from this version anymore.
 
 ### 25. Can we somehow make all domains use our nameservers directly after transfer?
 
-27
+see 27
 
 ### 26. Does WHMCS support changing nameservers while transfer in domains?
 
-27
+see 27
 
 ### 27. We're using your ISPAPI registrar module for WHMCS. It seems like whenever a client orders a transfer of a domain, and the transfer is completed, the domain is still using the old nameservers. This is confusing for a lot of our clients. Can we somehow make all domains use our nameservers directly after transfer?
 
