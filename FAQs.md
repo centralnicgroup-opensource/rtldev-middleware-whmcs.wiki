@@ -185,7 +185,7 @@ Yes, you can use your own nameservers. Login into your HEXONET account on the co
 
 Please also configure your default nameservers in your WHMCS.
 
-### 23. Which version of our modules are compatible with WHMCS 5.X or 6.X?
+### 23. Which versions of our modules are compatible with WHMCS 5.X or 6.X?
 
 With WHMCS version 5x the following module versions are compatible:
 
@@ -199,7 +199,7 @@ Pricing importer module - v1.4 and < v1.4
 
 ####################################################################################
 
-With whmcs versions 6x the following module versions are compatible:
+With WHMCS versions 6x the following module versions are compatible:
 
 Registrar module - v1.0.52 and < v1.0.52
 
@@ -211,9 +211,9 @@ Pricing importer module - v2.3 and < v2.3
 
 ### 24. _sync method updated since v1.8.2. What is the update?
 
-There had been a change in the ispapi registrar module included in v1.8.2 where we changed the sync of the expirydate for exceptional TLDs. This is about the following line: https://github.com/hexonet/whmcs-ispapi-registrar/blob/master/registrars/ispapi/ispapi.php#L2522
+There had been a change in the ISPAPI registrar module included in v1.8.2 where we changed the sync of the expiry date for exceptional TLDs. This is about the following line: https://github.com/hexonet/whmcs-ispapi-registrar/blob/master/registrars/ispapi/ispapi.php#L2522
 
-Q#14 about .eu is not applicable from this version anymore.
+Q#14 about .EU: is not applicable from this version anymore(v1.8.2).
 
 ### 25. Can we somehow make all domains use our nameservers directly after transfer?
 
@@ -225,7 +225,7 @@ see 27
 
 ### 27. We're using your ISPAPI registrar module for WHMCS. It seems like whenever a client orders a transfer of a domain, and the transfer is completed, the domain is still using the old nameservers. This is confusing for a lot of our clients. Can we somehow make all domains use our nameservers directly after transfer?
 
-Our API accepts the new values (i.e nameservers in your case) with transferdomain command. But our system does not process those new values for certain reasons. If the new nameservers that come in with transferdomain are not configured for any reason, the domain will go offline after a successful transfer. To avoid such issues, we do not process those nameservers.
+Our API accepts the new values (i.e nameservers in your case) with TransferDomain command. But our system does not process those new values for certain reasons. If the new nameservers that come in with TransferDomain are not configured for any reason, the domain will go offline after a successful transfer. To avoid such issues, we do not process those new nameservers.
 
 Unfortunately, you have to modify the nameservers manually after the successful transfer of a domain.
 (HM-563)
@@ -233,11 +233,10 @@ Unfortunately, you have to modify the nameservers manually after the successful 
 ### 28. Additional fields are not required during transfers (in most cases). How can I remove them/hide them during transfer orders?
 
 Additional fields are not needed during domain transfers. But this is by default presented by WHMCS. They explained the [here](https://requests.whmcs.com/topic/additional-fields-in-domain-transfers). Via our API the additional fields during the transfers are ignored.
-NOTE: Workaround to remove the additional fields during transfers is not supported by our API nor by WHMCS.(565) (In the conf/cart pages, it is impossible to know if the order placed is for transfer domain or register domain)
+NOTE: Workaround to remove the additional fields during transfers is not supported by our API nor by WHMCS.(HM-565) (In the conf/cart pages, it is impossible to know if the order placed is for transfer domain or register domain)
 WHMCS has to change this behavior.
 
-
-### 29. As far as I know the price of any registration/renewal for more than one year is multiplied by the number of that year. For example, registering a .com domain for one year is 10.89 USD, so 5 year is 10.89*5. Does this rule apply to all of the domains accepting more than one year process? are there any exceptions?
+### 29. As far as I know, the price of any registration/renewal for more than one year is multiplied by the number of that year. For example, registering a .com domain for one year is 10.89 USD, so 5 years is 10.89*5. Does this rule apply to all of the domains accepting more than one year process? are there any exceptions?
 
 Prices must be calculated based on relations.
 
@@ -250,11 +249,11 @@ Renewal price is nothing but 'Annual price' here.
 
 This is for one-year registration and renewal price calculation.
 
-For two year registration period=> 2*(Setup + Annual prices). The same procedure of calculation, of course, for rest of the years (3,4,5..10)
+For two year registration period=> 2*(Setup + Annual prices). The same procedure of calculation, of course, for the rest of the years (3,4,5..10)
 
 There are exceptions. If you find the price relation particularly for any year, you need to take that price (setup+annual). For example,  PRICE_CLASS_DOMAIN_COM_ANNUAL2, meaning, this is a price relation for 2years. Condition for this kind of relation is that SETUP relation should be also as follows: PRICE_CLASS_DOMAIN_COM_SETUP2. Otherwise, this kind of pricing relation should be ignored and apply the above-explained calculation.
 
-If you would like to check the supported registration periods by any domain, please execute 'QueryDomainOptions' command on the control panel.
+If you would like to check the supported registration periods by any domain, please execute the 'QueryDomainOptions' command on the control panel.
 
 (For example, .DE domains only support 1Y and 1M registration periods).
 
@@ -262,11 +261,11 @@ If you would like to check the supported registration periods by any domain, ple
      DOMAIN0 = example.com
 
 You can use the control panel to calculate pricing for different registration periods. It may be helpful for you.
-Control Panel > Bottom left ""Reseller Controls" > "Reseller Settings" > "Price Plan"> "Plan Editor"
+Control Panel > Bottom left "Reseller Controls" > "Reseller Settings" > "Price Plan"> "Plan Editor"
 
-### 30. We have customers who are using o365 for mails and the would often contact us to add some more entries on their dns. Can you please let us know how can we add the SRV option?
+### 30. We have customers who are using o365 for mails and the would often contact us to add some more entries on their DNS. Can you please let us know how can we add the SRV option?
 
-Our ISPAPI registrar module makes it possible to support SRV record into your WHMCS.
+Our ISPAPI registrar module makes it possible to support SRV records into your WHMCS.
 
 Please visit the following link for more information:
 
@@ -274,17 +273,17 @@ https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Usage-Guide#srv-records-s
 
 WHMCS does not support this record type yet: https://requests.whmcs.com/topic/add-srv-records-through-dns-management-interface-in-clientarea-in-whmcs
 
-### 31. I am able to register .DK domain as an invidual/private client. Once the company name entered and tried to register, the system gives an error:  INVALID CONTACT [OWNERCONTACT (Missing required attribute; VATID REQUIRED FOR ORGANIZATION)]. It seems that your system thinks, organization is trying to register the .DK domain. How can I solve this issue?
+### 31. I am able to register .DK domain as an invidual/private client. Once the company name entered and tried to register, the system gives an error:  INVALID CONTACT [OWNERCONTACT (Missing required attribute; VATID REQUIRED FOR ORGANIZATION)]. It seems that your system thinks, an organization is trying to register the .DK domain. How can I solve this issue?
 
 When a company name found in the user contact details, the contact is considered as an organization. Therefore, our system looks for a VAT ID.
 
-In order to send VAT ID from WHMCS, please have configured.DK domain additional fields into your whmcs.
+In order to send VAT ID from WHMCS, please have configured.DK domain additional fields into your WHMCS.
 
-If you would like to register as an individual, please do not include organization name.
+If you would like to register as an individual, please do not include the organization name.
 
-### 32. There is a problem with searching domains. No matter what I search I get: “xxx.aaa.pro is unavailable”. Is that an issue with your plugin or whmcs?
+### 32. There is a problem with searching domains. No matter what I search I get: “xxx.aaa.pro is unavailable”. Is that an issue with your plugin or WHMCS?
 
-XXX is a TLD. 
+XXX is a TLD.
 TLDs are not supported as domain names. In addition, .PRO requires at least 4 characters to be a valid domain name.
 
 ### 33.  We lost control of the renewal process of a .DK domain and the customer is lost between us, you and dk-hostmaster. We would like to gain control over the domain again. How can we do it?
@@ -300,12 +299,12 @@ Please execute the following in the control panel:
      Command = TransferDomain
      Domain = <your domain>
 
-Once the transfer is successful, you can import and manage the domain into your WHMCS by using our ISPAPI Domain import addon or entry manually.
+Once the transfer is successful, you can import and manage the domain into your WHMCS by using our ISPAPI Domain Import addon or enter manually.
 
 ### 34. I would like to renew my .ca domain. At HEXONET control panel I see different renewal date than at WHOIS. Which information is correct?
 
 In general, we set the 'expiry date' to the date until the domain was paid. usually, this is in sync with the expiration date of the domain in our system and at the registry.
-Your domain is now under the renewal grace period. Meaning your domain will be deleted from our system after 44 days from the expiration date. Please have read our Wiki - https://wiki.hexonet.net/wiki/CA (see Periods section)
+(checked data about the client's domain name in the CP)Your domain is now under the renewal grace period. Meaning your domain will be deleted from our system after 44 days from the expiration date. Please have read our Wiki - https://wiki.hexonet.net/wiki/CA (see Periods section)
 The expiration date in our system will be synced with the date at the registry after 44 days if you renew the domain until then. If not the domain will get deleted from our system and at the registry on that date. (Failure period)
 
 ### 35. My domain got renewed even though my HEXONET account is set to 'AUTOEXPIRE'. Why?
