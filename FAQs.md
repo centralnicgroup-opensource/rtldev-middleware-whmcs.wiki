@@ -68,18 +68,18 @@ To initiate usertransfer, please navigate to <your WHMCS admin area> Clients > s
 ### 12. I am using WHMCS 7.6.*. I have configured correct credentials in the ISPAPI registrar module config settings. Still, it shows an error: "Disconnected". How can I fix this issue?
 
 WHMCS version 7.6 has a bug in the registrar module configuration page. You are already connected to our API even though WHMCS shows 'Disconnected'. In order to make sure that the connection was established, you can try to register a domain name with your account or you can use a test account if you have one.
-To avoid this issue, you need to upgrade your WHMCS to the new version.
+To avoid this issue, you need to upgrade your WHMCS to the newest version.
 
 ### 13. I have registered the domain test.icu, but every time I see the Domain details, I get this warning:
 
 **`Registrar Warning: Click to Review and then Contact your Service Provider**`
     `**Registrar Transfer Lock: This domain cannot be transferred`**
 
-It is a regular transferlock after new registration. Usually, all gTLDs and nTLDs have this transferlock for 60days after new registration. Sometimes also after transfer. After the 60d it will be removed automatically.
-you can check the 60d transferlock always via the whois. If the lock is also called "servertransferprohibited" in the whois and in our system, and the domain is new registered/transferred, you know that is the registry lock.
+It is a regular transfer lock after new registration. Usually, all gTLDs and nTLDs have this transfer lock for 60days after new registration. Sometimes also after transfer. After the 60d, the transfer lock will be removed automatically.
+you can check the 60d transfer lock always via the whois. If the lock is also called as "servertransferprohibited" in the whois and in our system, and the domain is a new registered/transferred, you know that it is a registry lock.
 
 ### 14. Why .EU domains have different expirations dates on WHMCS?
-(The following solution is only applicable until the version 1.8.1. From v1.8.2 the module's behaviour changed. See: Q#24)
+(The following solution is only applicable until the version ISPAPI registrar module 1.8.1. From v1.8.2 the module's behavior changed. See Q#24)
 
 .EU is a special TLD that we handle differently than other TLDs:
 
@@ -93,14 +93,13 @@ For more information on the different periods of the domain life cycle please ta
 https://wiki.hexonet.net/wiki/EU
 You can click on each period to get further information about the meaning of them.
 
-### 15. Is it not possible for customers to order .uk from our WHMCS and then the order can be processed by you after matching their details? (RoR only applicable until the first week of July 2019)
+### 15. Is it not possible for customers to order .UK from our WHMCS and then the order can be processed by you after matching their details? (RoR only applicable until the first week of July 2019)
 
 Unfortunately, .UK RoR is not possible via WHMCS. You would need to initiate the process via the control panel. If the domain is managed under HEXONET and you would want to register again at HEXONET, send an AddDomain command with same registrant contact handle (contact data) of the domain plus Auth/EPP code of the CO.UK domain.
 
 If the domain is under different registrar and you would want to register at HEXONET, send an Addomain command with same registrant contact data. Then the registrant will receive an email for a confirmation.
 
 Please navigate on the control panel to 'API Access' and enter the command and required information.
-
 
 To register a .UK domain where the .CO.UK domain is at HEXONET:
 
@@ -135,23 +134,23 @@ So if you have test.co.uk at the moment, you will be able to buy test.uk, this d
 After 25th June 2019 at 06:00 BST you will lose this right and all the unregistered .uk domains will be available for all customers. 
 They will release the domains to the registrars who subscribed to this process in 5 batches, from July 1 to 5.
 
-### 16. We have integrated the WHMCS billing system and intend to move our domain names to our hexonet reseller. How we can proceed?
+### 16. We have integrated the WHMCS billing system and intend to move our domain names to our HEXONET reseller. How we can proceed?
 
 If your domain names are not yet managed by HEXONET, you have two possibilities:
 
 (1) Transfer every domain by "Single Transfer" into WHMCS ("Transfer" button on the entry page of your WHMCS instance). This is the best way if you just have a few domains.
 
-(2) If you have a lot of domains to transfer, a better idea might be to Transfer all domains first to HEXONET using our Control Panel and then using our WHMCS domain import addon. Before importing in WHMCS, just make sure all domain data is correct after having the transfer finished (-> contact details).
+(2) If you have a lot of domains to transfer, a better idea might be to Transfer all domains first to HEXONET using our Control Panel and then using our ISPAPI Domain Import addon. Before importing in WHMCS, just make sure all domain data is correct after having the transfer finished (-> contact details).
 
 If your domain names are already managed by HEXONET, just follow the procedure (2), but skip the step of transferring domain names using our Control Panel.
 
-### 17. When requested search results for a certain TLD (eg: .CO), it always displayed as not available (its not the case for rest of the TLDs). We have validated and the prices are entered correctly in Our WHMCS.ISPAPI is selected as a lookup provider.
+### 17. When requested search results for a certain TLD (eg: .CO), it always displayed as not available (its not the case for rest of the TLDs). We have validated and the prices are entered correctly in Our WHMCS and ISPAPI registrar module is selected as a lookup provider.
 
-Can you please check your situation based on this article?: https://help.whmcs.com/
+Can you check your situation based on this article?: https://help.whmcs.com/
 Maybe activity logs provide something.
 If you're not using the current version of WHMCS, please try also an upgrade.
 
-### 18. When trying to register a .de domain with ID protection through WHMCS, we get the following error:
+### 18. When trying to register a .DE domain with ID protection through WHMCS, we get the following error:
 Invalid attribute value; X-DE-ACCEPT-TRUSTEE-TAC not supported
 It doesn't seem like the WHMCS module uses X-DE-ACCEPT-TRUSTEE-TAC as it should. Is there any way to fix this?
 
@@ -159,7 +158,7 @@ In our wiki, you find domain extensions and their configurations listed.
 https://wiki.hexonet.net/
 Check the "Addons" section for the domain extension, for .DE: https://wiki.hexonet.net/wiki/DE#Addons
 
-Uncheck the ID Protection Addon checkbox for domain extension .DE in the Domain Pricing Overview.
+Uncheck the ID Protection Addon checkbox for TLD extension .DE in the Domain Pricing Overview.
 You find this by navigating to `Setup > Products/Services > Domain Pricing`.
 
 ### 19. What's the difference between WHOISTrustee and Trustee?
@@ -168,10 +167,10 @@ Many country-based registries do not assign domain names the same way, and may r
 
 So using our trustee service (which is NOT free of charge), would allow you to order such a ccTLD domain name if you're not located in a particular country.
 
-### 20. Here some short explanation about the ID Protecction Service: 
+### 20. Here some short explanation about the ID Protection Service: 
 https://www.eukhost.com/kb/what-is-domain-id-protection/
 
-It is available for the most gtlds at least, but using the ID Protection Service got superfluous as of GDPR. We and a lot of registries do no longer show sensitive information in whois data.
+It is available for the most gTLDs at least, but using the ID Protection Service got superfluous as of GDPR. We and a lot of registries do no longer show sensitive information in whois data.
 
 To find if a TLD supports ID protection, execute the following command in the control panel:
 
@@ -182,7 +181,7 @@ Check the Response then for Property "X-PROXY", if there's a value returned in t
 
 ### 22. How can I use my own nameservers for domain registrations? / 'Any domains registered can they be set to automatically be pointed to my custom DNS names so they work with my hosting account.'
 
-Yes, you can use your own nameservers. Login into your HEXONET account on the control panel > Click on your account name(top right corner of the page) > click on PRODUCTS > Domain Name Settings -> here you can configure your account with required information.
+Yes, you can use your own nameservers. Login into your HEXONET account on the control panel > Click on your account name(top right corner of the page) > click on PRODUCTS > Domain Name Settings -> here you can configure your account with the required information.
 
 Please also configure your default nameservers in your WHMCS.
 
