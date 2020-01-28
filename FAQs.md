@@ -371,14 +371,9 @@ Your workaround currently is to update the contacts manually after the transfer 
 
 ### 42. Could you please update your module, if the contact doesn't exist for a domain, to create a default contact that inherits the WHMCS user profile?
 
-We have discussed this deeply with our backend engineers and our conclusion is that they have to check possibilities on their side to solve that problem.
-
-If they cannot find a solution, the next step is to check the possibilities in our WHMCS ISPAPI registrar module.
-
-NOTE: Theoretically, updating ADMIN/TECH/BILLING contacts for domains could be possible, but not registrant contacts due to IRTP policies. Please notice that this is nothing that can be simply and in short realized.
-
-Your workaround currently is to update the contacts manually after the transfer (using Bulk commands in Control Panel).
-
+This is covered in the ISPAPI Regisrar module version 2.4.5
+https://github.com/hexonet/whmcs-ispapi-registrar/releases
+For more information, see Q#45
 
 ### 43. Can you please improve the error output in the direction to the customer? For example: Updating nameserver when the contact data is missing. Then the API throws the following error: ... TOO FEW ADMIN CONTACTS. Which is not understandable to our normal customers.
 
