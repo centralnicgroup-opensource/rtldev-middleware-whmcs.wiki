@@ -211,9 +211,7 @@ Pricing importer module - v2.3 and < v2.3
 
 ### 24. _sync method updated since v1.8.2. What is the update?
 
-There had been a change in the ISPAPI registrar module included in v1.8.2 where we changed the sync of the expiry date for exceptional TLDs. This is about the following line: https://github.com/hexonet/whmcs-ispapi-registrar/blob/master/registrars/ispapi/ispapi.php#L2522
-
-Q#14 about .EU: is not applicable from this version anymore(v1.8.2).
+There had been a change in the ISPAPI registrar module included in v1.8.2 where we changed the sync of the expiry date for exceptional TLDs.
 
 ### 25. Can we somehow make all domains use our nameservers directly after transfer?
 
