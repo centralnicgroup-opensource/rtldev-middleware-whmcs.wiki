@@ -313,36 +313,35 @@ If the domain was already registered before setting the default renewal mode to 
 
 ### 36. For my domain the registrar shown as "1 Api GmbH" instead of HEXONET. Why is that?
 
-It is our in-house registrar company, so that is why it shows up as the official registrar.
+It is our in-house registrar company, so, that is why it shows up as the official registrar.
 
-### 37. None of renew and transfer request done automatically from whmcs when users place and order for transfer and renew, I have to renew it manually by hexonet panel or click on renew on whmcs. My cronjobs are running perfectly. Domainy Sync is checked in WHMCS. Why these operations are not automated when an order is placed?
+### 37. None of renew and transfer requests are done automatically from WHMCS. when users place an order for transfer or renew, I have to renew it manually by HEXONET panel or click on renew button on WHMCS. My cronjobs are running perfectly. Domain Sync is checked in WHMCS. Why these operations are not automated when an order is placed?
 
 WHMCS checks for credit balance of your client first to automate transfer operation triggered by him/her.
-Without client's credit balance, the transfer would not be triggered automatically.
+Without the client's credit balance, the transfer would not be triggered automatically.
 
 ### 38. I am not able to register .ONG domains via WHMCS. Why?
 
-.ONG domain registration is a special case. You need to register .NGO domain to get .ONG domain. The both TLDs are technically bundled. 
+.ONG domain registration is a special case. You need to register .NGO domain to get .ONG domain. Both TLDs are technically bundled. 
 For more information please have a read here - https://wiki.hexonet.net/wiki/NGO
 
 
 .ONG domain can automatically be registered when a .NGO domain is registered.
-But .ONG domain cannot be (seen)/maintained in our system. Since .ONG and .NGO are bundled, managing .NGO domain also effects the .ONG domain maintenance automatically.
+But .ONG domain cannot be (seen)/maintained in our system. Since .ONG and .NGO are bundled, managing .NGO domain also affects the .ONG domain maintenance automatically.
 
-If you want to particularly manage/have it in your account a .ONG domain, the domain should be using HEXONET nameservers and DNS zone. If that is the case we can manually import the .ONG domain into our system and make it possible for you to maintain it.
+If you want to particularly manage/have it in your account a .ONG domain, the domain should be using HEXONET nameservers and DNS zone. If that is the case we can manually import the .ONG domain into our system and make it possible for you to maintain it(Contact Backend for this).
 
-### 39. I am unable to transfer premium domains via whmcs using your registrar module. The api throws the following error: Retry Response: Missing required attribute; CLASS=PREMIUM_DONUTS_BBB+ required for Transfer of Premium Domain. How can solve this?
+### 39. I am unable to transfer premium domains via WHMCS using your registrar module. The API throws the following error: Retry Response: Missing required attribute; CLASS=PREMIUM_DONUTS_BBB+ required for Transfer of Premium Domain. How can solve this?
 
-Unfortunately, WHMCS does not support Premium Domain Transfers. Once the WHMCS supports this feature, we can include the functionality in our registrar module.
+Unfortunately, WHMCS does not support Premium Domain Transfers. Once the WHMCS supports this feature, we can include the functionality in our registrar module. (still not supported. The latest version is 7.9)
 
 ### 40. Whois lookup is not supported for .africa. This is the warning we are getting >> WHOIS Lookups cannot be performed for the TLD .africa
 
-
 The whois URL for .africa provided by WHMCS is outdated. 
 
-Please create a 'whois.json' file under <path your WHMCS>resources/domains/    (this path is only available from WHMCS version 7.0) 
+Please create a 'whois.json' file under <path to your WHMCS>resources/domains/  (this path is only available from WHMCS version 7.0) 
 
-and add the following code: example:
+and add the following code:
 
     [
         {
@@ -352,7 +351,7 @@ and add the following code: example:
         }
     ]
 
-Note: DO NOT modify dist.whois.json.
+Note: **DO NOT** modify dist.whois.json.
 
 For more information, have a look at [here](https://docs.whmcs.com/WHOIS_Servers)
 
@@ -374,7 +373,7 @@ Your workaround currently is to update the contacts manually after the transfer 
 
 We have discussed this deeply with our backend engineers and our conclusion is that they have to check possibilities on their side to solve that problem.
 
-If they cannot find a solution, the next step is to check the possibilities in our whmcs ISPAPI registrar module.
+If they cannot find a solution, the next step is to check the possibilities in our WHMCS ISPAPI registrar module.
 
 NOTE: Theoretically, updating ADMIN/TECH/BILLING contacts for domains could be possible, but not registrant contacts due to IRTP policies. Please notice that this is nothing that can be simply and in short realized.
 
@@ -413,7 +412,7 @@ DESCRIPTION=Command completed successfully
 
 CODE=200
 
-When I instead used the “Use Following Details” and filled out each contact by hand, it worked. That doesn’t explain why the hexonet UI chose the wrong function unless I managed to do something wrong.
+When I instead used the “Use Following Details” and filled out each contact by hand, it worked. That doesn’t explain why the HEXONET UI chose the wrong function unless I managed to do something wrong.
 
 ==> Answer:(Jan.06.2019) - 527271
 This is a known issue for .com/.net/.cc/.tv domain names with active WHOIS privacy service (-> GDPR!).
@@ -431,7 +430,7 @@ What could be the problem? Previously it was working fine.
 
 from a source code point of view, it might just be an issue that you have not activated the dns management addon for your domain name in the registration process.
 
-I've checked the log entry of your domain registration and looks like that was the case.
+(I've checked the log entry of your domain registration and looks like that was the case.)
 
 The DNS Management addon finally adds the parameter INTERNALDNS with value 1 to the AddDomain command which is finally processed by our backend system.
 
@@ -462,4 +461,4 @@ There can be several issues for this:
 * the public ip-address used by your WHMCS system needs to be white-listed in case you have ip restrictions configured in our control panel. Find your Server IP address listed next to the error output.
 * the api node has to be reachable, not blocked by a firewall. we connect to `https://api.ispapi.net`.
 
-Why can't we provide the specific reason to you? To harden our authentication process against hackers, we don't provide information about why it is exactly failing.
+Why can't we provide a specific reason for you? To harden our authentication process against hackers, we don't provide information about why it is exactly failing.
