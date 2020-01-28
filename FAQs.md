@@ -79,11 +79,14 @@ It is a regular transfer lock after new registration. Usually, all gTLDs and nTL
 you can check the 60d transfer lock always via the whois. If the lock is also called as "servertransferprohibited" in the whois and in our system, and the domain is a new registered/transferred, you know that it is a registry lock.
 
 ### 14. Why .EU domains have different expirations dates on WHMCS?
+
+This issue has been fixed from version 1.8.2.
+
 (The following solution is only applicable until the version ISPAPI registrar module 1.8.1. From v1.8.2 the module's behavior changed. See Q#24)
 
 .EU is a special TLD that we handle differently than other TLDs:
 
-In general we set the "expiry date" to the date until the domain was paid, usually, this is in sync with the expiration date of the domain in our system and at the registry.
+In general, we set the "expiry date" to the date until the domain was paid, usually, this is in sync with the expiration date of the domain in our system and at the registry.
 .EU domains, however, have the specialty that we purge them from our system 1 day before the expiration date because of registry policies.
 In these cases where we purge the domain before it's expiration date we do not set the "expiry date" to the "paid until" date but to the "accounting date". The accounting date is the date on which our system will try to allocate funds for an upcoming autorenewal. For .EU the accounting date is set to 1 week prior to the expiration date. This is being done to ensure that in WHCMS an expiry date is shown that lies before the date the domain is actually being purged from our system.
 
