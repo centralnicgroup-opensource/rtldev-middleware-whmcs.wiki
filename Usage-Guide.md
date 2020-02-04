@@ -19,7 +19,7 @@ Within the WHMCS Admin area, go to
 
 `Setup > Products/Services > Domain Registrars`
 
-Activate the new registrar ”**ISPAPI v1.x.x**”, and enter your HEXONET credentials. You can create your account here: https://www.hexonet.net/sign-up
+Activate the new registrar ”**ISPAPI vx.y.z**”, and enter your HEXONET credentials. You can create your account here: https://www.hexonet.net/sign-up
 
 If you want to use the “TestMode”, you have to create your OTE account here: https://www.hexonet.net/signup-ote 
 
