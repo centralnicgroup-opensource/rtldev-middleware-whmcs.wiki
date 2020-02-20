@@ -458,3 +458,9 @@ There can be several issues for this:
 * the api node has to be reachable, not blocked by a firewall. we connect to `https://api.ispapi.net`.
 
 Why can't we provide a specific reason for you? To harden our authentication process against hackers, we don't provide information about why it is exactly failing.
+
+### 50. Domain registration failed by using external nameservers.
+
+I received the following error for my domain registration: " #31125 - host association mapping references a nonexistent host name; host_name "
+
+The reason is that your nameservers do not exist yet. Register your nameservers and try again to register your domain with your nameservers.
