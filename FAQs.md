@@ -468,3 +468,11 @@ The reason is that your nameservers do not exist yet. Register your nameservers 
 ### 51. cronjob in WHMCS.
 
 When you upgrade PHP version in your system, cron may stop running. Always check if the cron is running properly after every change you made in your system.
+
+Running WHMCS cronjob in your system is important for automation of operations(eg: domain transfer sync)
+There is a limit to the WHMCS cron. Each time it runs it automates (say 50) jobs.  It may take time to update the status of your transferred domains. It depends also on how many numbers of jobs to automate created in your WHMCS.
+
+You can also manually execute the crons in your system.
+Eg: php -q <PATH-TO-YOUR-WHMCS-CRON-FOLDER>/cron.php do --DomainTransferSync
+
+More WHMCS cron info: https://docs.whmcs.com/Crons
