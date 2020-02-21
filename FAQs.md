@@ -464,3 +464,7 @@ Why can't we provide a specific reason for you? To harden our authentication pro
 I received the following error for my domain registration: " #31125 - host association mapping references a nonexistent host name; host_name "
 
 The reason is that your nameservers do not exist yet. Register your nameservers and try again to register your domain with your nameservers.
+
+### 51. cronjob in WHMCS.
+
+When you upgrade PHP version in your system, cron may stop running. Always check if the cron is running properly after every change you made in your system.
