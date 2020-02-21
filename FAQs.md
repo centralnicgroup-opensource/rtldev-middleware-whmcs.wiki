@@ -479,5 +479,6 @@ More WHMCS cron info: https://docs.whmcs.com/Crons
 
 ### 52. HEXONET default registrar (vs) ISPAPI registrar module
 
+HEXONET registrar module comes by default with WHMCS installation.
 We highly recommend using our ISPAPI registrar module since it is easier to provide our customers with new features and improvements through the module ASAP. With the HEXONET default registrar, the changes would be available only when the WHMCS releases a new version of itself.
 In addition, all our addon modules are linked with ISPAPI registrar module to establish a connection between our API and WHMCS. So that you can register and manage HEXONET products in the WHMCS. For example, SSL certificates and Premium DNS plans.
