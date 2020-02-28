@@ -318,8 +318,9 @@ It is our in-house registrar company, so, that is why it shows up as the officia
 
 ### 37. None of renew and transfer requests are done automatically from WHMCS. when users place an order for transfer or renew, I have to renew it manually by HEXONET panel or click on renew button on WHMCS. My cronjobs are running perfectly. Domain Sync is checked in WHMCS. Why these operations are not automated when an order is placed?
 
-WHMCS checks for credit balance of your client first to automate transfer operation triggered by him/her.
+WHMCS checks for the credit balance of your client to automate transfer operation triggered by him/her.
 Without the client's credit balance, the transfer would not be triggered automatically.
+Also: your HEXONET account should be with enough funds. (This is the account you use in the ISPAPI registrar module configuration settings.)
 
 ### 38. I am not able to register .ONG domains via WHMCS. Why?
 
