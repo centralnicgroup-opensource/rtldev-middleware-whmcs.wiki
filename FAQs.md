@@ -483,3 +483,10 @@ More WHMCS cron info: https://docs.whmcs.com/Crons
 HEXONET registrar module comes by default with WHMCS installation.
 We highly recommend using our ISPAPI registrar module since it is easier to provide our customers with new features and improvements through the module ASAP. With the HEXONET default registrar, the changes would be available only when the WHMCS releases a new version of itself.
 In addition, all our addon modules are linked with ISPAPI registrar module to establish a connection between our API and WHMCS. So that you can register and manage HEXONET products in the WHMCS. For example, SSL certificates and Premium DNS plans.
+
+### 53 .Dk domains
+
+.Dk is a special TLD. When the billing contact of a .DK domain gets updated, our system automatically transfers it away since our system does not manage billing operations on that domain.
+In order to manage the domain under HEXONET, you need to transfer in your domain using our control panel and manually update the status(and if required expiry date) of the domain to 'Active' in your WHMCS. 
+
+Once the domain status is set to transferred away in WHMCS, the sync mechanism of WHMCS will no longer update/sync the data of the domain. That's the default behavior of the WHMCS.
