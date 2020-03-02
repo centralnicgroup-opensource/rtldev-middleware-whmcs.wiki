@@ -1,4 +1,4 @@
-### 1. Domain Additional fields
+### 1. Additional Domain fields
 
 I am unable to register special domains like .ca, .de, .it, etc,. Your API gives an error message: Missing the required information. How can I solve this issue and be able to register domains?
 
