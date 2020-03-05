@@ -492,3 +492,18 @@ In addition, all our addon modules are linked with ISPAPI registrar module to es
 In order to manage the domain under HEXONET, you need to transfer in your domain using our control panel and manually update the status of the domain to 'Active' in your WHMCS. 
 
 Once the domain status is set to transferred away in WHMCS, the sync mechanism of WHMCS will no longer update/sync the data of the domain. That's the default behavior of the WHMCS.
+
+### 54 Premium Domains
+
+**Example scenario:**
+The domain name: test.me original pricing is in currency EUR (at the registry) with price class PREMIUM_ME_E
+This information you can get by executing the following command in the control panel -> click on 'API ACCESS' -> enter your command -> click on submit.
+
+     COMMAND = checkdomains
+     domain0 = test.me
+     premiumchannels = *
+
+In WHMCS, the currency in which originally the premium domains are offered in(at the registry) must be configured. 
+
+In order to display the accurate results for your domain name, you must configure EUR currency in your WHMCS. (your WHMCS admin area > Setup > Payments > Currencies)
+
