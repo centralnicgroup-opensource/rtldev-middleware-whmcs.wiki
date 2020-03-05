@@ -493,7 +493,7 @@ In order to manage the domain under HEXONET, you need to transfer in your domain
 
 Once the domain status is set to transferred away in WHMCS, the sync mechanism of WHMCS will no longer update/sync the data of the domain. That's the default behavior of the WHMCS.
 
-### 54 Premium Domains
+### 54 For accurate search results for Premium Domains
 
 **Example scenario:**
 The domain name: test.me original pricing is in currency EUR (at the registry) with price class PREMIUM_ME_E
