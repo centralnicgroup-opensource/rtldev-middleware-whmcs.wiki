@@ -75,7 +75,7 @@ the reseller to sell lucrative premium domain names.
 
 **Live Demo:**
 
-• Demo site is available at http://try-whmcs.hexonet.net/ (demo/demo)
+• Demo site is available at https://try-whmcs.hexonet.net/
 
 **Installation**:
 
