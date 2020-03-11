@@ -493,6 +493,15 @@ In order to manage the domain under HEXONET, you need to transfer in your domain
 
 Once the domain status is set to transferred away in WHMCS, the sync mechanism of WHMCS will no longer update/sync the data of the domain. That's the default behavior of the WHMCS.
 
+===> Expiry dates differ from registry to our system.
+
+Scenario: A customer transferred in .DK domain and paid at DK hostmaster for renewing the domain. But registrar module still sets the old expiry date and status to expired.
+
+[Note: the status of the domain in our system is Active with an old expiry date]
+
+Solution: The dates need to be synced (registry to our system). 
+*contact tier-2
+
 ### 54 For accurate search results for Premium Domains
 
 **Example scenario:**
@@ -507,11 +516,4 @@ In WHMCS, the currency in which originally the premium domains are offered in(at
 
 In order to display the accurate results for your domain name, you must configure EUR currency in your WHMCS. (your WHMCS admin area > Setup > Payments > Currencies)
 
-===> Expiry dates differ from registry to our system.
 
-Scenario: A customer transferred in .DK domain and paid at DK hostmaster for renewing the domain. But registrar module still sets the old expiry date and status to expired.
-
-[Note: the status of the domain in our system is Active]
-
-Solution: The dates need to be synced (registry to our system). 
-*contact tier-2
