@@ -94,6 +94,14 @@ RenewDomain():ALLOW
 * StatusDomainTransfer
 * StatusObjectLog
 * QueryObjectLogList
+* CheckDomainTransfer
+* QueryDomainOptions
+* PayDomainRenewal
+* DeleteDomain
+* StatusAccount
+* StatusDomainTrade
+* QueryDomainPendingRegistrantVerificationList
+* ResendDomainTransferConfirmationEmails
 * **NEW v1.12.3** QueryEventList
 
 *whmcs-ispapi-domainimport*
