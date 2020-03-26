@@ -516,7 +516,7 @@ In WHMCS, the currency in which originally the premium domains are offered in(at
 
 In order to display the accurate results for your domain name, you must configure EUR currency in your WHMCS. (your WHMCS admin area > Setup > Payments > Currencies)
 
-### 55 Do you support TLD Pricing Import/Sync mechanism shipped with WHMCS 7.10?
+### 55 Do you support TLD & Pricing Sync mechanism shipped with WHMCS 7.10?
 
 Simple Answer: Yes! Feel free to forward further related question to us.
 Documentation around that topic:
