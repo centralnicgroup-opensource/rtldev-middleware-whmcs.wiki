@@ -516,4 +516,13 @@ In WHMCS, the currency in which originally the premium domains are offered in(at
 
 In order to display the accurate results for your domain name, you must configure EUR currency in your WHMCS. (your WHMCS admin area > Setup > Payments > Currencies)
 
+### 55 Do you support TLD Pricing Import/Sync mechanism shipped with WHMCS 7.10?
 
+Simple Answer: Yes! Feel free to forward further related question to us.
+Documentation around that topic:
+* https://docs.whmcs.com/Registrar_TLD_Sync
+* https://developers.whmcs.com/domain-registrars/tld-pricing-sync/
+NOTE:
+* IDN TLDs are not considered as WHMCS doesn't officially support them
+* Although we also return if the TLD requires EPP/Auth-Code for transfer, it doesn't update the setting in section `Domain Pricing`. That's not a bug, that's a feature. In case the EPP code settings got manually configured before, this won't get overwritten. So to activate the sync for EPP code, you'll first have to completely drop your old domain pricing configuration.
+* In the pricing popup you might recognize `-1.00` prices which are placeholders in WHMCS for being disabled. No need to worry if you sell then under your own costs!
