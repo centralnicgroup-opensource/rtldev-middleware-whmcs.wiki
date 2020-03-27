@@ -518,7 +518,7 @@ In order to display the accurate results for your domain name, you must configur
 
 ### 55 Do you support TLD & Pricing Sync mechanism shipped with WHMCS 7.10?
 
-Simple Answer: Yes! Feel free to forward further related question to us.
+Simple Answer: Yes, available [here](https://github.com/hexonet/whmcs-ispapi-registrar/releases). Integrated since v2.5.0. Feel free to forward further related question to us.
 Documentation around that topic:
 * https://docs.whmcs.com/Registrar_TLD_Sync
 * https://developers.whmcs.com/domain-registrars/tld-pricing-sync/
