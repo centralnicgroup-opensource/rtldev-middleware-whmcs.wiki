@@ -527,3 +527,4 @@ NOTE:
 * IDN TLDs are not considered as WHMCS doesn't officially support them
 * Although we also return if the TLD requires EPP/Auth-Code for transfer, it doesn't update the setting in section `Domain Pricing`. That's not a bug, that's a feature. In case the EPP code settings got manually configured before, this won't get overwritten. So to activate the sync for EPP code, you'll first have to completely drop your old domain pricing configuration.
 * In the pricing popup you might recognize `-1.00` prices which are placeholders in WHMCS for being disabled. No need to worry if you sell then under your own costs!
+* We addressed topics to the WHMCS development team [here](https://whmcs.community/topic/298959-developer-documentation-for-registrar-pricing-sync/) that could be improved, have a read. This covers topics you should be aware of before using that feature!
