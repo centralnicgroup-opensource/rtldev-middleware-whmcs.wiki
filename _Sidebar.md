@@ -1,4 +1,4 @@
-[![HEXONET](https://hexonet.support/file.php/2238DCRNHQXJTTDTMZP0/5a79e2d39d3a9_hexonet.png)](https://www.hexonet.net)
+[![HEXONET](https://hexonet.support/assets/img/logo_hexonet.png)](https://www.hexonet.net)
 
 ## Registrar Module
 * [Start selling domains with HEXONET & WHMCS](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Start-selling-domains-with-HEXONET-&-WHMCS)
