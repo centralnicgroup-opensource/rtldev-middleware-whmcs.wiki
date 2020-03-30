@@ -522,6 +522,7 @@ Simple Answer: Yes, available [here](https://github.com/hexonet/whmcs-ispapi-reg
 Documentation around that topic:
 * https://docs.whmcs.com/Registrar_TLD_Sync
 * https://developers.whmcs.com/domain-registrars/tld-pricing-sync/
+
 NOTE:
 * ensure to increase `max_input_vars` in your php.ini to `10000` as a lot data is being submitted by whmcs
 * IDN TLDs are not considered as WHMCS doesn't officially support them
