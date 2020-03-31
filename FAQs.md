@@ -536,6 +536,6 @@ NOTE:
 
 For more general information, have a read here: https://wiki.hexonet.net/wiki/CO.UK#TLD_specific
 
-In the WHMCS admin area: navigate to domain page (one way: Clients > select your client > Domains > select your domain). On the domain details page, click on the 'Release Domain' button. A pop up with a text field for Transfer Tag will appear. Specify the registrar tag of the **gaining** registrar in that text field. Click on Submit.
+First create a transfer request at the gaining registrar. Then request the Domain Release a the loosing registrar by navigating to domain details page in WHMCS' Admin Area (one way: Clients > select your client > Domains > select your domain). There, click on the 'Release Domain' button. A pop up with a text field for Transfer Tag will appear. Specify the registrar tag of the **gaining** registrar in that text field. Click on Submit.
 
 Our tag is "1API-DE".
