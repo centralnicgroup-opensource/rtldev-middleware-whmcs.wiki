@@ -531,3 +531,11 @@ NOTE:
 > For example, transfers are generally only good for 1 year, so for years 2 and onward the price appears `-1.00`. Likewise if you opt to disable renewals for a certain length, it's perfectly legitimate to do that there as well. In particular, it's very difficult to renew a domain name for 10 years unless you do it at precisely the right time on the day of expiration, so 10 year renewal is frequently disabled with a values of `-1.00`.
 
 * We addressed topics to the WHMCS development team [here](https://whmcs.community/topic/298959-developer-documentation-for-registrar-pricing-sync/) that could be improved, have a read. This covers topics you should be aware of before using that feature!
+
+### 56 How does WHMCS handle the registrar/IPS tag for .UK domains?
+
+For more general information, have a read here: https://wiki.hexonet.net/wiki/CO.UK#TLD_specific
+
+In the WHMCS admin area: navigate to domain page(one way: Clients > select your client > Domains > select your domain). On the domain page, click on the 'Release Domain' button. A pop up with a text field for Transfer Tag will appear. Specify the registrar tag of the **gaining** registrar in that text field. Click on Submit.
+
+Our tag is "1API-DE".
