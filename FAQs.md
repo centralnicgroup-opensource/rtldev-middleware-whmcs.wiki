@@ -539,3 +539,9 @@ For more general information, have a read here: https://wiki.hexonet.net/wiki/CO
 First create a transfer request at the gaining registrar. Then request the Domain Release a the loosing registrar by navigating to domain details page in WHMCS' Admin Area (one way: Clients > select your client > Domains > select your domain). There, click on the 'Release Domain' button. A pop up with a text field for Transfer Tag will appear. Specify the registrar tag of the **gaining** registrar in that text field. Click on Submit.
 
 Our tag is "1API-DE".
+
+### 57 I am unable to update contact data for .IT domain name. I received the following error: "Missing required attribute; X-IT-ACCEPT-LIABILITY-TAC " but that flag isn't shown anywhere.
+
+.IT requires a special registrant change page that contains the additional and required data.
+On the client area, under a Domain management page, you will be able to see '.IT Change of Registrant' page. Use this page to update the data.
+
