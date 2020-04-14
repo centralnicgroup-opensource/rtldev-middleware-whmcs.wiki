@@ -66,6 +66,7 @@ RenewDomain():ALLOW
 * StatusUserClass
 
 *whmcs-ispapi-registrar*
+* QueryDomainOptions // new since WHMCS 7.10
 * StatusDomainApplication
 * CheckDomains
 * QueryDomainSuggestionList
