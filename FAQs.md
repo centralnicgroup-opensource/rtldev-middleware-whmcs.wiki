@@ -532,6 +532,8 @@ NOTE:
 
 * We addressed topics to the WHMCS development team [here](https://whmcs.community/topic/298959-developer-documentation-for-registrar-pricing-sync/) that could be improved, have a read. This covers topics you should be aware of before using that feature!
 
+*SINCE v2.7.0* the graceFee and redemptionFee Sync is also included.
+
 ### 56 How does WHMCS handle the registrar/IPS tag for .UK domains?
 
 For more general information, have a read here: https://wiki.hexonet.net/wiki/CO.UK#TLD_specific
