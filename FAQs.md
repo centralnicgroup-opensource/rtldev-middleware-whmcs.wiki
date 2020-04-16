@@ -547,3 +547,11 @@ Our tag is "1API-DE".
 .IT requires a special registrant change page that contains the additional and required data.
 On the client area, under a Domain management page, you will be able to see '.IT Change of Registrant' page. Use this page to update the data.
 
+### 58 When I update the auto-renewal setting of a domain in the WHMCS client area, the update is not reflecting on the HEXONET control panel.
+
+You cannot change the auto-renew setting on the HEXONET control panel from WHMCS. Auto-Renew settings are handled only internally by WHMCS and not forwarded to the registrar.  The domains managed by WHMCS always be set to AUTOEXPIRE in the control panel despite the setting of Auto-Renew on WHMCS.
+
+Please make sure that the account you are using is set to renewal mode AUTOEXPIRE in your control panel.  
+
+For more information please refer to the registrar module's usage guide
+
