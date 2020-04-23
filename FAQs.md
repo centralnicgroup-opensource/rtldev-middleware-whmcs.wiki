@@ -557,4 +557,7 @@ For more information please refer to the registrar module's usage guide
 
 ### 59 I am trying to set MX record priority to 10 but once I click on Save, the value automatically changes to 100. How can I fix this issue? (note: I am using Lagom template in my WHMCS)
 
-One reason could be: With the Langom template, the priority value sent as empty to our API. Our API then sets the default priority value as 100. (In this case, to clarify the Langom template behavior you need to contact WHMCS directly). To fix the issue, use the Six template.
+One reason could be: With the Langom template, the priority value sent as empty to our API. Our API then sets the default priority value as 100. To fix the issue, use the Six template.
+
+If you want to continue to use Langom template, please contact the provider/maintainer of this template to fix the issues. 
+
