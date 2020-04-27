@@ -534,6 +534,13 @@ NOTE:
 
 *SINCE v2.7.0* the graceFee and redemptionFee Sync is also included.
 
+If you're getting the below SQL error, please upgrade your DB software on your WHMCS version. It is probably related to column type `json` that is not supported by your DB software version.
+
+```
+SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'json null, `repository` varchar(255) not null, `authRequired` tinyint(1) not nul' at line 1 (SQL: create table `ispapi_tbltldconfigurations` (`tld` varchar(255) not null, `tldclass` varchar(255) not null, `periods` json null, `repository` varchar(255) not null, `authRequired` tinyint(1) not null, `idprotection` tinyint(1) not null) default character set utf8 collate utf8_unicode_ci)
+```
+please upgrade
+
 ### 56 How does WHMCS handle the registrar/IPS tag for .UK domains?
 
 For more general information, have a read here: https://wiki.hexonet.net/wiki/CO.UK#TLD_specific
