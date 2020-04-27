@@ -544,7 +544,7 @@ varchar(255) not null, `authRequired` tinyint(1) not nul' at line 1 (SQL: create
 null, `repository` varchar(255) not null, `authRequired` tinyint(1) not null, `idprotection` tinyint(1) not 
 null) default character set utf8 collate utf8_unicode_ci)
 ```
-please upgrade
+please upgrade. If you're using Maria DB -> fix is in progress. JSON Support is available starting with v10.2.7 of Maria DB.
 
 ### 56 How does WHMCS handle the registrar/IPS tag for .UK domains?
 
