@@ -534,7 +534,7 @@ NOTE:
 
 *SINCE v2.7.0* the graceFee and redemptionFee Sync is also included.
 
-If you're getting the below SQL error, please upgrade your DB software on your WHMCS version. It is probably related to column type `json` that is not supported by your DB software version.
+If you're getting the below SQL error, upgrade to v3.0.2. It changes the column type json to longtext which is finally working also for Maria DB and older SQL Server versions.
 
 ```
 SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual
@@ -544,7 +544,6 @@ varchar(255) not null, `authRequired` tinyint(1) not nul' at line 1 (SQL: create
 null, `repository` varchar(255) not null, `authRequired` tinyint(1) not null, `idprotection` tinyint(1) not 
 null) default character set utf8 collate utf8_unicode_ci)
 ```
-please upgrade. If you're using Maria DB -> fix is in progress. JSON Support is available starting with v10.2.7 of Maria DB.
 
 ### 56 How does WHMCS handle the registrar/IPS tag for .UK domains?
 
