@@ -213,11 +213,9 @@ In order to provide this additional fields on the registration page and map them
 
 > From WHMCS 7.0 on, to add new additional domains fields, create a new file named additionalfields.php within the /resources/domains/ directory.
 
-### Customize our default configuration ###
+### HEXONET's additional domain fields ###
 
-If you want to customize an additional domain field configuration, just copy the code of the appropriate domain extension out of the folder `/modules/registrars/ispapi/additionalfields` and add it *AFTER* the above mentioned code and apply your customizing. Please do not apply changes to our default configuration files as these changes will be lost when upgrading our registrar module to a newer version.
-
-Ensure to replace `$tld` in the copied code snippet with the lower case domain extension e.g. `.com` otherwise it won't work.
+If you want to customize an additional domain field configuration, just copy the code of the appropriate domain extension out of file `/modules/registrars/ispapi/additionaldomainfields_sample.php` and add it *AFTER* the above mentioned code and apply your customizing.
 
 ### Auto-prefill fields
 
@@ -225,6 +223,9 @@ For some of the additional domain fields, it makes sense to prefill them with da
 
 * VAT ID input fields
 * DK Hostmaster User ID input fields
+* .CA: Contact Language (X-CA-LANGUAGE)
+
+Let us know if you need other fields also being prefilled.
 
 #### DK Hostmaster User ID
 
@@ -247,9 +248,6 @@ Our module supports the following configuration properties (just for your unders
  * **Ispapi-Options** (string): Comma-separated list of parameter values, the order must match the ones provided in property **Options**. The mapping of values from **Options** to **Ispapi-Options** is stored in **Ispapi-Replacements**
 
  * **Ispapi-Replacements** (array): If the parameter value is a valid key of this array, it gets replaced by the respective value. Indirect use via Ispapi-Options is preferred, direct use makes sense to map older values for backward compatibility.
-
- * **Ispapi-Eval** (string): PHP code to execute, the parameter value after all replacements is stored in $value 
-
 
 ## HEXONET as Lookup Provider
 
