@@ -1,0 +1,52 @@
+# Introduction
+Firstly, we want to welcome you on board. We are always interested in making our WHMCS integration and documentation better. So, in case you want to provide us some feedback, you're welcome.
+We have a very short release cycle and can release patches and new features quickly, if necessary.
+
+Back topic, here the steps described in short about how to start with us using WHMCS.
+
+# Registrar Module Installation
+
+Even though a `HEXONET` Module is shipped with WHMCS, we highly recommend downloading and installing our whitelabel module `HEXONET/ispapi` which is the maintained version and providing you latest features and patches.
+Available for download [here](https://github.com/hexonet/whmcs-ispapi-registrar/releases).
+* Download the ZIP archive and extract it your HDD
+* Copy the contents of `whmcs-ispapi-registrar-<version>/install/modules/registrars` to the appropriate/matching folder of your WHMCS instance `<your instance>/modules/registrars`.
+
+## Additional Modules
+
+Find a list of further addons and widgets we offer [here](https://www.hexonet.net/de/resellers/integration#whmcs).
+These are **not** mandatory to get started, but still we want to point you to them for later reference.
+
+# Create a HEXONET Account
+
+We have two systems: OT&E and LIVE system. The OT&E system is thought for integration tests and everything you're doing there is for free - but ordered products are then also not existing in real. The LIVE system corresponds to the real world system and come with costs for ordered products and services.
+
+OT&E System Signup can be done [here](https://www.hexonet.net/signup-ote).
+LIVE System Signup can be done [here](https://www.hexonet.net/cart?signup=true).
+
+# Registrar Module Configuration
+
+Now, navigate in your WHMCS instance to `Setup > Products/Services > Domain Registrars`.
+There, ensure to have the `HEXONET` module **deactivated**.
+Find the `HEXONET/ispapi` Module in the list and activate it. If you're not able to find that Module in the list, something went wrong with the Module Installation - please check this part again please.
+Now, configure this Module by entering your credentials (OT&E or LIVE System Account).
+Activate `TestMode` by activating the checkbox in case you want to use the OT&E System - just ensure you don't mix it up with LIVE System Credentials or vice versa.
+
+Activate `TRANSFERLOCK` setting by using the appropriate checkbox to ensure outgoing transfers can't be initiated in ease. We suggest that setting not because it could be better for us as registrar - it helps securing your domain names from getting transferred out in ease.
+
+If you want to offer secure DNS / DNSSec, feel also free to activate the checkbox for `DNSSEC`.
+
+At `IRTP` setting, we suggest using `Option 2` to activate the default WHMCS way of the IRTP integration.
+
+Now, press Save and voilà. If you're getting a green message - you're connected. Otherwise, you have to investigate further as described [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/FAQs#49-login-failed-in-registrar-module).
+
+# Making Settings at HEXONET
+
+## Setting the default renewal mode for domains
+
+Please visit our own Frontend that we offer our customers for free here: [LIVE System](https://account.hexonet.net) or [OT&E System](https://account-ote.hexonet.net/).
+
+Click on your user name at top right and navigate to `Products > Domain Name Settings > Renewal Mode for New Domains`. Here select 'Expire Domain' and press 'Save'.
+
+Note: The renewal mode setting is only applied to new domain registrations in your account. If you already have domains registered in your account, but not available in WHMCS - use our domain importer addon, but ensure to reconfigure also the renewal mode of all such domains to `expire` too.
+
+This is necessary to avoid domains are getting automatically renewed and causing costs for you and in WHMCS they are not or even won't get renewed by the customer.
