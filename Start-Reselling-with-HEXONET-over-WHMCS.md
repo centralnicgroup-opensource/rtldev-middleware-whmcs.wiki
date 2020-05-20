@@ -50,3 +50,7 @@ Click on your user name at top right and navigate to `Products > Domain Name Set
 Note: The renewal mode setting is only applied to new domain registrations in your account. If you already have domains registered in your account, but not available in WHMCS - use our domain importer addon, but ensure to reconfigure also the renewal mode of all such domains to `expire` too.
 
 This is necessary to avoid domains are getting automatically renewed and causing costs for you and in WHMCS they are not or even won't get renewed by the customer.
+
+# Making Settings in WHMCS
+
+Navigate to `Setup > General Settings > Domains` and activate the checkbox `Use Clients Details` so that we are getting client data within Domain Registration Process in appropriate fields for use as admin/tech/billing contact.
