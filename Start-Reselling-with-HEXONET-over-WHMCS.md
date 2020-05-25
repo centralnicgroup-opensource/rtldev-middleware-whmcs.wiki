@@ -2,7 +2,15 @@
 Firstly, we want to welcome you on board. We are always interested in making our WHMCS integration and documentation better. So, in case you want to provide us some feedback, you're welcome.
 We have a very short release cycle and can release patches and new features quickly, if necessary.
 
-Back topic, here the steps described in short about how to start with us using WHMCS.
+Back to topic, here the steps described in short about how to start with us using WHMCS.
+
+## HEXONET
+
+Since 1999, HEXONET has been a leading developer and service provider of reseller technologies for the domain industry, including domain backordering. Thousands of resellers, startups and service providers from around the world trust HEXONET as their domain platform provider. Today, HEXONET manages about four million domains for its clients.
+
+## WHMCS
+
+WHMCS is an all-in-one domain provisioning, client management, billing/invoicing, and client support solution for any business selling through a website. By coupling WHMCS with HEXONET's registrar module, anyone can start reselling hundreds of profitable domain name extensions (TLDs) quickly and in ease.
 
 # Registrar Module Installation
 
