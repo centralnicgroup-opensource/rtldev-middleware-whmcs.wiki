@@ -81,4 +81,4 @@ If not configured, a registration attempt may fail as some of the Registries def
 
 # Final steps
 
-As the HEXONET system is a pre-paid system, you have to add funds to your account to be able to order products and services. For doing this login in to the HEXONET Control Panel ([OT&E System](https://account-ote.hexonet.net, [LIVE System](https://account.hexonet.net/)).
+As the HEXONET system is a pre-paid system, you have to add funds to your account to be able to order products and services. For doing this login in to the HEXONET Control Panel ([OT&E System](https://account-ote.hexonet.net, [LIVE System](https://account.hexonet.net/)). Click on your account name at the top right and then press the button `Add Funds`.
