@@ -32,8 +32,9 @@ These are **not** mandatory to get started, but still we want to point you to th
 
 We have two systems: OT&E and LIVE system. The OT&E system is thought for integration tests and everything you're doing there is for free - but ordered products are then also not existing in real. The LIVE system corresponds to the real world system and comes with costs for ordered products and services.
 
-OT&E System Signup can be done [here](https://www.hexonet.net/signup-ote).
 LIVE System Signup can be done [here](https://www.hexonet.net/cart?signup=true).
+OT&E System Signup can be done [here](https://www.hexonet.net/signup-ote).
+
 
 # Registrar Module Configuration
 
