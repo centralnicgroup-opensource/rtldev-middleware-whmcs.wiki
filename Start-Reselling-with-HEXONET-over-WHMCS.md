@@ -11,6 +11,18 @@ Available for download [here](https://github.com/hexonet/whmcs-ispapi-registrar/
 * Download the ZIP archive and extract it your HDD
 * Copy the contents of `whmcs-ispapi-registrar-<version>/install/modules/registrars` to the appropriate/matching folder of your WHMCS instance `<your instance>/modules/registrars`.
 
+For non-technicians the above step covers in detail:
+1. Navigate to the extracted folder of that zip archive. Where you will find a subfolder named like `whmcs-ispapi-registrar-3.0.5`. Thus, `<version>` was just a place holder we used in the explanation of the possible folder name as it is version dependent. Go into that folder.
+2. Below that sub folder, you again find a sub folder named `install`. Go into that folder.
+3. Below that sub folder, you again find a sub folder named `modules`. Go into that folder.
+4. Below that sub folder, you again find a sub folder named `registrars`. Go into that folder.
+5. Here you'll find a sub folder named `ispapi`. Copy that folder into the sub folder `/modules/registrars` of your WHMCS installation.
+
+For cPanel users: Use [this video](https://www.youtube.com/watch?v=SNtldWg_0gY) on how to upload and extract a ZIP archive using your cPanel.
+
+The path to your WHMCS installation is probably located under `/home/username/public_html/whmcs/` (cPanel) or `/var/www/whmcs`. In there you'll find the path `modules/registrars` where you have to copy the above folder to.
+
+
 ## Additional Modules
 
 Find a list of further addons and widgets we offer [here](https://www.hexonet.net/de/resellers/integration#whmcs).
