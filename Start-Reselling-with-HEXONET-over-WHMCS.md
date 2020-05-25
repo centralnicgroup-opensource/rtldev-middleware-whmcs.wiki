@@ -64,6 +64,8 @@ The path to your WHMCS installation is probably located under `/home/username/pu
 Note: Feel free to add yourself as Watcher to that github repository by clicking on the `Watch` button at the top of the page and then choose `Releases Only`.
 We are aware of that installation and upgrade effort of our module is something we need to minimize. We have projects in queue to achieve that and to cover a lot more.
 
+**Documentation is included in the Module Package.**
+
 ### Additional Modules
 
 Find a list of further addons and widgets we offer [here](https://www.hexonet.net/de/resellers/integration#whmcs).
