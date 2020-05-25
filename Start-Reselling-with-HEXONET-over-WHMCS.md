@@ -43,6 +43,7 @@ LIVE System Signup can be done [here](https://www.hexonet.net/cart?signup=true).
 OT&E System Signup can be done [here](https://www.hexonet.net/signup-ote).
 
 Your account will then be used in WHMCS for ordering our products and services and for managing them.
+The creation of your account is completely free of charge.
 
 # Registrar Module Configuration
 
@@ -77,3 +78,7 @@ This is necessary to avoid domains are getting automatically renewed and causing
 ## WHMCS to provide Admin/Tech/Billing contact data
 Navigate to `Setup > General Settings > Domains` and activate the checkbox `Use Clients Details` or alternatively configure the input fields directly after that checkbox accordingly. This configures WHMCS to provide the appropriate contact data in the Domain Registration Process.
 If not configured, a registration attempt may fail as some of the Registries defined one or more such contacts as mandatory.
+
+# Final steps
+
+As the HEXONET system is a pre-paid system, you have to add funds to your account to be able to order products and services. For doing this login in to the HEXONET Control Panel ([OT&E System](https://account-ote.hexonet.net, [LIVE System](https://account.hexonet.net/)).
