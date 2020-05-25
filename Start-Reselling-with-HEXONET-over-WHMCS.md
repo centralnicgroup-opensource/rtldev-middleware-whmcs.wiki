@@ -9,7 +9,7 @@ Back topic, here the steps described in short about how to start with us using W
 Even though a `HEXONET` Module is shipped with WHMCS, we highly recommend downloading and installing our whitelabel module `HEXONET/ispapi` which is the maintained version and providing you latest features and patches.
 Available for download [here](https://github.com/hexonet/whmcs-ispapi-registrar/releases).
 * Download the ZIP archive and extract it your HDD
-* Copy the contents of folder `whmcs-ispapi-registrar-<version>/install/modules/registrars` to the appropriate/matching folder of your WHMCS instance `<your instance>/modules/registrars`.
+* Copy the contents of folder e.g. `whmcs-ispapi-registrar-3.0.6/install/modules/registrars` to the appropriate/matching folder of your WHMCS instance `modules/registrars`.
 
 For non-technicians the above step covers in detail:
 1. Navigate to the extracted folder of that zip archive. Where you will find a subfolder named like `whmcs-ispapi-registrar-3.0.5`. Thus, `<version>` was just a place holder we used in the explanation of the possible folder name as it is version dependent. Go into that folder.
