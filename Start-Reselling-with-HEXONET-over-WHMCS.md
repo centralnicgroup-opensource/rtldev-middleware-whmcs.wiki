@@ -30,7 +30,6 @@ For cPanel users: Use [this video](https://www.youtube.com/watch?v=SNtldWg_0gY) 
 
 The path to your WHMCS installation is probably located under `/home/username/public_html/whmcs/` (cPanel) or `/var/www/whmcs`. In there you'll find the path `modules/registrars` where you have to copy the above folder to.
 
-
 ## Additional Modules
 
 Find a list of further addons and widgets we offer [here](https://www.hexonet.net/de/resellers/integration#whmcs).
@@ -43,6 +42,7 @@ We have two systems: OT&E and LIVE system. The OT&E system is thought for integr
 LIVE System Signup can be done [here](https://www.hexonet.net/cart?signup=true).
 OT&E System Signup can be done [here](https://www.hexonet.net/signup-ote).
 
+Your account will then be used in WHMCS for ordering our products and services and for managing them.
 
 # Registrar Module Configuration
 
