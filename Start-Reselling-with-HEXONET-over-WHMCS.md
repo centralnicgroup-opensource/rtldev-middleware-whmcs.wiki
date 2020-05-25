@@ -45,6 +45,8 @@ OT&E System Signup can be done [here](https://www.hexonet.net/signup-ote).
 Your account will then be used in WHMCS for ordering our products and services and for managing them.
 The creation of your account is completely free of charge.
 
+Once your account is created, a confirmation email with connection information will be provided to you via email.
+
 # Registrar Module Configuration
 
 Now, navigate in your WHMCS instance to `Setup > Products/Services > Domain Registrars`.
