@@ -1,88 +1,103 @@
 # Introduction
+Firstly, we want to welcome you on board. We are always interested in making our WHMCS integration and documentation better. So, in case you want to provide us some feedback, you're welcome.
+We have a very short release cycle and can release patches and new features quickly, if necessary.
+
+Back to topic, here the steps described in short about how to start with us using WHMCS.
 
 ## HEXONET
 
-Since 1999, HEXONET has been a leading developer and service provider of reseller
-technologies for the domain industry, including domain backordering. Thousands of
-resellers, startups and service providers from around the world trust HEXONET as their
-domain platform provider. Today, HEXONET manages about four million domains for its
-clients.
+Since 1999, HEXONET has been a leading developer and service provider of reseller technologies for the domain industry, including domain backordering. Thousands of resellers, startups and service providers from around the world trust HEXONET as their domain platform provider. Today, HEXONET manages about four million domains for its clients.
 
 ## WHMCS
 
-WHMCS is an all-in-one domain provisioning, client management, billing/invoicing, and
-client support solution for any business selling through a website. By coupling WHMCS with
-HEXONET's registrar modules, anyone can start reselling hundreds of profitable domain
-name extensions (TLDs) quickly and easily.
+WHMCS is an all-in-one domain provisioning, client management, billing/invoicing, and client support solution for any business selling through a website. By coupling WHMCS with HEXONET's registrar module, anyone can start reselling hundreds of profitable domain name extensions (TLDs) quickly and in ease.
 
-# Getting Started
+If you have not yet WHMCS set up, please follow their [Installation Guide](https://docs.whmcs.com/Installing_WHMCS) which explains this completely and well.
+System Requirements can be found [here](https://docs.whmcs.com/System_Requirements) - there you'll also find notes about the support of specific platforms like Windows. You should be aware of all that.
 
-Selling domain names with HEXONET using WHMCS is very easy. The process includes
-the following four steps:
-   1. Create a HEXONET account
-   2. Install the WHMCS Software
-   3. Install the ISPAPI Registrar Module
-   4. Install the ISPAPI High Performance DomainChecker Module (optional)
+# Create a HEXONET Account
 
-## Step 1: Create your HEXONET account
+We have two systems: OT&E and LIVE system. The OT&E system is thought for integration tests and everything you're doing there is for free - but ordered products are then also not existing in real. With an OT&E account, all functionality and transactional processes can be tested thoroughly.The LIVE system corresponds to the real world system and comes with costs for ordered products and services.
 
-All domain names will be registered through your HEXONET account.
+LIVE System Signup can be done [here](https://www.hexonet.net/cart?signup=true).
+OT&E System Signup can be done [here](https://www.hexonet.net/signup-ote).
 
-The creation of your HEXONET account is completely free of charge and only when you
-are ready is it necessary to fund your account to start buying domain names.
+Your account will then be used in WHMCS for ordering our products and services and for managing them.
+The creation of your account is completely free of charge.
 
-To prepare domain name resellers as well as resellers to test their online business
-systems, HEXONET also provides free of charge, OT&E (testing) accounts. With these
-accounts, all functionality and transactional processes can be tested thoroughly.
+Once your account is created, a confirmation email with connection information will be provided to you via email.
 
-To create your OT&E test account please visit - https://www.hexonet.net/signup-ote
+# Making Settings at HEXONET
 
-To create your PRODUCTION account please visit - https://www.hexonet.net/sign-up
+## Setting the default renewal mode for domains
 
-Once your account is created, a confirmation email with connection information will be
-provided to you via email.
+Please visit our own Frontend that we offer our customers for free here: [LIVE System](https://account.hexonet.net) or [OT&E System](https://account-ote.hexonet.net/).
 
-## Step 2: Install the WHMCS Software
+Click on your user name at top right and navigate to `Products > Domain Name Settings > Renewal Mode for New Domains`. Here select 'Expire Domain' and press 'Save'.
 
-## System Requirements:
+Note: The renewal mode setting is only applied to new domain registrations in your account. If you already have domains registered in your account, but not available in WHMCS - use our domain importer addon, but ensure to reconfigure also the renewal mode of all such domains to `expire` too.
 
-Most current Linux based web servers (Apache) with PHP & MySQL installed will be
-capable of running WHMCS. Other environments such as Windows-based configurations
-may experience compatibility issues and are not supported.
+This is necessary to avoid domains are getting automatically renewed and causing costs for you and in WHMCS they are not or even won't get renewed by the customer.
 
-The minimum and recommended system requirements for running WHMCS 7.5.0 and later can be found [here](https://docs.whmcs.com/System_Requirements)
+# Making Settings in WHMCS
 
-**WHMCS Installation Instructions:**
+## Registrar Module Installation
 
-Installing WHMCS is simple and fully explained [here](http://docs.whmcs.com/Installing_WHMCS) 
+A Registrar Module connects WHMCS to the Domain Registrar's System.
 
-## Step 3: Install the ISPAPI Registrar Module
+Even though a `HEXONET` Module is shipped with WHMCS, we highly recommend downloading and installing our white label module `HEXONET/ispapi` which is the maintained version and providing you latest features and patches. The 
+Available for download [here](https://github.com/hexonet/whmcs-ispapi-registrar/releases).
+* Download the ZIP archive and extract it your HDD
+* Copy the contents of folder e.g. `whmcs-ispapi-registrar-3.0.6/install/modules/registrars` to the appropriate/matching folder of your WHMCS instance `modules/registrars`.
 
-The ISPAPI Registrar Module connects WHMCS to your HEXONET account to start
-processing live domain name registrations.
+For non-technicians the above step covers in detail:
+1. Navigate to the extracted folder of that zip archive. Where you will find a sub folder named like `whmcs-ispapi-registrar-3.0.5`. Go into that folder.
+2. Below that sub folder, you again find a sub folder named `install`. Go into that folder.
+3. Below that sub folder, you again find a sub folder named `modules`. Go into that folder.
+4. Below that sub folder, you again find a sub folder named `registrars`. Go into that folder.
+5. Here you'll find a sub folder named `ispapi`. Copy that folder into the sub folder `/modules/registrars` of your WHMCS installation.
 
-**Installation**:
+For cPanel users: Use [this video](https://www.youtube.com/watch?v=SNtldWg_0gY) on how to upload and extract a ZIP archive using your cPanel.
 
-* Latest module version is available [here](https://github.com/hexonet/whmcs-ispapi-registrar/raw/master/whmcs-ispapi-registrar-latest.zip)
+The path to your WHMCS installation is probably located under `/home/username/public_html/whmcs/` (cPanel) or `/var/www/whmcs`. In there you'll find the path `modules/registrars` where you have to copy the above folder to.
 
-* Documentation is included in the zip package.
+Note: Feel free to add yourself as Watcher to that github repository by clicking on the `Watch` button at the top of the page and then choose `Releases Only`.
+We are aware of that installation and upgrade effort of our module is something we need to minimize. We have projects in queue to achieve that and to cover a lot more.
 
-## Step 4: Install the ISPAPI High Performance DomainChecker Module (Optional)
+**Documentation is included in the Module Package.**
 
-The ISPAPI High Performance DomainChecker Module enables extremely quick domain
-availability checks utilizing HEXONET's registrar API. Additionally, this module also allows
-the reseller to sell lucrative premium domain names.
+### Additional Modules
 
-**Live Demo:**
+Find a list of further addons and widgets we offer [here](https://www.hexonet.net/de/resellers/integration#whmcs).
+These are **not** mandatory to get started, but still we want to point you to them for later reference.
 
-• Demo site is available at https://try-whmcs.hexonet.net/
+## Registrar Module Configuration
 
-**Installation**:
+Now, navigate in your WHMCS instance to `Setup > Products/Services > Domain Registrars`.
+There, ensure to have the `HEXONET` module **deactivated**.
+Find the `HEXONET/ispapi` Module in the list and activate it. If you're not able to find that Module in the list, something went wrong with the Module Installation - please check this part again please.
+Now, configure this Module by entering your credentials (OT&E or LIVE System Account).
+Activate `TestMode` by activating the checkbox in case you want to use the OT&E System - just ensure you don't mix it up with LIVE System Credentials or vice versa.
 
-• Latest module version is available [here](https://github.com/hexonet/whmcs-ispapi-domainchecker/raw/master/whmcs-ispapi-domainchecker-latest.zip).
+Activate `TRANSFERLOCK` setting by using the appropriate checkbox to ensure outgoing transfers can't be initiated in ease. We suggest that setting not because it could be better for us as registrar - it helps securing your domain names from getting transferred out in ease.
 
-• Documentation is included in the zip package.
+If you want to offer secure DNS / DNSSec, feel also free to activate the checkbox for `DNSSEC`.
 
+At `IRTP` setting, we suggest using `Option 2` to activate the default WHMCS way of the IRTP integration.
+
+Now, press Save and voilà. If you're getting a green message - you're connected. Otherwise, you have to investigate further as described [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/FAQs#49-login-failed-in-registrar-module).
+
+## WHMCS to provide Admin/Tech/Billing contact data
+Navigate to `Setup > General Settings > Domains` and activate the checkbox `Use Clients Details` or alternatively configure the input fields directly after that checkbox accordingly. This configures WHMCS to provide the appropriate contact data in the Domain Registration Process.
+If not configured, a registration attempt may fail as some of the Registries defined one or more such contacts as mandatory.
+
+## [Optional] Install our High Performance DomainChecker Module
+
+The ISPAPI High Performance DomainChecker Module enables extremely fast domain availability checks utilizing HEXONET's registrar API. Further more, this module also allows the reseller to sell lucrative premium domain names. Follow [this guide](https://github.com/hexonet/whmcs-ispapi-domainchecker/blob/master/README.md) to get it up and running. **Documentation is included in the DomainChecker Module Package**.
+
+# Final steps
+
+As the HEXONET system is a pre-paid system, you have to add funds to your account to be able to order products and services. For doing this login in to the HEXONET Control Panel ([OT&E System](https://account-ote.hexonet.net, [LIVE System](https://account.hexonet.net/)). Click on your account name at the top right and then press the button `Add Funds`.
 
 # Support
 
