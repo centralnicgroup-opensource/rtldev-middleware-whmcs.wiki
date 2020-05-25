@@ -99,6 +99,8 @@ The ISPAPI High Performance DomainChecker Module enables extremely fast domain a
 
 As the HEXONET system is a pre-paid system, you have to add funds to your account to be able to order products and services. For doing this login in to the HEXONET Control Panel ([OT&E System](https://account-ote.hexonet.net, [LIVE System](https://account.hexonet.net/)). Click on your account name at the top right and then press the button `Add Funds`.
 
+Continue with our Guide about [How to secure your WHMCS installation](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/How-to-secure-your-WHMCS-installation). We cover here of course just the part related to WHMCS and the use of our Module. Further documentation about securing your WHMCS installation, can be found in the `Post Installation Suggested Steps` section of the [WHMCS Installation Guide](https://docs.whmcs.com/Installing_WHMCS#Post_Installation_Suggested_Steps).
+
 # Support
 
 If you need any further assistance, technical support at  https://hexonet.support
