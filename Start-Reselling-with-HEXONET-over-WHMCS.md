@@ -15,6 +15,30 @@ WHMCS is an all-in-one domain provisioning, client management, billing/invoicing
 If you have not yet WHMCS set up, please follow their [Installation Guide](https://docs.whmcs.com/Installing_WHMCS) which explains this completely and well.
 System Requirements can be found [here](https://docs.whmcs.com/System_Requirements) - there you'll also find notes about the support of specific platforms like Windows. You should be aware of all that.
 
+# Create a HEXONET Account
+
+We have two systems: OT&E and LIVE system. The OT&E system is thought for integration tests and everything you're doing there is for free - but ordered products are then also not existing in real. With an OT&E account, all functionality and transactional processes can be tested thoroughly.The LIVE system corresponds to the real world system and comes with costs for ordered products and services.
+
+LIVE System Signup can be done [here](https://www.hexonet.net/cart?signup=true).
+OT&E System Signup can be done [here](https://www.hexonet.net/signup-ote).
+
+Your account will then be used in WHMCS for ordering our products and services and for managing them.
+The creation of your account is completely free of charge.
+
+Once your account is created, a confirmation email with connection information will be provided to you via email.
+
+# Making Settings at HEXONET
+
+## Setting the default renewal mode for domains
+
+Please visit our own Frontend that we offer our customers for free here: [LIVE System](https://account.hexonet.net) or [OT&E System](https://account-ote.hexonet.net/).
+
+Click on your user name at top right and navigate to `Products > Domain Name Settings > Renewal Mode for New Domains`. Here select 'Expire Domain' and press 'Save'.
+
+Note: The renewal mode setting is only applied to new domain registrations in your account. If you already have domains registered in your account, but not available in WHMCS - use our domain importer addon, but ensure to reconfigure also the renewal mode of all such domains to `expire` too.
+
+This is necessary to avoid domains are getting automatically renewed and causing costs for you and in WHMCS they are not or even won't get renewed by the customer.
+
 # Registrar Module Installation
 
 Even though a `HEXONET` Module is shipped with WHMCS, we highly recommend downloading and installing our white label module `HEXONET/ispapi` which is the maintained version and providing you latest features and patches.
@@ -33,22 +57,12 @@ For cPanel users: Use [this video](https://www.youtube.com/watch?v=SNtldWg_0gY) 
 
 The path to your WHMCS installation is probably located under `/home/username/public_html/whmcs/` (cPanel) or `/var/www/whmcs`. In there you'll find the path `modules/registrars` where you have to copy the above folder to.
 
+Note: Feel free to add yourself as Watcher to that github repository by clicking on the `Watch` button at the top of the page and then choose `Releases Only`.
+
 ## Additional Modules
 
 Find a list of further addons and widgets we offer [here](https://www.hexonet.net/de/resellers/integration#whmcs).
 These are **not** mandatory to get started, but still we want to point you to them for later reference.
-
-# Create a HEXONET Account
-
-We have two systems: OT&E and LIVE system. The OT&E system is thought for integration tests and everything you're doing there is for free - but ordered products are then also not existing in real. With an OT&E account, all functionality and transactional processes can be tested thoroughly.The LIVE system corresponds to the real world system and comes with costs for ordered products and services.
-
-LIVE System Signup can be done [here](https://www.hexonet.net/cart?signup=true).
-OT&E System Signup can be done [here](https://www.hexonet.net/signup-ote).
-
-Your account will then be used in WHMCS for ordering our products and services and for managing them.
-The creation of your account is completely free of charge.
-
-Once your account is created, a confirmation email with connection information will be provided to you via email.
 
 # Registrar Module Configuration
 
@@ -65,18 +79,6 @@ If you want to offer secure DNS / DNSSec, feel also free to activate the checkbo
 At `IRTP` setting, we suggest using `Option 2` to activate the default WHMCS way of the IRTP integration.
 
 Now, press Save and voilà. If you're getting a green message - you're connected. Otherwise, you have to investigate further as described [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/FAQs#49-login-failed-in-registrar-module).
-
-# Making Settings at HEXONET
-
-## Setting the default renewal mode for domains
-
-Please visit our own Frontend that we offer our customers for free here: [LIVE System](https://account.hexonet.net) or [OT&E System](https://account-ote.hexonet.net/).
-
-Click on your user name at top right and navigate to `Products > Domain Name Settings > Renewal Mode for New Domains`. Here select 'Expire Domain' and press 'Save'.
-
-Note: The renewal mode setting is only applied to new domain registrations in your account. If you already have domains registered in your account, but not available in WHMCS - use our domain importer addon, but ensure to reconfigure also the renewal mode of all such domains to `expire` too.
-
-This is necessary to avoid domains are getting automatically renewed and causing costs for you and in WHMCS they are not or even won't get renewed by the customer.
 
 # Making Settings in WHMCS
 
