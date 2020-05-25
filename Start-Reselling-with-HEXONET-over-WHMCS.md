@@ -66,4 +66,6 @@ This is necessary to avoid domains are getting automatically renewed and causing
 
 # Making Settings in WHMCS
 
-Navigate to `Setup > General Settings > Domains` and activate the checkbox `Use Clients Details` so that we are getting client data within Domain Registration Process in appropriate fields for use as admin/tech/billing contact.
+## WHMCS to provide Admin/Tech/Billing contact data
+Navigate to `Setup > General Settings > Domains` and activate the checkbox `Use Clients Details` or alternatively configure the input fields directly after that checkbox accordingly. This configures WHMCS to provide the appropriate contact data in the Domain Registration Process.
+If not configured, a registration attempt may fail as some of the Registries defined one or more such contacts as mandatory.
