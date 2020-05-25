@@ -12,6 +12,9 @@ Since 1999, HEXONET has been a leading developer and service provider of reselle
 
 WHMCS is an all-in-one domain provisioning, client management, billing/invoicing, and client support solution for any business selling through a website. By coupling WHMCS with HEXONET's registrar module, anyone can start reselling hundreds of profitable domain name extensions (TLDs) quickly and in ease.
 
+If you have not yet WHMCS set up, please follow their [Installation Guide](https://docs.whmcs.com/Installing_WHMCS) which explains this completely and well.
+System Requirements can be found [here](https://docs.whmcs.com/System_Requirements) - there you'll also find notes about the support of specific platforms like Windows. You should be aware of all that.
+
 # Registrar Module Installation
 
 Even though a `HEXONET` Module is shipped with WHMCS, we highly recommend downloading and installing our white label module `HEXONET/ispapi` which is the maintained version and providing you latest features and patches.
