@@ -39,7 +39,9 @@ Note: The renewal mode setting is only applied to new domain registrations in yo
 
 This is necessary to avoid domains are getting automatically renewed and causing costs for you and in WHMCS they are not or even won't get renewed by the customer.
 
-# Registrar Module Installation
+# Making Settings in WHMCS
+
+## Registrar Module Installation
 
 Even though a `HEXONET` Module is shipped with WHMCS, we highly recommend downloading and installing our white label module `HEXONET/ispapi` which is the maintained version and providing you latest features and patches.
 Available for download [here](https://github.com/hexonet/whmcs-ispapi-registrar/releases).
@@ -59,12 +61,12 @@ The path to your WHMCS installation is probably located under `/home/username/pu
 
 Note: Feel free to add yourself as Watcher to that github repository by clicking on the `Watch` button at the top of the page and then choose `Releases Only`.
 
-## Additional Modules
+### Additional Modules
 
 Find a list of further addons and widgets we offer [here](https://www.hexonet.net/de/resellers/integration#whmcs).
 These are **not** mandatory to get started, but still we want to point you to them for later reference.
 
-# Registrar Module Configuration
+## Registrar Module Configuration
 
 Now, navigate in your WHMCS instance to `Setup > Products/Services > Domain Registrars`.
 There, ensure to have the `HEXONET` module **deactivated**.
@@ -79,8 +81,6 @@ If you want to offer secure DNS / DNSSec, feel also free to activate the checkbo
 At `IRTP` setting, we suggest using `Option 2` to activate the default WHMCS way of the IRTP integration.
 
 Now, press Save and voilà. If you're getting a green message - you're connected. Otherwise, you have to investigate further as described [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/FAQs#49-login-failed-in-registrar-module).
-
-# Making Settings in WHMCS
 
 ## WHMCS to provide Admin/Tech/Billing contact data
 Navigate to `Setup > General Settings > Domains` and activate the checkbox `Use Clients Details` or alternatively configure the input fields directly after that checkbox accordingly. This configures WHMCS to provide the appropriate contact data in the Domain Registration Process.
