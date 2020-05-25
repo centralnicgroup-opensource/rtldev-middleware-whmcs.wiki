@@ -43,7 +43,9 @@ This is necessary to avoid domains are getting automatically renewed and causing
 
 ## Registrar Module Installation
 
-Even though a `HEXONET` Module is shipped with WHMCS, we highly recommend downloading and installing our white label module `HEXONET/ispapi` which is the maintained version and providing you latest features and patches.
+A Registrar Module connects WHMCS to the Domain Registrar's System.
+
+Even though a `HEXONET` Module is shipped with WHMCS, we highly recommend downloading and installing our white label module `HEXONET/ispapi` which is the maintained version and providing you latest features and patches. The 
 Available for download [here](https://github.com/hexonet/whmcs-ispapi-registrar/releases).
 * Download the ZIP archive and extract it your HDD
 * Copy the contents of folder e.g. `whmcs-ispapi-registrar-3.0.6/install/modules/registrars` to the appropriate/matching folder of your WHMCS instance `modules/registrars`.
@@ -60,6 +62,7 @@ For cPanel users: Use [this video](https://www.youtube.com/watch?v=SNtldWg_0gY) 
 The path to your WHMCS installation is probably located under `/home/username/public_html/whmcs/` (cPanel) or `/var/www/whmcs`. In there you'll find the path `modules/registrars` where you have to copy the above folder to.
 
 Note: Feel free to add yourself as Watcher to that github repository by clicking on the `Watch` button at the top of the page and then choose `Releases Only`.
+We are aware of that installation and upgrade effort of our module is something we need to minimize. We have projects in queue to achieve that and to cover a lot more.
 
 ### Additional Modules
 
