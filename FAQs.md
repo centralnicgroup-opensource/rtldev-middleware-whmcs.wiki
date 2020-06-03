@@ -195,7 +195,7 @@ Please also configure your default nameservers in your WHMCS.
 With WHMCS version 5x the following module versions are compatible:
 
 * Registrar module <= v1.0.43
-* DomainChecker module <= v1.9.1
+* DomainChecker module <= v1.9.1, [here](https://www.hexonet.net/files/whmcs/ispapi/ispapi_whmcs-domaincheckaddon-6-latest.zip)
 * Backorder module >= v1.0.0 - <=v1.1.1
 * Pricing importer module <= v1.4
 * [SSL Cert addon](https://www.hexonet.net/files/whmcs/ispapi/ispapissl_whmcs-6.0.0.zip)
