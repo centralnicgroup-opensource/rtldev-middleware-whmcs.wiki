@@ -194,25 +194,20 @@ Please also configure your default nameservers in your WHMCS.
 
 With WHMCS version 5x the following module versions are compatible:
 
-Registrar module - v1.0.43 and < v1.0.43
-
-DomainChecker module - v1.9.1 and < v1.9.1
-
-Backorder module - current available versions work only on (from 1.0.0) > WHMCS 5
-
-Pricing importer module - v1.4 and < v1.4
-
-####################################################################################
+* Registrar module <= v1.0.43
+* DomainChecker module <= v1.9.1
+* Backorder module >= v1.0.0 - <=v1.1.1
+* Pricing importer module <= v1.4
 
 With WHMCS versions 6x the following module versions are compatible:
 
-Registrar module - v1.0.52 and < v1.0.52
+* Registrar module <= v1.0.52
+* DomainChecker module <= v7.2.3
+* Backorder module <= v1.1.1
+* Pricing importer module <= v2.3
 
-DomainChecker module - v7.2.3 and < v7.2.3
-
-Backorder module - v1.1.1 and < v1.1.1
-
-Pricing importer module - v2.3 and < v2.3
+Further compatibility notes can also be found in the README.md of the appropriate module.
+If not stated out, feel free to ask.
 
 ### 24. _sync method updated since v1.8.2. What is the update?
 
