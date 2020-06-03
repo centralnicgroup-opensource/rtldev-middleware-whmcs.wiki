@@ -198,6 +198,7 @@ With WHMCS version 5x the following module versions are compatible:
 * DomainChecker module <= v1.9.1
 * Backorder module >= v1.0.0 - <=v1.1.1
 * Pricing importer module <= v1.4
+* [SSL Cert addon](https://www.hexonet.net/files/whmcs/ispapi/ispapissl_whmcs-6.0.0.zip)
 
 With WHMCS versions 6x the following module versions are compatible:
 
@@ -205,6 +206,7 @@ With WHMCS versions 6x the following module versions are compatible:
 * DomainChecker module <= v7.2.3
 * Backorder module <= v1.1.1
 * Pricing importer module <= v2.3
+* [SSL Cert addon](https://www.hexonet.net/files/whmcs/ispapi/ispapissl_whmcs-6.0.0.zip)
 
 Further compatibility notes can also be found in the README.md of the appropriate module.
 If not stated out, feel free to ask.
