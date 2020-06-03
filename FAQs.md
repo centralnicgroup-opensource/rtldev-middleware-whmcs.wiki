@@ -2,7 +2,7 @@
 
 I am unable to register special domains like .ca, .de, .it, etc,. Your API gives an error message: Missing the required information. How can I solve this issue and be able to register domains?
 
-* To learn about special cases of any TLD, you can search for it on our wiki and read the document: [wiki](https://wiki.hexonet.net/wiki/Main_Page)under 'TLD Specific' section.
+* To learn about special cases of any TLD, you can search for it on our wiki and read the document: [wiki](https://wiki.hexonet.net/wiki/Main_Page) under 'TLD Specific' section.
 * In order to find the reason for your failed domain registration, navigate on your WHMCS admin area > Utilities > Logs > Module Log. Make sure that you have already Enabled debug logging.   
 * The special TLDs require some additional information to register them. The additional information can be provided to our system using WHMCS additional fields. We ship sample additional fields with our ISPAPI registrar module's installation folder. The file name is 'additionaldomainfields_sample.php'. In this file, you will find additional fields for all possible TLDs. You can simply copy the required code from this file and paste it in another file called 'additionalfields.php' under the path: <your WHMCS>/resources/domains/. **You should create this 'additionalfields.php' file in your system if does not exist yet.**.
 * By using our additional fields code, you will be able to send required additional data of a domain to our system.
