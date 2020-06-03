@@ -18,10 +18,12 @@ I am unable to register special domains like .ca, .de, .it, etc,. Your API gives
 
 ### 2. Do you provide the Grace Period and Redemption Period? What are their duration and fees?
 
-The redemption period is nothing but a Restorable period and also we call it a 'Deletion Restorable Period'. You can find the duration of this period on our wiki for each TLD. For example, https://wiki.hexonet.net/wiki/COM see 'Deletion Restorable Period'.
-For pricing - on the control panel, navigate under your account > BILLING > Prices & costs > Domains > see 'Restore' column for pricing.
-Unfortunately, at the moment you need to add these prices manually under the 'Domain Pricing' page for each TLD.
-We have it in our wish-list to implement. 
+The redemption period is nothing but a Restorable period and also we call it a 'Deletion Restorable Period'.
+
+These settings are now part of TLD Import & Pricing Sync Feature of WHMCS v7.10. Prices / durations can be found there.
+
+*Releases < WHMCS 7.10:*
+You can find the duration of the redemption period on our wiki for each TLD. For example, https://wiki.hexonet.net/wiki/COM see 'Deletion Restorable Period'. Pricing can be found in the [control panel](https://account.hexonet.net). Navigate under your account > BILLING > Prices & costs > Domains > see 'Restore' column for pricing.
 
 ### 3. Do you provide these: ID Protection, DNS Management, and Email Forwarding? and their Fees?
 
