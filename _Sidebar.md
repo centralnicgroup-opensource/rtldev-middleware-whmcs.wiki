@@ -9,7 +9,6 @@
 * [FAQs](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/FAQs)
 
 ### Contact Us
-* [Slack](https://hexonet-sdk.slack.com/messages/CD9AVRQ6N)
 * [Stack Overflow](https://stackoverflow.com/questions/tagged/whmcs-ispapi-registrar)
 * [Listed Developers](https://github.com/hexonet/whmcs-ispapi-registrar/blob/master/README.md#authors)
 * [Support Team](https://hexonet.support)
