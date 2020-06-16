@@ -60,6 +60,7 @@ RenewDomain():ALLOW
 * ModifyDomain
 
 *whmcs-ispapi-pricingimporter*
+
 (deprecated as of `Registrar TLD Sync feature available since WHMCS 7.10)
 * CheckAuthentication
 * QueryUserClassList
