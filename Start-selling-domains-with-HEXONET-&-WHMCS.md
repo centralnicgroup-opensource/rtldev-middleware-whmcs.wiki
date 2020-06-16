@@ -47,7 +47,7 @@ A Registrar Module connects WHMCS to the Domain Registrar's System.
 
 Even though a `HEXONET` Module is shipped with WHMCS, we highly recommend downloading and installing our white label module `HEXONET/ispapi` which is the maintained version and providing you latest features and patches. The 
 Available for download [here](https://github.com/hexonet/whmcs-ispapi-registrar/releases).
-* Download the ZIP archive and extract it your HDD
+* Download the ZIP archive and extract it to your HDD
 * Copy the contents of folder e.g. `whmcs-ispapi-registrar-3.0.6/install/modules/registrars` to the appropriate/matching folder of your WHMCS instance `modules/registrars`.
 
 For non-technicians the above step covers in detail:
@@ -59,7 +59,11 @@ For non-technicians the above step covers in detail:
 
 For cPanel users: Use [this video](https://www.youtube.com/watch?v=SNtldWg_0gY) on how to upload and extract a ZIP archive using your cPanel.
 
-The path to your WHMCS installation is probably located under `/home/username/public_html/whmcs/` (cPanel) or `/var/www/whmcs`. In there you'll find the path `modules/registrars` where you have to copy the above folder to.
+The path to your WHMCS installation depends on your setup. If you're not using CPanel, it probably find it located under `/var/www/whmcs` or similar. If you're using CPanel, then check the location `/home/<username>/public_html/whmcs` or folder `gwcorp` in your `public_html` folder. In there you'll find the path `modules/registrars` where you have to copy the above folder to.
+
+![](https://user-images.githubusercontent.com/229425/84744751-edb09180-afb3-11ea-91b4-7e939fcc5995.png)
+![](https://user-images.githubusercontent.com/229425/84744787-f739f980-afb3-11ea-9e9e-0c1961eaa58f.png)
+
 
 Note: Feel free to add yourself as Watcher to that github repository by clicking on the `Watch` button at the top of the page and then choose `Releases Only`.
 We are aware of that installation and upgrade effort of our module is something we need to minimize. We have projects in queue to achieve that and to cover a lot more.
