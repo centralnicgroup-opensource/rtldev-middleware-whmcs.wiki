@@ -70,7 +70,7 @@ For non cPanel users: check location `/var/www/whmcs` (default path) or eventual
 Note: Feel free to add yourself as Watcher to that github repository by clicking on the `Watch` button at the top of the page and then choose `Releases Only`.
 We are aware of that installation and upgrade effort of our module is something we need to minimize. We have projects in queue to achieve that and to cover a lot more.
 
-**Documentation is included in the Module Package.**
+**Documentation is also included in the Module Package for offline reading.**
 
 ### Additional Modules
 
