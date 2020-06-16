@@ -251,6 +251,11 @@ Our module supports the following configuration properties (just for your unders
 
  * **Ispapi-Replacements** (array): If the parameter value is a valid key of this array, it gets replaced by the respective value. Indirect use via Ispapi-Options is preferred, direct use makes sense to map older values for backward compatibility.
 
+## Pricing Import
+
+For WHMCS < 7.10: Check our [Pricing Importer AddOn](https://github.com/hexonet/whmcs-ispapi-pricingimporter).
+For WHMCS >= 7.10: Use the `Registrar TLD Sync` feature which you can find in the menu Utilities.
+
 ## HEXONET as Lookup Provider
 
 The HEXONET lookup provider yields high-performance availability checks of the domains using our fast API. For the domains that are not supported by HEXONET, the lookup fallbacks to WHOIS. In order to utilize this feature, you just have to choose “HEXONET” (The one with the logo HEXONET ISPAPI) in the lookup provider suggestions.
