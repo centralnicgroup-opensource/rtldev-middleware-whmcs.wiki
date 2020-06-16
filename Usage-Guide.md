@@ -254,6 +254,7 @@ Our module supports the following configuration properties (just for your unders
 ## Pricing Import
 
 For WHMCS < 7.10: Check our [Pricing Importer AddOn](https://github.com/hexonet/whmcs-ispapi-pricingimporter).
+
 For WHMCS >= 7.10: Use the `Registrar TLD Sync` feature which you can find in the menu Utilities.
 
 ## HEXONET as Lookup Provider
