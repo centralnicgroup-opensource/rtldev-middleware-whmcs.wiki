@@ -41,7 +41,7 @@ This is necessary to avoid domains are getting automatically renewed and causing
 
 # Making Settings in WHMCS
 
-## Registrar Module Installation
+## Registrar Module Installation / Upgrade
 
 A Registrar Module connects WHMCS to the Domain Registrar's System.
 
@@ -64,7 +64,7 @@ For non cPanel users: check location `/var/www/whmcs` (default path) or eventual
 ![](https://user-images.githubusercontent.com/229425/84744751-edb09180-afb3-11ea-91b4-7e939fcc5995.png)
 ![](https://user-images.githubusercontent.com/229425/84744787-f739f980-afb3-11ea-9e9e-0c1961eaa58f.png)
 
-**If you're upgrading** - please first delete the `ispapi` folder first.
+**NOTE: If you're upgrading** - please first delete the `modules/registrars/ispapi` folder in your WHMCS instance first.
 
 
 Note: Feel free to add yourself as Watcher to that github repository by clicking on the `Watch` button at the top of the page and then choose `Releases Only`.
