@@ -60,6 +60,7 @@ RenewDomain():ALLOW
 * ModifyDomain
 
 *whmcs-ispapi-pricingimporter*
+(deprecated as of `Registrar TLD Sync feature available since WHMCS 7.10)
 * CheckAuthentication
 * QueryUserClassList
 * StatusUser
@@ -252,8 +253,6 @@ Our module supports the following configuration properties (just for your unders
 ## HEXONET as Lookup Provider
 
 The HEXONET lookup provider yields high-performance availability checks of the domains using our fast API. For the domains that are not supported by HEXONET, the lookup fallbacks to WHOIS. In order to utilize this feature, you just have to choose “HEXONET” (The one with the logo HEXONET ISPAPI) in the lookup provider suggestions.
-
-( `Setup > Products/Services > Domain Pricing` )
 
 ![hexoet_as_lookup](https://www.hexonet.net/files/whmcs/registrar/hexonet_as_lookup_provider.png)
 
