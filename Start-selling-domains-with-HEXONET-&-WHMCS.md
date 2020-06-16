@@ -57,12 +57,14 @@ For non-technicians the above step covers in detail:
 4. Below that sub folder, you again find a sub folder named `registrars`. Go into that folder.
 5. Here you'll find a sub folder named `ispapi`. Copy that folder into the sub folder `/modules/registrars` of your WHMCS installation.
 
-For cPanel users: Use [this video](https://www.youtube.com/watch?v=SNtldWg_0gY) on how to upload and extract a ZIP archive using your cPanel.
+For cPanel users: Use [this video](https://www.youtube.com/watch?v=SNtldWg_0gY) on how to upload and extract a ZIP archive using your cPanel. Use [this video](https://www.youtube.com/watch?v=T7OYIOwyWvU) on how to find the `public_html` folder in your cPanel. In there you'll find a subfolder `gwcorp` or `whmcs` containing again a subfolder `modules` and then the subfolder `registrars`. Please copy the above mentioned folder of our zip archive into that folder.
 
-The path to your WHMCS installation depends on your setup. If you're not using CPanel, it probably find it located under `/var/www/whmcs` or similar. If you're using CPanel, then check the location `/home/<username>/public_html/whmcs` or folder `gwcorp` in your `public_html` folder. In there you'll find the path `modules/registrars` where you have to copy the above folder to.
+For non cPanel users: check location `/var/www/whmcs` (default path) or eventually `/var/www/html/whmcs`.
 
 ![](https://user-images.githubusercontent.com/229425/84744751-edb09180-afb3-11ea-91b4-7e939fcc5995.png)
 ![](https://user-images.githubusercontent.com/229425/84744787-f739f980-afb3-11ea-9e9e-0c1961eaa58f.png)
+
+**If you're upgrading** - please first delete the `ispapi` folder first.
 
 
 Note: Feel free to add yourself as Watcher to that github repository by clicking on the `Watch` button at the top of the page and then choose `Releases Only`.
