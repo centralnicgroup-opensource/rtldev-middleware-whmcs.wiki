@@ -163,7 +163,7 @@ In order to handle the IRTP process from our API, you have to obtain verifiable 
 * The opt-out of the sixty (60) transfer lock is enabled for module Resellers by default. However, if a Reseller wishes to opt-IN (disable the automatic opt-out) to the registrar transfer lock so that they can immediately process Change of Registrant requests with added security (for Change of Registrant when email addresses are not working), resellers can simply enable the checkbox stating "Disable the automatic opt-out. Registrant changes are processed in realtime, but domains will also get transfer-locked for 60 days. Dependant on fallback being enabled."
 
 
-## Option Two:
+## Option Two (suggested!):
 
 By checking this option you will be automatically acting as Designated Agent(DA) for the new and old registrant.
 Our registrar module confirms the DA status by sending the following X-flags in the TraadeDomain command:
