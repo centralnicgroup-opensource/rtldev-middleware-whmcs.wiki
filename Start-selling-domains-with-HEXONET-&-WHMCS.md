@@ -101,6 +101,13 @@ If not configured, a registration attempt may fail as some of the Registries def
 
 The ISPAPI High Performance DomainChecker Module enables extremely fast domain availability checks utilizing HEXONET's registrar API. Further more, this module also allows the reseller to sell lucrative premium domain names. Follow [this guide](https://github.com/hexonet/whmcs-ispapi-domainchecker/blob/master/README.md) to get it up and running. **Documentation is included in the DomainChecker Module Package**.
 
+## Migrating from the HEXONET Module to the ISPAPI Module
+
+Some of our customers started with the HEXONET module as it is shipped with WHMCS. Migrating can be done by following this guide and then going through these steps:
+
+* Reconfigure Domain Pricing from `Hexonet` to `Ispapi`. Navigate to `Setup > Products/Services` > Domain Pricing` - see column `Auto-Registration`.
+* Reconfigure `Registrar` to `Ispapi` of all domain names related to Registrar `Hexonet`. Visit Domain Details in Admin Area therefore. The probably easiest way, is doing that over the database directly. I am not aware of a bulk feature for this in WHMCS up to now.
+
 # Final steps
 
 As the HEXONET system is a pre-paid system, you have to add funds to your account to be able to order products and services. For doing this login in to the HEXONET Control Panel ([OT&E System](https://account-ote.hexonet.net, [LIVE System](https://account.hexonet.net/)). Click on your account name at the top right and then press the button `Add Funds`.
