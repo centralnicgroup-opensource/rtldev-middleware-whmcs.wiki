@@ -107,6 +107,8 @@ Some of our customers started with the HEXONET module as it is shipped with WHMC
 
 * Reconfigure Domain Pricing from `Hexonet` to `Ispapi`. Navigate to `Setup > Products/Services` > Domain Pricing` - see column `Auto-Registration`.
 * Reconfigure `Registrar` to `Ispapi` of all domain names related to Registrar `Hexonet`. Visit Domain Details in Admin Area therefore. The probably easiest way, is doing that over the database directly. I am not aware of a bulk feature for this in WHMCS up to now.
+* Ensure to have file `hexonet_summary.php` (an old and deprecated HEXONET widget) - just in case you're using it. Widget folder can be found under path `/modules/widgets` of your WHMCS instance. A replacement can be found in our github namespace.
+* You can now deactivate the HEXONET module as the ISPAPI module is used as replacement.
 
 # Final steps
 
