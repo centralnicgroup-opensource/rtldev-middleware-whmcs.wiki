@@ -574,3 +574,9 @@ One reason could be: With the Langom template, the priority value sent as empty 
 
 If you want to continue to use Langom template, please contact the provider/maintainer of this template to fix the issues. 
 
+### 59 I tried to set nameservers on my domain name. (I used the test environment). I got the following error: 
+Object does not exist; ns ns3.gggg.com does not exist. Please advice.
+
+Some TLDs/Domain Registries (like for .com) are managing nameservers as separate objects (so-called glue records). Therefore such a nameserver has to be created first before using it.
+On the domain details page(client area), use `Private Nameservers` for creating nameserver. This cares about creating that nameserver and allows you finally to use it in your domain configuration itself.
+
