@@ -109,6 +109,7 @@ Some of our customers started with the HEXONET module as it is shipped with WHMC
 * Reconfigure `Registrar` to `Ispapi` of all domain names related to Registrar `Hexonet`. Visit Domain Details in Admin Area therefore. The probably easiest way, is doing that over the database directly. I am not aware of a bulk feature for this in WHMCS up to now.
 * Ensure to have file `hexonet_summary.php` (an old and deprecated HEXONET widget) - just in case you're using it. Widget folder can be found under path `/modules/widgets` of your WHMCS instance. A replacement can be found in our github namespace.
 * You can now deactivate the HEXONET module as the ISPAPI module is used as replacement.
+* Ensure to check the Additional Domain Fields setup for TLDs offered over us. Read more about that [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Usage-Guide#additional-domain-fields)
 
 # Final steps
 
