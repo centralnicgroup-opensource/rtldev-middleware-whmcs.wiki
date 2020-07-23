@@ -105,6 +105,7 @@ RenewDomain():ALLOW
 * QueryDomainPendingRegistrantVerificationList
 * ResendDomainTransferConfirmationEmails
 * **NEW v1.12.3** QueryEventList
+* **NEW v3.1.0** QueryDNSZoneRRList, StatusDNSZone, UpdateDNSZone, GetEnvironment
 
 *whmcs-ispapi-domainimport*
 * QueryDomainList
