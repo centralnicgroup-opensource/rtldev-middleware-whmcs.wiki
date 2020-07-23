@@ -23,7 +23,7 @@ Activate the new registrar ”**ISPAPI vx.y.z**”, and enter your HEXONET crede
 
 If you want to use the “TestMode”, you have to create your OTE account here: https://www.hexonet.net/signup-ote 
 
-![configuration](https://www.hexonet.net/files/whmcs/registrar/configuration.png)
+![configuration](https://user-images.githubusercontent.com/229425/88296702-526fb200-ccff-11ea-936b-efde3bd1eaa6.png)
 
 > **Make sure that the account you are using is set to renewal mode 'Expire Domain' (AUTOEXPIRE) in your Control Panel, otherwise, domains might be renewed without being paid for by the customer**
 
