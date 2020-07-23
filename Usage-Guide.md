@@ -178,7 +178,7 @@ Note: If you wish to handle IRTP via WHMCS, make sure you have removed your chan
 
 ### Web Apps Support
 
-When enabled customers can connect Web Apps to their domains in case the DNSZone is managed by HEXONET (Active Addon `DNS Management`).
+This feature can be enabled in the Registrar Module configuration. When enabled, your customers can connect Web Apps to their domains in case the related DNSZone is managed by HEXONET (Active Addon `DNS Management`).
 For now, we only have integrated `G Suite`, just let us know if further Web Apps are of high demand for you. Here the ones HEXONET in general supports on API-side: [Web Apps](https://www.hexonet.net/products/webapps).
 
 Here some impressions:
