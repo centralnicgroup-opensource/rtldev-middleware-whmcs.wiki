@@ -138,6 +138,10 @@ RenewDomain():ALLOW
 * ResendSSLCertEmail
 * CheckAuthentication
 
+*whmcs-ispapi-widget-account*
+* StatusAccount
+* QueryUserObjectStatistics
+
 ### Domain Contact Verification / IRTP
 
 Inter-Registrar Transfer Policy (IRTP). It governs the domain name transfers between ICANN registrars. The IRTP includes changes to domain ownership. Small changes to a domain name’s registrar first name, last name, organization, and email address trigger the validation process.
