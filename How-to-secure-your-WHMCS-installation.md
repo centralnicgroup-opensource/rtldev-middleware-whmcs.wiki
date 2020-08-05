@@ -6,7 +6,7 @@ This role user will only be able to execute the WHMCS needed commands.
 **Let's create this role user:**
 
 * Login to the Hexonet Control Panel
-* Click on your username
+* Click on your username (top right)
 * Click on 'Settings', click on 'Share Access' from the dropdown menu
 * Create a new role user by clicking on "New Role User"
 * Fill in the necessary input fields:
