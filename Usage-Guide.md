@@ -277,13 +277,14 @@ For WHMCS >= 7.10: Use the `Registrar TLD Sync` feature which you can find in th
 
 The HEXONET lookup provider yields high-performance availability checks of the domains using our fast API. For the domains that are not supported by HEXONET, the lookup fallbacks to WHOIS. In order to utilize this feature, you just have to choose “HEXONET” (The one with the logo HEXONET ISPAPI) in the lookup provider suggestions.
 
-![hexoet_as_lookup](https://www.hexonet.net/files/whmcs/registrar/hexonet_as_lookup_provider.png)
+![hexoet_as_lookup](https://user-images.githubusercontent.com/229425/89773678-ae5e7700-db04-11ea-9a70-947983c40ab5.png)
 
 > This new lookup feature requires at least WHMCS version 7.3
 
 Configure the lookup provider by activating the suggestion engine for accurate and efficient search results. 
+You can customize our sugestion engine default settings by using the additional configuration options provided.
 
-![lookup](https://www.hexonet.net/files/whmcs/registrar/configure_lookup_provider.png)
+![lookup](https://user-images.githubusercontent.com/229425/89773713-c1714700-db04-11ea-860c-fa947cc6e5ca.png)
 
 The Suggestion Engine provides fast domain suggestions based on the searched domain or keyword.
 
