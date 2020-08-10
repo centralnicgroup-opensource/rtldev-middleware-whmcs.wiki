@@ -282,7 +282,8 @@ The HEXONET lookup provider yields high-performance availability checks of the d
 > This new lookup feature requires at least WHMCS version 7.3
 
 Configure the lookup provider by activating the suggestion engine for accurate and efficient search results. 
-You can customize our sugestion engine default settings by using the additional configuration options provided.
+You can customize our sugestion engine's default settings by using the additional configuration options provided.
+The TLD List selection field is provided by WHMCS itself and can't be influenced/skipped by our integration. Use `CTRL+A` to select all TLDs for lookup over HEXONET.
 
 ![lookup](https://user-images.githubusercontent.com/229425/89773713-c1714700-db04-11ea-860c-fa947cc6e5ca.png)
 
