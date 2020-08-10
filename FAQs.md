@@ -454,6 +454,7 @@ Once create the zone, you will be able to update the nameservers for your domain
 ### 49. Login failed in registrar module
 
 There can be several issues for this:
+* WHMCS 7.6? Check [this FAQ entry](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/FAQs#12-i-am-using-whmcs-76-i-have-configured-correct-credentials-in-the-ispapi-registrar-module-config-settings-still-it-shows-an-error-disconnected-how-can-i-fix-this-issue)!
 * username or password could be wrong
 * you probably mixup using OT&E system (TestMode checked) with using your production system credentials or vice versa. if you use your production account, ensure to have TestMode unchecked (and vice versa).
 * 2-Factor authentication is active - which can't be supported in WHMCS. detailed read [here](https://github.com/hexonet/whmcs-ispapi-registrar/issues/128). Deactivate it, or better create a restrictive role user as described [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/How-to-secure-your-WHMCS-installation).
