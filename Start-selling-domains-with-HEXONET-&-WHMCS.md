@@ -173,7 +173,7 @@ When registering a domain name, a checkbox for this Domain Addon will then be of
 
 ## Automation Settings / Cron Jobs
 
-FYI: When installing WHMCS 7.6 and above, it is already enabled by default.
+FYI: When installing WHMCS 7.6 and above, it is already enabled by default - you can skip this section then.
 
 WHMCS comes with some background automation scripts that allow to synchronize data like expiry date and the domain status / transfer status with the one in the registrar system. Ensure to have the WHMCS [Post Installation Steps covered](https://docs.whmcs.com/Installing_WHMCS), especially the [Automation Settings](https://docs.whmcs.com/Automation_Settings) chapter.
 
