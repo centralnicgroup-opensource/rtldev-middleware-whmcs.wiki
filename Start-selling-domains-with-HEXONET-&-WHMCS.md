@@ -95,33 +95,11 @@ Activate `TRANSFERLOCK` setting by using the appropriate checkbox to ensure outg
 
 If you want to offer secure DNS / DNSSec, feel also free to activate the checkbox for `DNSSEC`.
 
-At `IRTP` setting, we suggest using `Option 1` to activate the default WHMCS way of the IRTP integration. Find further details [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Start-selling-domains-with-HEXONET-&-WHMCS#domain-contact-verification--inter-registrar-transfer-policy-irtp)
+At `IRTP` setting, we suggest using `Option 1` to activate the default WHMCS way of the IRTP integration. Find further details below.
 
 Now, press Save and voilà. If you're getting a green message - you're connected. Otherwise, you have to investigate further as described [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/FAQs#49-login-failed-in-registrar-module).
 
-## WHMCS to provide Admin/Tech/Billing contact data
-Navigate to `Setup > General Settings > Domains` and activate the checkbox `Use Clients Details` or alternatively configure the input fields directly after that checkbox accordingly. This configures WHMCS to provide the appropriate contact data in the Domain Registration Process.
-If not configured, a registration attempt may fail as some of the Registries defined one or more such contacts as mandatory.
-
-## Nameservers & DNS Management
-
-If you want to use DNS, URL or Email forwarding, domains must resolve to the ISPAPI nameserver cluster (**ns1.ispapi.net, ns2.ispapi.net, ns3.ispapi.net**).
-
-You can enter them in `Setup > General Settings > Domains` as **Default Nameservers** for your customers:
-
-![nameservers](https://www.hexonet.net/files/whmcs/registrar/nameservers.png)
-
-You can also create your own nameserver hostnames and use them, as long as they are registered and resolve to the correct IP addresses.
-
-If you plan to use HEXONET's DNS, ensure to activate checkbox `DNS Management` for the appropriate TLDs in the Domain Pricing Section of WHMCS (System Settings > Domain Pricing).
-
-![dnsmanagement](https://user-images.githubusercontent.com/229425/91321508-fcd76b00-e7be-11ea-82fd-89c070777e73.png)
-
-When registering a domain name, a checkbox for this Domain Addon will then be offered to your customers. When used, it finally allows managing resource records for that domain name over WHMCS.
-
-![shoppingcartdns](https://user-images.githubusercontent.com/229425/91323238-f4802f80-e7c0-11ea-9522-0e092bf24bbc.png)
-
-## Domain Contact Verification / Inter-Registrar Transfer Policy (IRTP)
+### Domain Contact Verification / Inter-Registrar Transfer Policy (IRTP)
 
 It governs the domain name transfers between ICANN registrars. The IRTP includes changes to domain ownership. Small changes to a domain name’s registrar first name, last name, organization, and email address trigger the validation process.
 
@@ -134,7 +112,7 @@ We have introduced two options in the registrar module configuration settings. (
      Options One: Check to act as Designated Agent for all contact changes. Ensure you understand your role and responsibilities before checking this option.
      Options Two: Check to use IRTP feature from our API.
 
-### Option One
+#### Option One
 
 This is the default and suggested setting.
 By checking this option you will be automatically acting as Designated Agent(DA) for the new and old registrant.
@@ -147,7 +125,7 @@ Read more [here](https://docs.whmcs.com/Domain_Contact_Verification) about IRTP 
 
 Note: Ensure to have the "gTLD Inter-Registrar Transfer Policy" settings deactivated/removed in our [control panel](https://account.hexonet.net/token=qYDCIxFn/#/domain-admin). If you haven't configured this in the past, no need to worry. 
 
-### Option Two
+#### Option Two
 
 In order to handle the IRTP process over our API, you have to obtain verifiable DA (Designated Agent) status to act on behalf of the new registrant of a domain name.
 
@@ -172,6 +150,29 @@ Here some impressions:
 ## [Optional] Install our High Performance DomainChecker Module
 
 The ISPAPI High Performance DomainChecker Module enables extremely fast domain availability checks utilizing HEXONET's registrar API. Further more, this module also allows the reseller to sell lucrative premium domain names. Follow [this guide](https://github.com/hexonet/whmcs-ispapi-domainchecker/blob/master/README.md) to get it up and running. **Documentation is included in the DomainChecker Module Package**.
+
+
+## WHMCS to provide Admin/Tech/Billing contact data
+Navigate to `Setup > General Settings > Domains` and activate the checkbox `Use Clients Details` or alternatively configure the input fields directly after that checkbox accordingly. This configures WHMCS to provide the appropriate contact data in the Domain Registration Process.
+If not configured, a registration attempt may fail as some of the Registries defined one or more such contacts as mandatory.
+
+## Nameservers & DNS Management
+
+If you want to use DNS, URL or Email forwarding, domains must resolve to the ISPAPI nameserver cluster (**ns1.ispapi.net, ns2.ispapi.net, ns3.ispapi.net**).
+
+You can enter them in `Setup > General Settings > Domains` as **Default Nameservers** for your customers:
+
+![nameservers](https://www.hexonet.net/files/whmcs/registrar/nameservers.png)
+
+You can also create your own nameserver hostnames and use them, as long as they are registered and resolve to the correct IP addresses.
+
+If you plan to use HEXONET's DNS, ensure to activate checkbox `DNS Management` for the appropriate TLDs in the Domain Pricing Section of WHMCS (System Settings > Domain Pricing).
+
+![dnsmanagement](https://user-images.githubusercontent.com/229425/91321508-fcd76b00-e7be-11ea-82fd-89c070777e73.png)
+
+When registering a domain name, a checkbox for this Domain Addon will then be offered to your customers. When used, it finally allows managing resource records for that domain name over WHMCS.
+
+![shoppingcartdns](https://user-images.githubusercontent.com/229425/91323238-f4802f80-e7c0-11ea-9522-0e092bf24bbc.png)
 
 # Migrating
 
