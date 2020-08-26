@@ -111,6 +111,11 @@ Some of our customers started with the HEXONET module as it is shipped with WHMC
 * You can now deactivate the HEXONET module as the ISPAPI module is used as replacement.
 * Ensure to check the Additional Domain Fields setup for TLDs offered over us. Read more about that [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Usage-Guide#additional-domain-fields)
 
+## Migrating from any other registrar to HEXONET
+
+If you have doubts related to prices, please contact our [Sales Department](https://www.hexonet.net/contact).
+We are highly interested in helping you getting your domain portfolio migrated to us - just get in touch with us [here](https://hexonet.support/). We are experienced with migrations and have tools ready for this.
+
 # Final steps
 
 As the HEXONET system is a pre-paid system, you have to add funds to your account to be able to order products and services. For doing this login in to the HEXONET Control Panel ([OT&E System](https://account-ote.hexonet.net, [LIVE System](https://account.hexonet.net/)). Click on your account name at the top right and then press the button `Add Funds`.
