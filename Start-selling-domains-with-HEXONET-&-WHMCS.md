@@ -95,7 +95,7 @@ Activate `TRANSFERLOCK` setting by using the appropriate checkbox to ensure outg
 
 If you want to offer secure DNS / DNSSec, feel also free to activate the checkbox for `DNSSEC`.
 
-At `IRTP` setting, we suggest using `Option 2` to activate the default WHMCS way of the IRTP integration.
+At `IRTP` setting, we suggest using `Option 1` to activate the default WHMCS way of the IRTP integration. Find further details [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Start-selling-domains-with-HEXONET-&-WHMCS#domain-contact-verification--inter-registrar-transfer-policy-irtp)
 
 Now, press Save and voilà. If you're getting a green message - you're connected. Otherwise, you have to investigate further as described [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/FAQs#49-login-failed-in-registrar-module).
 
