@@ -114,6 +114,54 @@ When registering a domain name, a checkbox for this Domain Addon will then be of
 
 ![shoppingcartdns](https://user-images.githubusercontent.com/229425/91323238-f4802f80-e7c0-11ea-9522-0e092bf24bbc.png)
 
+## Domain Contact Verification / Inter-Registrar Transfer Policy (IRTP)
+
+It governs the domain name transfers between ICANN registrars. The IRTP includes changes to domain ownership. Small changes to a domain name’s registrar first name, last name, organization, and email address trigger the validation process.
+
+Have a further read about IRTP [here](https://wiki.hexonet.net/wiki/IRTP).
+
+IRTP handling is supported in WHMCS since version 7.6. We have adapted our ISPAPI registrar module to support this accordingly.
+
+We have introduced two options in the registrar module configuration settings. (`<WHMCS admin area> Setup > Products/Services > Domain Registrars > ISPAPI > Configure`)
+
+     Options One: Check to act as Designated Agent for all contact changes. Ensure you understand your role and responsibilities before checking this option.
+     Options Two: Check to use IRTP feature from our API.
+
+### Option One
+
+This is the default and suggested setting.
+By checking this option you will be automatically acting as Designated Agent(DA) for the new and old registrant.
+Our registrar module confirms the DA status by sending the following additional domain fields automatically with the TradeDomain command:
+
+            "X-CONFIRM-DA-OLD-REGISTRANT" => 1,
+            "X-CONFIRM-DA-NEW-REGISTRANT" => 1
+
+Read more [here](https://docs.whmcs.com/Domain_Contact_Verification) about IRTP handling via WHMCS.
+
+Note: Ensure to have the "gTLD Inter-Registrar Transfer Policy" settings deactivated/removed in our [control panel](https://account.hexonet.net/token=qYDCIxFn/#/domain-admin). If you haven't configured this in the past, no need to worry. 
+
+### Option Two
+
+In order to handle the IRTP process over our API, you have to obtain verifiable DA (Designated Agent) status to act on behalf of the new registrant of a domain name.
+
+* navigate on the [control panel](https://account.hexonet.net/token=qYDCIxFn/#/domain-admin): `Reseller Controls > Product Settings > Domain Settings`. Under the "gTLD Inter-Registrar Transfer Policy" section first read the terms, implement the legal changes, and finally verify your Designated Agent status and your wish to alter the ModifyDomain command for IRTP compliance.
+
+* Whenever your customer evokes a material change of registrant, the Reseller must submit the change as the DA for the new registrant.
+
+* The prior (old) registrant will always be sent an authorization email, and they will have fourteen (14) days to confirm the change.
+
+* The opt-out of the sixty (60) transfer lock is enabled for module Resellers by default. However, if a Reseller wishes to opt-IN (disable the automatic opt-out) to the registrar transfer lock so that they can immediately process Change of Registrant requests with added security (for Change of Registrant when email addresses are not working), resellers can simply enable the checkbox stating "Disable the automatic opt-out. Registrant changes are processed in realtime, but domains will also get transfer-locked for 60 days. Dependant on fallback being enabled.
+
+## Web Apps Support
+
+This feature can be enabled in the Registrar Module configuration. When enabled, your customers can connect Web Apps to their domains in case the related DNSZone is managed by HEXONET (Active Addon `DNS Management`).
+For now, we only have integrated `G Suite`, just let us know if further Web Apps are of high demand for you. Here the ones HEXONET in general supports on API-side: [Web Apps](https://www.hexonet.net/products/webapps).
+
+Here some impressions:
+![Web App Overview](https://user-images.githubusercontent.com/229425/88299287-7b457680-cd02-11ea-912f-61623d72c265.png)
+![Web App Connecting](https://user-images.githubusercontent.com/229425/88299417-9dd78f80-cd02-11ea-8fd5-91770c61887b.png)
+![Web App Disconnecting](https://user-images.githubusercontent.com/229425/88299483-b34cb980-cd02-11ea-87a2-290248002272.png)
+
 ## [Optional] Install our High Performance DomainChecker Module
 
 The ISPAPI High Performance DomainChecker Module enables extremely fast domain availability checks utilizing HEXONET's registrar API. Further more, this module also allows the reseller to sell lucrative premium domain names. Follow [this guide](https://github.com/hexonet/whmcs-ispapi-domainchecker/blob/master/README.md) to get it up and running. **Documentation is included in the DomainChecker Module Package**.
