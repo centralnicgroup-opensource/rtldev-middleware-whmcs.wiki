@@ -97,9 +97,27 @@ Now, press Save and voilà. If you're getting a green message - you're connected
 Navigate to `Setup > General Settings > Domains` and activate the checkbox `Use Clients Details` or alternatively configure the input fields directly after that checkbox accordingly. This configures WHMCS to provide the appropriate contact data in the Domain Registration Process.
 If not configured, a registration attempt may fail as some of the Registries defined one or more such contacts as mandatory.
 
+## Nameservers & DNS Management
+
+If you want to use DNS, URL or Email forwarding, domains must resolve to the ISPAPI nameserver cluster (**ns1.ispapi.net, ns2.ispapi.net, ns3.ispapi.net**).
+
+You can enter them in `Setup > General Settings > Domains` as **Default Nameservers** for your customers:
+
+![nameservers](https://www.hexonet.net/files/whmcs/registrar/nameservers.png)
+
+You can also create your own nameserver hostnames and use them, as long as they are registered and resolve to the correct IP addresses.
+
+If you plan to use HEXONET's DNS, ensure to activate checkbox `DNS Management` for the appropriate TLDs in the Domain Pricing Section of WHMCS (System Settings > Domain Pricing).
+
+![dnsmanagement](https://user-images.githubusercontent.com/229425/91321508-fcd76b00-e7be-11ea-82fd-89c070777e73.png)
+
+When registering a domain name, a checkbox for this Domain Addon will then be offered to your customers. When used, it finally allows managing resource records for that domain name over WHMCS.
+
 ## [Optional] Install our High Performance DomainChecker Module
 
 The ISPAPI High Performance DomainChecker Module enables extremely fast domain availability checks utilizing HEXONET's registrar API. Further more, this module also allows the reseller to sell lucrative premium domain names. Follow [this guide](https://github.com/hexonet/whmcs-ispapi-domainchecker/blob/master/README.md) to get it up and running. **Documentation is included in the DomainChecker Module Package**.
+
+# Migrating
 
 ## Migrating from the HEXONET Module to the ISPAPI Module
 
