@@ -17,7 +17,7 @@ System Requirements can be found [here](https://docs.whmcs.com/System_Requiremen
 
 # Create a HEXONET Account
 
-We have two systems: OT&E and LIVE system. The OT&E system is thought for integration tests and everything you're doing there is for free - but ordered products are then also not existing in real. With an OT&E account, all functionality and transactional processes can be tested thoroughly.The LIVE system corresponds to the real world system and comes with costs for ordered products and services.
+We have two systems: Operational Test & Evaluation (OT&E) and LIVE system. The OT&E system is thought for integration tests and everything you're doing there is for free - but ordered products are then also not existing in real. With an OT&E account, all functionality and transactional processes can be tested thoroughly.The LIVE system corresponds to the real world system and comes with costs for ordered products and services.
 
 LIVE System Signup can be done [here](https://www.hexonet.net/cart?signup=true).
 OT&E System Signup can be done [here](https://www.hexonet.net/signup-ote).
@@ -81,6 +81,9 @@ These are **not** mandatory to get started, but still we want to point you to th
 Now, navigate in your WHMCS instance to `Setup > Products/Services > Domain Registrars`.
 There, ensure to have the `HEXONET` module **deactivated**.
 Find the `HEXONET/ispapi` Module in the list and activate it. If you're not able to find that Module in the list, something went wrong with the Module Installation - please check this part again please.
+
+![configuration](https://user-images.githubusercontent.com/229425/88296702-526fb200-ccff-11ea-936b-efde3bd1eaa6.png)
+
 Now, configure this Module by entering your credentials (OT&E or LIVE System Account).
 Activate `TestMode` by activating the checkbox in case you want to use the OT&E System - just ensure you don't mix it up with LIVE System Credentials or vice versa.
 
