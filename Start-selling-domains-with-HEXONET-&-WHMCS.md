@@ -17,7 +17,11 @@ System Requirements can be found [here](https://docs.whmcs.com/System_Requiremen
 
 # Create a HEXONET Account
 
-We have two systems: Operational Test & Evaluation (OT&E) and LIVE system. The OT&E system is thought for integration tests and everything you're doing there is for free - but ordered products are then also not existing in real. With an OT&E account, all functionality and transactional processes can be tested thoroughly.The LIVE system corresponds to the real world system and comes with costs for ordered products and services.
+We have two systems:
+* an Operational Test & Evaluation (OT&E) system and
+* a LIVE system
+
+The OT&E system is thought for integration tests and everything you're doing there is for free - but ordered products are then also not existing in real. With an OT&E account, all functionality and transactional processes can be tested thoroughly.The LIVE system corresponds to the real world system and comes with costs for ordered products and services.
 
 LIVE System Signup can be done [here](https://www.hexonet.net/cart?signup=true).
 OT&E System Signup can be done [here](https://www.hexonet.net/signup-ote).
