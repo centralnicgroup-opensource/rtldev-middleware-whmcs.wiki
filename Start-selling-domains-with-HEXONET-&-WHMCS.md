@@ -112,7 +112,7 @@ If you plan to use HEXONET's DNS, ensure to activate checkbox `DNS Management` f
 
 When registering a domain name, a checkbox for this Domain Addon will then be offered to your customers. When used, it finally allows managing resource records for that domain name over WHMCS.
 
-![shoppingcartanddns](https://user-images.githubusercontent.com/229425/91322340-e978cf80-e7bf-11ea-8d13-9029c16cdf8b.png)
+![shoppingcartdns](https://user-images.githubusercontent.com/229425/91323238-f4802f80-e7c0-11ea-9522-0e092bf24bbc.png)
 
 ## [Optional] Install our High Performance DomainChecker Module
 
