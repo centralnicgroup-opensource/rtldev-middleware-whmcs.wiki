@@ -113,6 +113,8 @@ If you plan to use HEXONET's DNS, ensure to activate checkbox `DNS Management` f
 
 When registering a domain name, a checkbox for this Domain Addon will then be offered to your customers. When used, it finally allows managing resource records for that domain name over WHMCS.
 
+![shoppingcartanddns](https://user-images.githubusercontent.com/229425/91322340-e978cf80-e7bf-11ea-8d13-9029c16cdf8b.png)
+
 ## [Optional] Install our High Performance DomainChecker Module
 
 The ISPAPI High Performance DomainChecker Module enables extremely fast domain availability checks utilizing HEXONET's registrar API. Further more, this module also allows the reseller to sell lucrative premium domain names. Follow [this guide](https://github.com/hexonet/whmcs-ispapi-domainchecker/blob/master/README.md) to get it up and running. **Documentation is included in the DomainChecker Module Package**.
