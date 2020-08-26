@@ -95,7 +95,9 @@ Activate `TRANSFERLOCK` setting by using the appropriate checkbox to ensure outg
 
 If you want to offer secure DNS / DNSSec, feel also free to activate the checkbox for `DNSSEC`.
 
-At `IRTP` setting, we suggest using `Option 1` to activate the default WHMCS way of the IRTP integration. Find further details below.
+At `IRTP` setting, we suggest using `Option 1` to activate the default WHMCS way of the IRTP integration. Find further details documented below.
+
+If you want to offer our Web Apps to your customers, activate the WebApps checkbox. Find further details documented below.
 
 Now, press Save and voilà. If you're getting a green message - you're connected. Otherwise, you have to investigate further as described [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/FAQs#49-login-failed-in-registrar-module).
 
@@ -137,7 +139,7 @@ In order to handle the IRTP process over our API, you have to obtain verifiable 
 
 * The opt-out of the sixty (60) transfer lock is enabled for module Resellers by default. However, if a Reseller wishes to opt-IN (disable the automatic opt-out) to the registrar transfer lock so that they can immediately process Change of Registrant requests with added security (for Change of Registrant when email addresses are not working), resellers can simply enable the checkbox stating "Disable the automatic opt-out. Registrant changes are processed in realtime, but domains will also get transfer-locked for 60 days. Dependant on fallback being enabled.
 
-## Web Apps Support
+### Web Apps Support
 
 This feature can be enabled in the Registrar Module configuration. When enabled, your customers can connect Web Apps to their domains in case the related DNSZone is managed by HEXONET (Active Addon `DNS Management`).
 For now, we only have integrated `G Suite`, just let us know if further Web Apps are of high demand for you. Here the ones HEXONET in general supports on API-side: [Web Apps](https://www.hexonet.net/products/webapps).
@@ -146,11 +148,6 @@ Here some impressions:
 ![Web App Overview](https://user-images.githubusercontent.com/229425/88299287-7b457680-cd02-11ea-912f-61623d72c265.png)
 ![Web App Connecting](https://user-images.githubusercontent.com/229425/88299417-9dd78f80-cd02-11ea-8fd5-91770c61887b.png)
 ![Web App Disconnecting](https://user-images.githubusercontent.com/229425/88299483-b34cb980-cd02-11ea-87a2-290248002272.png)
-
-## [Optional] Install our High Performance DomainChecker Module
-
-The ISPAPI High Performance DomainChecker Module enables extremely fast domain availability checks utilizing HEXONET's registrar API. Further more, this module also allows the reseller to sell lucrative premium domain names. Follow [this guide](https://github.com/hexonet/whmcs-ispapi-domainchecker/blob/master/README.md) to get it up and running. **Documentation is included in the DomainChecker Module Package**.
-
 
 ## WHMCS to provide Admin/Tech/Billing contact data
 Navigate to `Setup > General Settings > Domains` and activate the checkbox `Use Clients Details` or alternatively configure the input fields directly after that checkbox accordingly. This configures WHMCS to provide the appropriate contact data in the Domain Registration Process.
@@ -173,6 +170,10 @@ If you plan to use HEXONET's DNS, ensure to activate checkbox `DNS Management` f
 When registering a domain name, a checkbox for this Domain Addon will then be offered to your customers. When used, it finally allows managing resource records for that domain name over WHMCS.
 
 ![shoppingcartdns](https://user-images.githubusercontent.com/229425/91323238-f4802f80-e7c0-11ea-9522-0e092bf24bbc.png)
+
+## [Optional] Install our High Performance DomainChecker Module
+
+The ISPAPI High Performance DomainChecker Module enables extremely fast domain availability checks utilizing HEXONET's registrar API. Further more, this module also allows the reseller to sell lucrative premium domain names. Follow [this guide](https://github.com/hexonet/whmcs-ispapi-domainchecker/blob/master/README.md) to get it up and running. **Documentation is included in the DomainChecker Module Package**.
 
 # Migrating
 
