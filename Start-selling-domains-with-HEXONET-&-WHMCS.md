@@ -226,6 +226,9 @@ In order to configure your price markups for premium domains, you can use the â€
 **NOTE:** Since WHMCS 7.10, you can define a list of TLDs that have to be checked over the Lookup Provider.
 We suggest to select _ALL_ TLDs you want to offer, even if you are not offering them over HEXONET / ISPAPI.
 
+### Search example
+
+![search_example](https://www.hexonet.net/files/whmcs/registrar/search_example.png)
 
 ## [Optional] Install our High Performance DomainChecker Module
 
