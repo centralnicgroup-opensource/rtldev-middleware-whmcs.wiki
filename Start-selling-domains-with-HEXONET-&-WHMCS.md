@@ -234,6 +234,8 @@ We suggest to select _ALL_ TLDs you want to offer, even if you are not offering 
 
 The ISPAPI High Performance DomainChecker Module enables extremely fast domain availability checks utilizing HEXONET's registrar API. Further more, this module also allows the reseller to sell lucrative premium domain names. Follow [this guide](https://github.com/hexonet/whmcs-ispapi-domainchecker/blob/master/README.md) to get it up and running. **Documentation is included in the DomainChecker Module Package**.
 
+![ispapi domainchecker](https://www.hexonet.net/files/whmcs/domainchecker/v10/ca_800px_lossy.gif)
+
 # Migrating
 
 ## Migrating from the HEXONET Module to the ISPAPI Module
