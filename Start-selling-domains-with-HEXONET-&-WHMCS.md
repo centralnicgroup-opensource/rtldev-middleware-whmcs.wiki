@@ -24,7 +24,7 @@ We are highly interested in helping you getting your domain portfolio migrated t
 
 **The customer is king**, is a principle to which we ascribe.
 
-## Migrating from the HEXONET Module to the ISPAPI Module
+## Migrating from HEXONET's Registrar Module to the ISPAPI one
 
 Some of our customers started with the HEXONET module as it is shipped with WHMCS. Migrating can be done by following the chapters below of this guide and then going through these steps:
 
@@ -65,6 +65,13 @@ This is necessary to avoid domains are getting automatically renewed and causing
 # Making Settings in WHMCS
 
 ## Registrar Module Installation / Upgrade
+
+### Upgrading
+
+**IMPORTANT** Ensure to read the [Release Notes](https://github.com/hexonet/whmcs-ispapi-registrar/releases) carefully before Upgrading! Our Release numbers follow [semantic versioning](https://semver.org/) and thus we follow the following version syntax: MAJOR.MINOR.PATCH.
+
+You can always upgrade without worries if the PATCH or MINOR version have just changed.
+If the MAJOR version has changed, check the release notes to avoid unexpected issues.
 
 A Registrar Module connects WHMCS to the Domain Registrar's System.
 
