@@ -66,6 +66,8 @@ This is necessary to avoid domains are getting automatically renewed and causing
 
 ## Registrar Module Installation / Upgrade
 
+A Registrar Module connects WHMCS to the Domain Registrar's System.
+
 ### Upgrading
 
 **IMPORTANT** Ensure to read the [Release Notes](https://github.com/hexonet/whmcs-ispapi-registrar/releases) carefully before Upgrading! Our Release numbers follow [semantic versioning](https://semver.org/) and thus we follow the following version syntax: MAJOR.MINOR.PATCH.
@@ -73,7 +75,9 @@ This is necessary to avoid domains are getting automatically renewed and causing
 You can always upgrade without worries if the PATCH or MINOR version have just changed.
 If the MAJOR version has changed, check the release notes to avoid unexpected issues.
 
-A Registrar Module connects WHMCS to the Domain Registrar's System.
+Follow the installations steps below and consider the provided release notes for MAJOR version upgrades.
+
+### Installation
 
 Even though a `HEXONET` Module is shipped with WHMCS, we highly recommend downloading and installing our white label module `HEXONET/ispapi` which is the maintained version and providing you latest features and patches. Available for download [here](https://github.com/hexonet/whmcs-ispapi-registrar/releases).
 * Download the ZIP archive and extract it to your HDD
@@ -102,7 +106,7 @@ If you already used the HEXONET Registrar Module, read [here](https://github.com
 
 **Documentation is also included in the Module Package for offline reading.**
 
-### Additional Modules
+## Additional Modules
 
 Find a list of further addons and widgets we offer [here](https://www.hexonet.net/de/resellers/integration#whmcs).
 These are **not** mandatory to get started, but still we want to point you to them for later reference.
