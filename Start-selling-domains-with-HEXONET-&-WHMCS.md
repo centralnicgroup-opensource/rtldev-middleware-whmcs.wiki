@@ -22,6 +22,8 @@ System Requirements can be found [here](https://docs.whmcs.com/System_Requiremen
 If you have doubts related to prices, please contact our [Sales Department](https://www.hexonet.net/contact).
 We are highly interested in helping you getting your domain portfolio migrated to us - just get in touch with us [here](https://hexonet.support/). We are experienced with migrations and have tools ready for this.
 
+**The customer is king**, is a principle to which we ascribe.
+
 ## Migrating from the HEXONET Module to the ISPAPI Module
 
 Some of our customers started with the HEXONET module as it is shipped with WHMCS. Migrating can be done by following the chapters below of this guide and then going through these steps:
