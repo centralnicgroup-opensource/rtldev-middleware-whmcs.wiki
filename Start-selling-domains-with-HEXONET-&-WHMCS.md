@@ -154,6 +154,15 @@ Here some impressions:
 Navigate to `Setup > General Settings > Domains` and activate the checkbox `Use Clients Details` or alternatively configure the input fields directly after that checkbox accordingly. This configures WHMCS to provide the appropriate contact data in the Domain Registration Process.
 If not configured, a registration attempt may fail as some of the Registries defined one or more such contacts as mandatory.
 
+## Importing Prices
+
+For WHMCS < 7.10: Check our [Pricing Importer AddOn](https://github.com/hexonet/whmcs-ispapi-pricingimporter).
+
+For WHMCS >= 7.10: Use the `Registrar TLD Sync` feature which you can find in the menu Utilities.
+
+
+Both ways support import of IDN TLDs. WHMCS supports IDN TLD Import in `Registrar TLD Sync` since WHMCS 8.
+
 ## Nameservers & DNS Management
 
 If you want to use DNS, URL or Email forwarding, domains must resolve to the ISPAPI nameserver cluster (**ns1.ispapi.net, ns2.ispapi.net, ns3.ispapi.net**).
