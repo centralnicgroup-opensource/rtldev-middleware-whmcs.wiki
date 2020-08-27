@@ -168,7 +168,7 @@ In order to support IDN domains (e.g. v-8.ευ or موقع.وزارة-الاتص
 
 `Setup > General Settings > Domains > Allow IDN Domains`
 
-NOTE: Even though IDN Domains were just officially fully supported since WHMCS 8, our module is already capable of IDN handling for earlier WHMCS versions.
+NOTE: Even though IDN Domains were just officially fully supported since [WHMCS 8](https://docs.whmcs.com/International_Domain_Names), our module is already capable of IDN handling for earlier WHMCS versions.
 
 ## Nameservers & DNS Management
 
