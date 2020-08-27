@@ -15,6 +15,23 @@ WHMCS is an all-in-one domain provisioning, client management, billing/invoicing
 If you have not yet WHMCS set up, please follow their [Installation Guide](https://docs.whmcs.com/Installing_WHMCS) which explains this completely and well.
 System Requirements can be found [here](https://docs.whmcs.com/System_Requirements) - there you'll also find notes about the support of specific platforms like Windows. You should be aware of all that.
 
+# Migrating
+
+## Migrating from any other registrar to HEXONET
+
+If you have doubts related to prices, please contact our [Sales Department](https://www.hexonet.net/contact).
+We are highly interested in helping you getting your domain portfolio migrated to us - just get in touch with us [here](https://hexonet.support/). We are experienced with migrations and have tools ready for this.
+
+## Migrating from the HEXONET Module to the ISPAPI Module
+
+Some of our customers started with the HEXONET module as it is shipped with WHMCS. Migrating can be done by following the chapters below of this guide and then going through these steps:
+
+* Reconfigure Domain Pricing from `Hexonet` to `Ispapi`. Navigate to `Setup > Products/Services` > Domain Pricing` - see column `Auto-Registration`.
+* Reconfigure `Registrar` to `Ispapi` of all domain names related to Registrar `Hexonet`. Visit Domain Details in Admin Area therefore. The probably easiest way, is doing that over the database directly. I am not aware of a bulk feature for this in WHMCS up to now.
+* Ensure to have file `hexonet_summary.php` deleted (an old and deprecated HEXONET widget) - just in case you're using it. WHMCS Widget folder can be found under path `/modules/widgets` of your WHMCS instance. A replacement for that widget can be found in our github namespace [here](https://github.com/hexonet/whmcs-ispapi-widget-modules).
+* You can now deactivate the HEXONET module as the ISPAPI module is used as replacement.
+* Ensure to check the Additional Domain Fields setup for TLDs offered over us. Read more about that [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Usage-Guide#additional-domain-fields)
+
 # Create a HEXONET Account
 
 We have two systems:
@@ -243,23 +260,6 @@ We suggest to select _ALL_ TLDs you want to offer, even if you are not offering 
 The ISPAPI High Performance DomainChecker Module enables extremely fast domain availability checks utilizing HEXONET's registrar API. Further more, this module also allows the reseller to sell lucrative premium domain names. Follow [this guide](https://github.com/hexonet/whmcs-ispapi-domainchecker/blob/master/README.md) to get it up and running. **Documentation is included in the DomainChecker Module Package**.
 
 ![ispapi domainchecker](https://www.hexonet.net/files/whmcs/domainchecker/v10/ca_800px_lossy.gif)
-
-# Migrating
-
-## Migrating from the HEXONET Module to the ISPAPI Module
-
-Some of our customers started with the HEXONET module as it is shipped with WHMCS. Migrating can be done by following this guide and then going through these steps:
-
-* Reconfigure Domain Pricing from `Hexonet` to `Ispapi`. Navigate to `Setup > Products/Services` > Domain Pricing` - see column `Auto-Registration`.
-* Reconfigure `Registrar` to `Ispapi` of all domain names related to Registrar `Hexonet`. Visit Domain Details in Admin Area therefore. The probably easiest way, is doing that over the database directly. I am not aware of a bulk feature for this in WHMCS up to now.
-* Ensure to have file `hexonet_summary.php` (an old and deprecated HEXONET widget) - just in case you're using it. Widget folder can be found under path `/modules/widgets` of your WHMCS instance. A replacement can be found in our github namespace.
-* You can now deactivate the HEXONET module as the ISPAPI module is used as replacement.
-* Ensure to check the Additional Domain Fields setup for TLDs offered over us. Read more about that [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Usage-Guide#additional-domain-fields)
-
-## Migrating from any other registrar to HEXONET
-
-If you have doubts related to prices, please contact our [Sales Department](https://www.hexonet.net/contact).
-We are highly interested in helping you getting your domain portfolio migrated to us - just get in touch with us [here](https://hexonet.support/). We are experienced with migrations and have tools ready for this.
 
 # Specials
 
