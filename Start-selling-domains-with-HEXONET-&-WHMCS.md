@@ -70,10 +70,10 @@ A Registrar Module connects WHMCS to the Domain Registrar's System.
 
 ### Upgrading
 
-**IMPORTANT** Ensure to read the [Release Notes](https://github.com/hexonet/whmcs-ispapi-registrar/releases) carefully before Upgrading! Our Release numbers follow [semantic versioning](https://semver.org/) and thus we follow the following version syntax: MAJOR.MINOR.PATCH.
+**IMPORTANT** Ensure to read the [Release Notes](https://github.com/hexonet/whmcs-ispapi-registrar/releases) carefully before Upgrading! Our Release numbers follow [semantic versioning](https://semver.org/) and thus we follow the version syntax: MAJOR.MINOR.PATCH.
 
 You can always upgrade without worries if the PATCH or MINOR version have just changed.
-If the MAJOR version has changed, check the release notes to avoid unexpected issues.
+If the MAJOR version has changed, check the release notes to avoid unexpected issues as a new MAJOR version comes always with breaking changes or at least with a new module behavior.
 
 Follow the installations steps below and consider the provided release notes for the MAJOR version upgrade. In detail: if you're upgrading from 1.x.y to 4.x.y, ensure to check ALL major version release notes up to the version you're upgrading too. In this example, check the release notes for 2.0.0, 3.0.0 and 4.0.0.
 
