@@ -162,6 +162,14 @@ For WHMCS >= 7.10: Use the `Registrar TLD Sync` feature which you can find in th
 
 Both ways support import of IDN TLDs. WHMCS supports IDN TLD Import in `Registrar TLD Sync` since WHMCS 8.
 
+## IDN Support
+
+In order to support IDN domains, it is required to activate the ‘Allow IDN Domains’ option in the WHMCS Admin area under:
+
+`Setup > General Settings > Domains > Allow IDN Domains`
+
+NOTE: Even though IDN Domains are just officially supported since WHMCS 8, our module is capable of IDN handling for earlier WHMCS versions.
+
 ## Nameservers & DNS Management
 
 If you want to use DNS, URL or Email forwarding, domains must resolve to the ISPAPI nameserver cluster (**ns1.ispapi.net, ns2.ispapi.net, ns3.ispapi.net**).
@@ -252,6 +260,20 @@ Some of our customers started with the HEXONET module as it is shipped with WHMC
 
 If you have doubts related to prices, please contact our [Sales Department](https://www.hexonet.net/contact).
 We are highly interested in helping you getting your domain portfolio migrated to us - just get in touch with us [here](https://hexonet.support/). We are experienced with migrations and have tools ready for this.
+
+# Specials
+
+## UTF-8 Support
+
+For **WHMCS < 5**, if the system charset for WHMCS is set to utf8, the ISPAPI module will enable some workarounds to support UTF-8 for domain registrations, transfers, and contact updates.
+
+For **WHMCS >= 5**, it uses the original unmodified parameters as provided by the system.
+
+**WHMCS >= 6** decided to strip the umlauts in domain names and contacts. This module is able to fix this issue and will keep the umlauts.
+
+In any case, the module is able to handle umlauts and special characters in whois data, as long as the respective registry supports it.
+
+For registries that don't support umlauts, some characters will be mapped automatically, e.g. é to e, ö to oe and so on.
 
 # Final steps
 
