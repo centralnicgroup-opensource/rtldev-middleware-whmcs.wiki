@@ -287,4 +287,4 @@ Finally, continue with our `Usage Guide` [here](https://github.com/hexonet/whmcs
 
 # Support
 
-If you need any further assistance, technical support at  https://hexonet.support
+If you cannot find here what you're looking for or if need further assistance, feel free to contact our technical support and we will be happy to assist you. Find the contact us link below in the page footer.
