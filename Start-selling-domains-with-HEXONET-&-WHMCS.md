@@ -197,6 +197,36 @@ If it is necessary for any reason, you can trigger the domain synchronization al
 
 Find [here](https://docs.whmcs.com/Crons) the full technical chapter about WHMCS Crons and their Options as reference.
 
+## HEXONET as Lookup Provider
+
+The HEXONET lookup provider yields high-performance availability checks of the domains using our fast API. For the domains that are not supported by HEXONET, the lookup fallbacks to WHOIS. In order to utilize this feature, you just have to choose “HEXONET” (The one with the logo HEXONET ISPAPI) in the lookup provider suggestions.
+
+![hexoet_as_lookup](https://user-images.githubusercontent.com/229425/89773678-ae5e7700-db04-11ea-9a70-947983c40ab5.png)
+
+> This new lookup feature requires at least WHMCS version 7.3
+
+Configure the lookup provider by activating the suggestion engine for accurate and efficient search results. 
+You can customize our sugestion engine's default settings by using the additional configuration options provided.
+The TLD List selection field is provided by WHMCS itself and can't be influenced/skipped by our integration. Use `CTRL+A` to select all TLDs for lookup over HEXONET.
+
+![lookup](https://user-images.githubusercontent.com/229425/89773713-c1714700-db04-11ea-860c-fa947cc6e5ca.png)
+
+The Suggestion Engine provides fast domain suggestions based on the searched domain or keyword.
+
+HEXONET is now providing Aftermarket and Registry premium domains support. (Without having to install our ISPAPI High-Performance DomainChecker Module)
+
+In order to see premium domains suggestions in the search results, configure the “Premium Domains” section in WHMCS.
+
+![premium_domains](https://www.hexonet.net/files/whmcs/registrar/premiu_domains.png)
+
+In order to configure your price markups for premium domains, you can use the “Configure” button.
+
+![premium_conf](https://www.hexonet.net/files/whmcs/registrar/premium_domains_configuration.png)
+
+**NOTE:** Since WHMCS 7.10, you can define a list of TLDs that have to be checked over the Lookup Provider.
+We suggest to select _ALL_ TLDs you want to offer, even if you are not offering them over HEXONET / ISPAPI.
+
+
 ## [Optional] Install our High Performance DomainChecker Module
 
 The ISPAPI High Performance DomainChecker Module enables extremely fast domain availability checks utilizing HEXONET's registrar API. Further more, this module also allows the reseller to sell lucrative premium domain names. Follow [this guide](https://github.com/hexonet/whmcs-ispapi-domainchecker/blob/master/README.md) to get it up and running. **Documentation is included in the DomainChecker Module Package**.
