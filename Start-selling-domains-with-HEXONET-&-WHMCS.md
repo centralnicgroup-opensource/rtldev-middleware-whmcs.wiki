@@ -162,13 +162,13 @@ For WHMCS >= 7.10: Use the `Registrar TLD Sync` feature which you can find in th
 
 Both ways support import of IDN TLDs. WHMCS supports IDN TLD Import in `Registrar TLD Sync` since WHMCS 8.
 
-## IDN Support
+## Internationalized Domain Name (IDN) Support
 
-In order to support IDN domains, it is required to activate the ‘Allow IDN Domains’ option in the WHMCS Admin area under:
+In order to support IDN domains (e.g. v-8.ευ or موقع.وزارة-الاتصالات.مصر), it is required to activate the ‘Allow IDN Domains’ option in the WHMCS Admin area under:
 
 `Setup > General Settings > Domains > Allow IDN Domains`
 
-NOTE: Even though IDN Domains are just officially supported since WHMCS 8, our module is capable of IDN handling for earlier WHMCS versions.
+NOTE: Even though IDN Domains were just officially fully supported since WHMCS 8, our module is already capable of IDN handling for earlier WHMCS versions.
 
 ## Nameservers & DNS Management
 
