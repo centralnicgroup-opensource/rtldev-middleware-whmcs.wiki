@@ -131,7 +131,7 @@ Activate `TestMode` by activating the checkbox in case you want to use the OT&E 
 
 Activate `TRANSFERLOCK` setting by using the appropriate checkbox to ensure outgoing transfers can't be initiated in ease. We suggest that setting not because it could be better for us as registrar - it helps securing your domain names from getting transferred out in ease.
 
-If you want to offer secure DNS / DNSSec, feel also free to activate the checkbox for `DNSSEC`.
+If you want to offer secure DNS / DNSSec, feel also free to activate the checkbox for `DNSSEC`. Find further details documented [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Start-selling-domains-with-HEXONET-&-WHMCS#nameservers--dns-management).
 
 At `IRTP` setting, we suggest using `Option 1` to activate the default WHMCS way of the IRTP integration. Find further details documented below.
 
