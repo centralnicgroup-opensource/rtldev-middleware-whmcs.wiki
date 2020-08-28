@@ -460,9 +460,114 @@ Further information regarding .SWISS is available in our wiki: https://wiki.hexo
 # Securing your HEXONET Account
 
 In order to secure your WHMCS installation, we recommend creating a role user only dedicated for WHMCS.
-This role user will only be able to execute the WHMCS needed commands.
+This role user will only be able to execute the needed / white-listed commands for WHMCS.
 
-**Let's create this role user:**
+## API Commands to white-list
+
+Here the list of commands ordered by whmcs module, that you need to whitelist to be able to use the modules.
+
+### whmcs-ispapi-premiumdns
+
+```
+CreatePremiumDNS():ALLOW
+ModifyDomain():ALLOW
+PayPremiumDNSRenewal():ALLOW
+QueryDNSZoneStats():ALLOW
+QueryDomainRepositoryInfo():ALLOW
+StatusDomain():ALLOW
+StatusDNSZone():ALLOW
+StatusPremiumDNS():ALLOW
+StatusUser():ALLOW
+UpdateDNSZone():ALLOW
+UpgradePremiumDNS():ALLOW
+```
+### whmcs-ispapi-pricingimporter
+
+(deprecated as of `Registrar TLD Sync feature available since WHMCS 7.10)
+* CheckAuthentication
+* QueryUserClassList
+* StatusUser
+* StatusUserClass
+
+### whmcs-ispapi-registrar
+* StatusDomainApplication
+* CheckDomains
+* QueryDomainSuggestionList
+* StatusUser
+* CheckAuthentication
+* SetEnvironment
+* StatusDomain
+* ModifyDomain
+* TradeDomain
+* StatusContact //may change with X-CA-DISCLOSURE removal
+* ModifyContact //may change with X-CA-DISCLOSURE removal
+* QueryDomainList
+* DENIC_CreateAuthInfo1
+* RequestDomainAuthInfo
+* ConvertIDN
+* QueryDNSZoneRRList
+* UpdateDNSZone
+* AddNameserver
+* ModifyNameserver
+* DeleteNameserver
+* AddDomain
+* AddDomainApplication
+* TransferDomain
+* RenewDomain
+* PushDomain
+* StatusDomainTransfer
+* StatusObjectLog
+* QueryObjectLogList
+* CheckDomainTransfer
+* QueryDomainOptions
+* PayDomainRenewal
+* DeleteDomain
+* StatusAccount
+* StatusDomainTrade
+* QueryDomainPendingRegistrantVerificationList
+* ResendDomainTransferConfirmationEmails
+* **NEW v1.12.3** QueryEventList (**deprecated** since 4.0.0)
+* **NEW v3.1.0** QueryDNSZoneRRList, StatusDNSZone, UpdateDNSZone, GetEnvironment
+
+### whmcs-ispapi-domainimport
+* QueryDomainList
+
+### whmcs-ispapi-helper
+
+(used by domainimport and premium dns module)
+
+* StatusDomain
+* StatusContact
+* CheckAuthentication
+
+### whmcs-ispapi-backorder
+* CheckAuthentication
+* AddDomainApplication 
+
+### whmcs-ispapi-domainchecker
+* CheckDomains
+* QueryDomainSuggestionList
+* ConvertIDN
+* CheckAuthentication
+* QueryDomainWhoisInfo
+
+### whmcs-ispapi-ssl
+* StatusUser
+* CheckAuthentication
+* CreateSSLCert
+* QueryOrderList
+* ParseSSLCertCSR
+* QuerySSLCertDCVEmailAddressList
+* ExecuteOrder
+* StatusSSLCert
+* ResendSSLCertEmail
+* CheckAuthentication
+
+### whmcs-ispapi-widget-account
+* StatusAccount
+* QueryUserObjectStatistics
+
+## Create a restrictive role user
 
 * Login to the Hexonet [Control Panel](https://account.hexonet.net)
 * Click on your username (top right)
@@ -475,23 +580,14 @@ This role user will only be able to execute the WHMCS needed commands.
             Default Access: Deny 
             Status: Active 
 
-* Copy and paste the following block of commands in the "Access Control" section:
-
-Please remove **any** default commands listed in the Control Panel input field. We recommend using only the  commands listed [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Usage-Guide#using-restrictive-role-user). e.g.
-
-            CheckDomains():ALLOW
-            CheckAuthentication():ALLOW 
-            QueryDomainSuggestionList():ALLOW
-            AddDomain():ALLOW
-
+* Copy and paste the your desired commands from previous section into the "Access Control" section. Please remove **any** default commands listed in that textarea first.
 * Continue to the "IP Restriction" step and enter the IP of your server (which contains your WHMCS installation)
 * Login to your WHMCS Backend and replace your Hexonet username with your role user.
 
 _(If your Hexonet username is "customer1" and your role user is "whmcs" you have to use the login like this: customer1!whmcs)_
 
+
 FYI: Further documentation about securing your WHMCS installation, can be found in the `Post Installation Suggested Steps` section of the [WHMCS Installation Guide](https://docs.whmcs.com/Installing_WHMCS#Post_Installation_Suggested_Steps).
-
-
 
 # Final steps
 
