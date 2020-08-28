@@ -225,6 +225,42 @@ When registering a domain name, a checkbox for this Domain Addon will then be of
 
 ![shoppingcartdns](https://user-images.githubusercontent.com/229425/91323238-f4802f80-e7c0-11ea-9522-0e092bf24bbc.png)
 
+## Additional domain fields
+
+The registration of some domain extensions requires sometimes additional domain fields (e.g. Legal Type and CIRA Agreement for .CA domain).
+
+In order to provide this additional fields on the registration page and map them with our module, you have to  inject our HEXONET specific configuration in the **$additionaldomainfields** array.
+
+> Prior to WHMCS 7.0, this file was located at /includes/additionaldomainfields.php
+
+> From WHMCS 7.0 on, to add new additional domains fields, create a new file named additionalfields.php within the /resources/domains/ directory.
+
+### HEXONET's additional domain fields ###
+
+If you want to customize an additional domain field configuration, just copy the code of the appropriate domain extension out of file `/modules/registrars/ispapi/additionaldomainfields_sample.php` and add it *AFTER* the above mentioned code and apply your customizing.
+
+### Auto-prefill fields
+
+For some of the additional domain fields, it makes sense to prefill them with data out of client details:
+
+* VAT ID input fields
+* DK Hostmaster User ID input fields
+* .CA: Contact Language (X-CA-LANGUAGE)
+
+Let us know if you need other fields also being prefilled.
+
+#### DK Hostmaster User ID
+
+Create a new custom field through `Setup > Client Custom Fields` using the below configuration:
+
+**Field Name**: DK-Hostmaster User ID
+
+**Field Type**: Text Box
+
+No further configuration settings necessary.
+
+In case your clients provide their data, it will be pre-filled accordingly.
+
 ## Automation Settings / Cron Jobs
 
 FYI: When installing WHMCS 7.6 and above, it is already enabled by default - you can skip this section then.
