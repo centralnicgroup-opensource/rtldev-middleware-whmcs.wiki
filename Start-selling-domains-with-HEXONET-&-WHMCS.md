@@ -356,6 +356,36 @@ The ISPAPI High Performance DomainChecker Module enables extremely fast domain a
 
 ![ispapi domainchecker](https://www.hexonet.net/files/whmcs/domainchecker/v10/ca_800px_lossy.gif)
 
+# Domain Name WHOIS Privacy
+
+The registrar module fully supports the WHOIS Privacy service WHOISTRUSTEE.com:
+
+![whoistrustee](https://www.hexonet.net/files/whmcs/registrar/whois_trustee.gif)
+
+Support for WHOIS Privacy (aka ID Protection in WHMCS) been integrated into two ways:
+
+**Support for the new WHMCS 'toggle ID protection' functionality**
+
+Whenever the ID protection flag gets enabled or disabled in the WHMCS Admin area, the module synchronizes the new protection status to the domain.
+
+This functionality is compatible with the WHMCS API “domaintoggleidprotect” call.
+
+> If the ID Protection flag gets disabled in the Admin area, clients will not be able to re-enable WHOIS Privacy themselves, but it can only be re-enabled by an admin!
+
+## Client area WHOIS Privacy management
+
+The registrar module registers a new client area function, which will only be visible when using a template that's compatible with the new WHMCS 5 default one.
+
+In the `Management Tools` section of a domain that got ID Protection enabled, there's a new item called `WHOIS Privacy`.
+
+![whois_privacy_management](https://www.hexonet.net/files/whmcs/registrar/whois_privacy_management.png)
+
+Using that new function, a client can verify the current protection status, and enable or disable it automatically.
+
+The new WHOIS Privacy page looks as follows (protection is enabled in the example):
+
+![whois_privacy_page](https://www.hexonet.net/files/whmcs/registrar/whois_privacy_page.png)
+
 # Specials
 
 ## UTF-8 Support
