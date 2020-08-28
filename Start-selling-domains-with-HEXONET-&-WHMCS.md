@@ -400,6 +400,63 @@ In any case, the module is able to handle umlauts and special characters in whoi
 
 For registries that don't support umlauts, some characters will be mapped automatically, e.g. é to e, ö to oe and so on.
 
+## .CA Registrant WHOIS Privacy
+
+The new WHOIS Privacy page for .CA domain names looks as follows (protection is enabled in the example):
+
+![ca_whois_privacy](https://www.hexonet.net/files/whmcs/registrar/ca_registrant_whois_privacy.png)
+
+## .CA Change of Registrant
+
+The Change of Registrant page for .CA domain names are available under the Management Tools of a .CA domain.
+
+## .IT .CH .SE .SG .LI Change of Registrant
+
+The change of Registrant of these TLDs requires a special procedure called TRADE. This function is available under the Management Tools of the domain.
+
+## .SWISS Registrations
+
+Our registrar module is now supporting .SWISS registrations. (This function requires WHMCS 6.x)
+
+.SWISS domain names are different and cannot be registered with the normal **AddDomain** command. 
+
+In order to apply for a .SWISS domain name it is always required to request a domain application with the **AddDomainApplication** command and to provide the class 'GOLIVE'.
+
+Moreover .SWISS registrations require 2 additional domain fields. Please add the following code at the end of the **/resources/domains/additionalfields.php** file:
+
+	## .SWISS DOMAIN REQUIREMENTS ##
+	$additionaldomainfields[".swiss"] = array();
+	$additionaldomainfields[".swiss"][] = array(
+		        "Name" => "Enterprise ID",
+		        "Type" => "text",
+		        "Required" => true,
+			    "Description" => "(must be CHE followed by 9 digits)",
+		        "Ispapi-Name" => "X-SWISS-REGISTRANT-ENTERPRISE-ID",
+	);
+	$additionaldomainfields[".swiss"][] = array(
+		        "Name" => "Intended use",
+		        "Type" => "text",
+		        "Required" => true,
+		        "Ispapi-Name" => "X-CORE-INTENDED-USE",
+	);
+
+This function uses HOOKS and in order to activate these hooks you have to go to:
+
+`Setup > Products/Services > Domain registrars`, click the “Configure” button in the ISPAPI module line and finally click “Save Changes”.
+
+**Example of a .SWISS registration:**
+
+ *  Customer register a .SWISS domain (like he will register a normal domain)
+ *  Once the invoice paid, the domain application will be sent
+ *  The domain will be set to **PENDING** until the application process has been completed
+ *  A cronjob is checking the application status once a day
+       - If the application is **successful** the domain will be set to **ACTIVE** and the customer will be able to manage it.
+       - If the application is **failed**, the domain will be set to **CANCELLED** and you will have to **refund the customer manually**.
+
+In order to work automatically the WHMCS Cron job has to be configured properly. Please have a look at this page: http://docs.whmcs.com/Crons
+
+Further information regarding .SWISS is available in our wiki: https://wiki.hexonet.net/wiki/SWISS 
+
 # Final steps
 
 As the HEXONET system is a pre-paid system, you have to add funds to your account to be able to order products and services. For doing this login in to the HEXONET Control Panel [LIVE System](https://account.hexonet.net/)). Click on your account name at the top right and then press the button `Add Funds`. If you need funds to be added to your [OT&E Account](https://account-ote.hexonet.net), [let us know](https://hexonet.support/).
