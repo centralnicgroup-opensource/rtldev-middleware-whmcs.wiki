@@ -29,6 +29,8 @@ We are highly interested in helping you getting your domain portfolio migrated t
 If you started with any other frontend, hosting solution or custom solution and you're already having domains on your account at HEXONET, you can still start with WHMCS. We offer a domain importer addon for free. First please follow the below guide to set up WHMCS and our ISPAPI Registrar Module correctly and then dive into our domain importer addon. Find direct links to that module and its documentation [here](https://www.hexonet.net/en/resellers/integration#whmcs).
 NOTE: if you import domain with activated trustee service, be aware of that these costs won't be invoiced in WHMCS as WHMCS itself has no built-in support for a trustee service domain addon. Feel free to upvote our feature request for this [here](https://requests.whmcs.com/topic/integrate-trustee-service-as-generic-domain-add-on).
 
+FYI: In very old releases we bundled the domain importer add-on with our registrar module, this is no longer the case.
+
 ## Migrating from HEXONET's Registrar Module to the ISPAPI one
 
 Some of our customers started with the HEXONET module as it is shipped with WHMCS. Migrating can be done by following the chapters below of this guide and then going through these steps:
