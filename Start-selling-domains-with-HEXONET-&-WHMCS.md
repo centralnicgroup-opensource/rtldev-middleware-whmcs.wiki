@@ -463,8 +463,6 @@ As the HEXONET system is a pre-paid system, you have to add funds to your accoun
 
 Continue with our Guide about [How to secure your WHMCS installation](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/How-to-secure-your-WHMCS-installation). We cover here of course just the part related to WHMCS and the use of our Module. Further documentation about securing your WHMCS installation, can be found in the `Post Installation Suggested Steps` section of the [WHMCS Installation Guide](https://docs.whmcs.com/Installing_WHMCS#Post_Installation_Suggested_Steps).
 
-Finally, continue with our `Usage Guide` [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Usage-Guide#nameservers).
-
 # Support
 
 If you cannot find here what you're looking for or if need further assistance, feel free to contact our technical support and we will be happy to assist you. Find the contact us link below in the page footer.
