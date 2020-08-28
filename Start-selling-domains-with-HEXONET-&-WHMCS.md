@@ -225,6 +225,43 @@ When registering a domain name, a checkbox for this Domain Addon will then be of
 
 ![shoppingcartdns](https://user-images.githubusercontent.com/229425/91323238-f4802f80-e7c0-11ea-9522-0e092bf24bbc.png)
 
+### SRV Records support
+
+WHMCS doesn't allow SRV records. Our module makes it possible!
+
+In order to activate that you have to update the clientareadomaindns.tpl file in your template directory.
+
+In this file you will find 2 `<select>` tags. In the first you will have to add the following code:
+
+` <option value="SRV"{if $dnsrecord.type eq "SRV"} selected="selected"{/if} >SRV</option>`
+
+In the second you should add:
+
+` <option value="SRV">SRV</option>`
+
+Between the 2 tags, there is an if statement, here you have to replace 
+
+`{if $dnsrecord.type eq "MX"}`
+
+with 
+
+`{if $dnsrecord.type eq "MX" || $dnsrecord.type eq "SRV"}`
+
+Now you are ready to support SRV records! 
+
+### DNSSEC Management support
+
+In order to activate this feature, within the WHMCS Admin area, go to
+
+`Setup > Products/Services > Domain Registrars > ISPAPI`
+
+and activate the **DNSSEC** checkbox.
+
+In the domain details, a new “DNSSEC Management” section will be displayed.
+This feature allows your customers to add DS and KEY records and set the maxSigLife.
+
+![dnssec](https://www.hexonet.net/files/whmcs/registrar/dnssec_management_support.png)
+
 ## Additional domain fields
 
 The registration of some domain extensions requires sometimes additional domain fields (e.g. Legal Type and CIRA Agreement for .CA domain).
