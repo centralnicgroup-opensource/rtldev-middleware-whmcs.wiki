@@ -662,7 +662,7 @@ StatusAccount():ALLOW
             Status: Active 
 
 * Copy and paste the your desired commands from previous section into the "Access Control" section. Please remove **any** default commands listed in that textarea first.
-* Continue to the "IP Restriction" step and enter the IP of your server (which contains your WHMCS installation)
+* Continue to the "IP Restrictions" step and enter the outgoing ip address of your server (that runs your WHMCS instance)
 * Login to your WHMCS Backend and replace your Hexonet username with your role user.
 
 _(If your Hexonet username is "customer1" and your role user is "whmcs" you have to use the login like this: customer1!whmcs)_
