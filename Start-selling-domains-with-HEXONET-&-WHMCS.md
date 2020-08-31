@@ -528,6 +528,8 @@ UpgradePremiumDNS():ALLOW
 
 ### whmcs-ispapi-premiumdns
 
+Commands for our [Premium DNS Add-on](https://github.com/hexonet/whmcs-ispapi-premiumdns):
+
 ```
 CreatePremiumDNS():ALLOW
 ModifyDomain():ALLOW
@@ -543,7 +545,7 @@ UpgradePremiumDNS():ALLOW
 ```
 ### whmcs-ispapi-pricingimporter
 
-(deprecated module as of `Registrar TLD Sync` feature available since WHMCS 7.10)
+Commands for our [Pricing Importer Add-on](https://github.com/hexonet/whmcs-ispapi-pricingimporter) (deprecated as of the `Registrar TLD Sync` feature available since WHMCS 7.10):
 ```
 CheckAuthentication():ALLOW
 QueryUserClassList():ALLOW
@@ -552,6 +554,8 @@ StatusUserClass():ALLOW
 ```
 
 ### whmcs-ispapi-registrar
+
+Commands for our [Registrar Module](](https://github.com/hexonet/whmcs-ispapi-registrar):
 
 ```
 AddDomain():ALLOW
@@ -596,21 +600,15 @@ UpdateDNSZone():ALLOW
 
 ### whmcs-ispapi-domainimport
 
+Commands for our [Domain Importer Add-on](https://github.com/hexonet/whmcs-ispapi-domainimport):
+
 ```
 QueryDomainList():ALLOW
 ```
 
-### whmcs-ispapi-helper
-
-(used by domainimport and premium dns module)
-
-```
-CheckAuthentication():ALLOW
-StatusContact():ALLOW
-StatusDomain():ALLOW
-```
-
 ### whmcs-ispapi-backorder
+
+Commands for our [Drop-Catching / Domain Backordering Add-on](https://github.com/hexonet/whmcs-ispapi-backorder):
 
 ```
 AddDomainApplication():ALLOW
@@ -618,6 +616,8 @@ CheckAuthentication():ALLOW
 ```
 
 ### whmcs-ispapi-domainchecker
+
+Commands for our [High Performance Domain Checker Add-on](https://github.com/hexonet/whmcs-ispapi-domainchecker):
 
 ```
 CheckAuthentication():ALLOW
@@ -628,6 +628,8 @@ QueryDomainWhoisInfo():ALLOW
 ```
 
 ### whmcs-ispapi-ssl
+
+Commands for our [SSLCert Add-on](https://github.com/hexonet/whmcs-ispapi-ssl):
 
 ```
 CheckAuthentication():ALLOW
@@ -643,10 +645,18 @@ StatusUser():ALLOW
 
 ### whmcs-ispapi-widget-account
 
+Commands for our [Account Widget](https://github.com/hexonet/whmcs-ispapi-widget-account):
+
 ```
 QueryUserObjectStatistics():ALLOW
 StatusAccount():ALLOW
 ```
+
+### whmcs-ispapi-widget-modules
+
+Commands for our [Account Widget](https://github.com/hexonet/whmcs-ispapi-widget-modules):
+
+Nothing to white-list!
 
 ## Create a restrictive role user
 
