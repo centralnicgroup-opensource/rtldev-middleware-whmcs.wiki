@@ -555,7 +555,7 @@ StatusUserClass():ALLOW
 
 ### whmcs-ispapi-registrar
 
-Commands for our [Registrar Module](](https://github.com/hexonet/whmcs-ispapi-registrar):
+Commands for our [Registrar Module](https://github.com/hexonet/whmcs-ispapi-registrar):
 
 ```
 AddDomain():ALLOW
