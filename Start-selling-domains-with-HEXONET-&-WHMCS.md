@@ -460,11 +460,11 @@ Further information regarding .SWISS is available in our wiki: https://wiki.hexo
 # Securing your HEXONET Account
 
 In order to secure your WHMCS installation, we recommend creating a role user only dedicated for WHMCS.
-This role user will only be able to execute the needed / white-listed commands for WHMCS.
+This role user will only be able to execute the white-listed commands.
 
 ## API Commands to white-list
 
-Here the list of commands ordered by whmcs module, that you need to whitelist to be able to use the modules.
+Here the list of commands ordered by whmcs module, that you need to whitelist - see next section where to paste them.
 
 ### ALL our modules
 
