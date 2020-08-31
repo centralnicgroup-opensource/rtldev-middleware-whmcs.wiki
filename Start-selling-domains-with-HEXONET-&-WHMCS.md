@@ -466,6 +466,66 @@ This role user will only be able to execute the needed / white-listed commands f
 
 Here the list of commands ordered by whmcs module, that you need to whitelist to be able to use the modules.
 
+### ALL our modules
+
+(except the deprecated pricing importer addon)
+
+```
+AddDomain():ALLOW
+AddDomainApplication():ALLOW
+AddNameserver():ALLOW
+CheckAuthentication():ALLOW
+CheckDomains():ALLOW
+CheckDomainTransfer():ALLOW
+ConvertIDN():ALLOW
+CreatePremiumDNS():ALLOW
+CreateSSLCert():ALLOW
+DeleteDomain():ALLOW
+DeleteNameserver():ALLOW
+DENIC_CreateAuthInfo1():ALLOW
+ExecuteOrder():ALLOW
+GetEnvironment():ALLOW
+ModifyContact():ALLOW
+ModifyDomain():ALLOW
+ModifyNameserver():ALLOW
+PayDomainRenewal():ALLOW
+PayPremiumDNSRenewal():ALLOW
+PushDomain():ALLOW
+QueryDNSZoneRRList():ALLOW
+QueryDNSZoneStats():ALLOW
+QueryDomainList():ALLOW
+QueryDomainOptions():ALLOW
+QueryDomainPendingRegistrantVerificationList():ALLOW
+QueryDomainRepositoryInfo():ALLOW
+QueryDomainSuggestionList():ALLOW
+QueryDomainWhoisInfo():ALLOW
+QueryObjectLogList():ALLOW
+QueryOrderList():ALLOW
+QuerySSLCertDCVEmailAddressList():ALLOW
+QueryUserObjectStatistics():ALLOW
+ParseSSLCertCSR():ALLOW
+RenewDomain():ALLOW
+RequestDomainAuthInfo():ALLOW
+ResendDomainTransferConfirmationEmails():ALLOW
+ResendSSLCertEmail():ALLOW
+SetEnvironment():ALLOW
+StatusAccount():ALLOW
+StatusContact():ALLOW
+StatusDNSZone():ALLOW
+StatusDomain():ALLOW
+StatusDomainApplication():ALLOW
+StatusDomainTrade():ALLOW
+StatusDomainTransfer():ALLOW
+StatusObjectLog():ALLOW
+StatusPremiumDNS():ALLOW
+StatusSSLCert():ALLOW
+StatusUser():ALLOW
+TradeDomain():ALLOW
+TransferDomain():ALLOW
+UpdateDNSZone():ALLOW
+UpgradePremiumDNS():ALLOW
+```
+
 ### whmcs-ispapi-premiumdns
 
 ```
@@ -483,89 +543,110 @@ UpgradePremiumDNS():ALLOW
 ```
 ### whmcs-ispapi-pricingimporter
 
-(deprecated as of `Registrar TLD Sync feature available since WHMCS 7.10)
-* CheckAuthentication
-* QueryUserClassList
-* StatusUser
-* StatusUserClass
+(deprecated module as of `Registrar TLD Sync` feature available since WHMCS 7.10)
+```
+CheckAuthentication():ALLOW
+QueryUserClassList():ALLOW
+StatusUser():ALLOW
+StatusUserClass():ALLOW
+```
 
 ### whmcs-ispapi-registrar
-* StatusDomainApplication
-* CheckDomains
-* QueryDomainSuggestionList
-* StatusUser
-* CheckAuthentication
-* SetEnvironment
-* StatusDomain
-* ModifyDomain
-* TradeDomain
-* StatusContact //may change with X-CA-DISCLOSURE removal
-* ModifyContact //may change with X-CA-DISCLOSURE removal
-* QueryDomainList
-* DENIC_CreateAuthInfo1
-* RequestDomainAuthInfo
-* ConvertIDN
-* QueryDNSZoneRRList
-* UpdateDNSZone
-* AddNameserver
-* ModifyNameserver
-* DeleteNameserver
-* AddDomain
-* AddDomainApplication
-* TransferDomain
-* RenewDomain
-* PushDomain
-* StatusDomainTransfer
-* StatusObjectLog
-* QueryObjectLogList
-* CheckDomainTransfer
-* QueryDomainOptions
-* PayDomainRenewal
-* DeleteDomain
-* StatusAccount
-* StatusDomainTrade
-* QueryDomainPendingRegistrantVerificationList
-* ResendDomainTransferConfirmationEmails
-* **NEW v1.12.3** QueryEventList (**deprecated** since 4.0.0)
-* **NEW v3.1.0** QueryDNSZoneRRList, StatusDNSZone, UpdateDNSZone, GetEnvironment
+
+```
+AddDomain():ALLOW
+AddDomainApplication():ALLOW
+AddNameserver():ALLOW
+CheckAuthentication():ALLOW
+CheckDomains():ALLOW
+CheckDomainTransfer():ALLOW
+ConvertIDN():ALLOW
+DeleteDomain():ALLOW
+DeleteNameserver():ALLOW
+DENIC_CreateAuthInfo1():ALLOW
+GetEnvironment():ALLOW
+ModifyContact():ALLOW
+ModifyDomain():ALLOW
+ModifyNameserver():ALLOW
+PayDomainRenewal():ALLOW
+PushDomain():ALLOW
+QueryDNSZoneRRList():ALLOW
+QueryDomainList():ALLOW
+QueryDomainOptions():ALLOW
+QueryDomainPendingRegistrantVerificationList():ALLOW
+QueryDomainSuggestionList():ALLOW
+QueryObjectLogList():ALLOW
+RenewDomain():ALLOW
+RequestDomainAuthInfo():ALLOW
+ResendDomainTransferConfirmationEmails():ALLOW
+SetEnvironment():ALLOW
+StatusAccount():ALLOW
+StatusContact():ALLOW
+StatusDNSZone():ALLOW
+StatusDomain():ALLOW
+StatusDomainApplication():ALLOW
+StatusDomainTrade():ALLOW
+StatusDomainTransfer():ALLOW
+StatusObjectLog():ALLOW
+StatusUser():ALLOW
+TradeDomain():ALLOW
+TransferDomain():ALLOW
+UpdateDNSZone():ALLOW
+```
 
 ### whmcs-ispapi-domainimport
-* QueryDomainList
+
+```
+QueryDomainList():ALLOW
+```
 
 ### whmcs-ispapi-helper
 
 (used by domainimport and premium dns module)
 
-* StatusDomain
-* StatusContact
-* CheckAuthentication
+```
+CheckAuthentication():ALLOW
+StatusContact():ALLOW
+StatusDomain():ALLOW
+```
 
 ### whmcs-ispapi-backorder
-* CheckAuthentication
-* AddDomainApplication 
+
+```
+AddDomainApplication():ALLOW
+CheckAuthentication():ALLOW
+```
 
 ### whmcs-ispapi-domainchecker
-* CheckDomains
-* QueryDomainSuggestionList
-* ConvertIDN
-* CheckAuthentication
-* QueryDomainWhoisInfo
+
+```
+CheckAuthentication():ALLOW
+CheckDomains():ALLOW
+ConvertIDN():ALLOW
+QueryDomainSuggestionList():ALLOW
+QueryDomainWhoisInfo():ALLOW
+```
 
 ### whmcs-ispapi-ssl
-* StatusUser
-* CheckAuthentication
-* CreateSSLCert
-* QueryOrderList
-* ParseSSLCertCSR
-* QuerySSLCertDCVEmailAddressList
-* ExecuteOrder
-* StatusSSLCert
-* ResendSSLCertEmail
-* CheckAuthentication
+
+```
+CheckAuthentication():ALLOW
+CreateSSLCert():ALLOW
+ExecuteOrder():ALLOW
+ParseSSLCertCSR():ALLOW
+QueryOrderList():ALLOW
+QuerySSLCertDCVEmailAddressList():ALLOW
+ResendSSLCertEmail():ALLOW
+StatusSSLCert():ALLOW
+StatusUser():ALLOW
+```
 
 ### whmcs-ispapi-widget-account
-* StatusAccount
-* QueryUserObjectStatistics
+
+```
+QueryUserObjectStatistics():ALLOW
+StatusAccount():ALLOW
+```
 
 ## Create a restrictive role user
 
