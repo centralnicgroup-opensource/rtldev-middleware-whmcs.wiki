@@ -199,7 +199,7 @@ For WHMCS < 7.10: Check our [Pricing Importer AddOn](https://github.com/hexonet/
 
 For WHMCS >= 7.10: Use the [Registrar TLD Sync](https://docs.whmcs.com/Registrar_TLD_Sync) feature which you can find in the menu Utilities. Read our [FAQ entry 61](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/FAQs#61-import-prices-with-currency-conversions-and-promotions) for details on that feature and [FAQ entry 55](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/FAQs#55-do-you-support-tld--pricing-sync-mechanism-shipped-with-whmcs-710).
 
-Both ways support import of IDN TLDs. WHMCS supports IDN TLD Import in `Registrar TLD Sync` since WHMCS 8.
+Both ways support import of IDN TLDs. WHMCS supports IDN TLD Import in `Registrar TLD Sync` since WHMCS 8 our module did allow IDN TLD import already earlier.
 
 ## Internationalized Domain Name (IDN) Support
 
