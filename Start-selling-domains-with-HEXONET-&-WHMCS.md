@@ -35,7 +35,7 @@ FYI: In very old releases we bundled the domain importer add-on with our registr
 
 Some of our customers started with the HEXONET module as it is shipped with WHMCS. The ISPAPI Registrar Module is the maintained white-label version of the HEXONET Module. Migrating can be done by following the chapters below of this guide and then going through these steps:
 
-* Reconfigure Domain Pricing from `Hexonet` to `Ispapi`. Navigate to `Setup > Products/Services` > Domain Pricing` - see column `Auto-Registration`.
+* Reconfigure Domain Pricing from `Hexonet` to `Ispapi`. Navigate to `Setup > Products/Services > Domain Pricing` - see column `Auto-Registration`.
 * Reconfigure `Registrar` to `Ispapi` of all domain names related to Registrar `Hexonet`. Visit Domain Details in Admin Area therefore. The probably easiest way, is doing that over the database directly. I am not aware of a bulk feature for this in WHMCS up to now.
 * Ensure to have file `hexonet_summary.php` deleted (an old and deprecated HEXONET widget) - just in case you're using it. WHMCS Widget folder can be found under path `/modules/widgets` of your WHMCS instance. A replacement for that widget can be found in our github namespace [here](https://github.com/hexonet/whmcs-ispapi-widget-modules).
 * You can now deactivate the HEXONET module as the ISPAPI module is used as replacement.
