@@ -279,7 +279,7 @@ In order to provide this additional fields on the registration page and map them
 
 ### HEXONET's additional domain fields ###
 
-If you want to customize an additional domain field configuration, just copy the code of the appropriate domain extension out of file `/modules/registrars/ispapi/additionaldomainfields_sample.php` and add it *AFTER* the above mentioned code and apply your customizing.
+If you want to customize an additional domain field configuration, just copy the code of the appropriate domain extension out of file [our sample file](https://github.com/hexonet/whmcs-ispapi-registrar/blob/master/registrars/ispapi/additionaldomainfields_sample.php) and add it into the above mentioned file.
 
 ### Auto-prefill fields
 
