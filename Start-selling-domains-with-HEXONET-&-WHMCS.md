@@ -129,7 +129,7 @@ Now, navigate in your WHMCS instance to `Setup > Products/Services > Domain Regi
 There, ensure to have the `HEXONET` module **deactivated**.
 Find the `HEXONET/ispapi` Module in the list and activate it. If you're not able to find that Module in the list, something went wrong with the Module Installation - please check this part again please.
 
-![configuration](https://user-images.githubusercontent.com/229425/88296702-526fb200-ccff-11ea-936b-efde3bd1eaa6.png)
+![configuration](https://user-images.githubusercontent.com/229425/93332218-cf139e00-f821-11ea-8fd6-ee11d058fea3.png)
 
 Now, configure this Module by entering your credentials (OT&E or LIVE System Account).
 Activate `TestMode` by activating the checkbox in case you want to use the OT&E System - just ensure you don't mix it up with LIVE System Credentials or vice versa.
