@@ -477,13 +477,14 @@ Here the list of commands ordered by whmcs module, that you need to whitelist - 
 
 ### ALL our modules
 
-(except the deprecated pricing importer addon)
+The below list covers all commands you need for all our modules except the deprecated pricing importer addon. It also includes commands you need to also login HEXONET's own frontend / Control Panel using that user role.
 
 ```
 AddDomain():ALLOW
 AddDomainApplication():ALLOW
 AddNameserver():ALLOW
 CheckAuthentication():ALLOW
+CheckAuthorization(): ALLOW
 CheckDomains():ALLOW
 CheckDomainTransfer():ALLOW
 ConvertIDN():ALLOW
@@ -492,11 +493,14 @@ CreateSSLCert():ALLOW
 DeleteDomain():ALLOW
 DeleteNameserver():ALLOW
 DENIC_CreateAuthInfo1():ALLOW
+EndSession(): ALLOW
 ExecuteOrder():ALLOW
 GetEnvironment():ALLOW
+GetUserIndex(): ALLOW
 ModifyContact():ALLOW
 ModifyDomain():ALLOW
 ModifyNameserver():ALLOW
+ModifyUserPassword(): ALLOW
 PayDomainRenewal():ALLOW
 PayPremiumDNSRenewal():ALLOW
 PushDomain():ALLOW
@@ -508,6 +512,7 @@ QueryDomainPendingRegistrantVerificationList():ALLOW
 QueryDomainRepositoryInfo():ALLOW
 QueryDomainSuggestionList():ALLOW
 QueryDomainWhoisInfo():ALLOW
+QueryEnvironmentList(): ALLOW
 QueryObjectLogList():ALLOW
 QueryOrderList():ALLOW
 QuerySSLCertDCVEmailAddressList():ALLOW
@@ -518,6 +523,7 @@ RequestDomainAuthInfo():ALLOW
 ResendDomainTransferConfirmationEmails():ALLOW
 ResendSSLCertEmail():ALLOW
 SetEnvironment():ALLOW
+StartSession(): ALLOW
 StatusAccount():ALLOW
 StatusContact():ALLOW
 StatusDNSZone():ALLOW
@@ -527,12 +533,29 @@ StatusDomainTrade():ALLOW
 StatusDomainTransfer():ALLOW
 StatusObjectLog():ALLOW
 StatusPremiumDNS():ALLOW
+StatusRoleUser(): ALLOW
 StatusSSLCert():ALLOW
 StatusUser():ALLOW
 TradeDomain():ALLOW
 TransferDomain():ALLOW
 UpdateDNSZone():ALLOW
 UpgradePremiumDNS():ALLOW
+```
+
+Commands you need to login for our HEXONET frontend / Control Panel. Of course you can exclude the below commands, but note that some of them are also required for some of our modules, so double check first before simply excluding them.
+
+```
+GetUserIndex(): ALLOW
+GetEnvironment(): ALLOW
+SetEnvironment(): ALLOW
+QueryEnvironmentList(): ALLOW
+StatusUser(): ALLOW
+CheckAuthorization(): ALLOW
+StatusAccount(): ALLOW
+StartSession(): ALLOW
+EndSession(): ALLOW
+StatusRoleUser(): ALLOW
+ModifyUserPassword(): ALLOW
 ```
 
 ### whmcs-ispapi-premiumdns
