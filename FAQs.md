@@ -217,20 +217,15 @@ If not stated out, feel free to ask.
 
 There had been a change in the ISPAPI registrar module included in v1.8.2 where we changed the sync of the expiry date for exceptional TLDs.
 
-### 25. Can we somehow make all domains use our nameservers directly after transfer?
+### 25. Nameservers not updated after Transfer
 
-see 27
+In general HEXONET's Backend System / API does not apply the requested nameservers after successful transfer. We of course accept the transfer requests including nameservers, but that feature has just been introduced there for exceptional TLDs that allow this on registry-side - so registries that do not follow the EPP Standard. The EPP Standard itself does not offer a way in the transfer process to include nameserver changes. For historical reasons (to stay downward compatible) the decision was made to not change this in the way of a post-processing step on API-side. Still, I can forward that we plan to work on a new API in 2021 that will focus such topics - to in general improve in direction of 3rd party software integrations / frontends.
 
-### 26. Does WHMCS support changing nameservers while transfer in domains?
+Now to the better news: We worked on this in our WHMCS ISPAPI Registrar Module as WHMCS itself allows such post-processing over hooks or TransferSync. In case you're using an updated version of our ISPAPI Registrar Module, and have it configured accordingly (read [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Start-selling-domains-with-HEXONET-&-WHMCS#registrar-module-configuration)), we will process a domain update after successful inbound transfer to take over the requested nameservers.
 
-see 27
+Basically, this has to be used with caution as of WHMCS' bad design. So, how does WHMCS cover this itself? In the transfer order process, the customer can provide new nameservers - by default your configured default nameservers are provided in the form (The Namserver Configuration in "General Settings" in WHMCS). This means: WHMCS will always provide nameservers - if the customer wants to change them or not! I tested this and even if the customer does not provide nameservers (removes them from the input fields), WHMCS makes a fallback to your configured default nameserver set. This is the bad design I mentioned. We on registrar-side don't get any information about who has provided the namservers to the transfer order - the customer or WHMCS itself. That's why the setting we introduced has to be used with caution. Using it might fit to some customers, but probably not all of them. I hope you were able to follow me here in this point.
 
-### 27. We're using your ISPAPI registrar module for WHMCS. It seems like whenever a client orders a transfer of a domain, and the transfer is completed, the domain is still using the old nameservers. This is confusing for a lot of our clients. Can we somehow make all domains use our nameservers directly after transfer?
 
-Our API accepts the new values (i.e nameservers in your case) with TransferDomain command. But our system does not process those new values for certain reasons. If the new nameservers that come in with TransferDomain are not configured for any reason, the domain will go offline after a successful transfer. To avoid such issues, we do not process those new nameservers.
-
-Unfortunately, you have to modify the nameservers manually after the successful transfer of a domain.
-(HM-563)
 
 ### 28. Additional fields are not required during transfers (in most cases). How can I remove them/hide them during transfer orders?
 
