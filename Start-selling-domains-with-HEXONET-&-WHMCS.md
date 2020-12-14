@@ -41,7 +41,7 @@ Some of our customers started with the HEXONET module as it is shipped with WHMC
 * You can now deactivate the HEXONET module as the ISPAPI module is used as replacement.
 * Ensure to check the Additional Domain Fields setup for TLDs offered over us. Read more about that [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Start-selling-domains-with-HEXONET-&-WHMCS#additional-domain-fields)
 
-NOTE: Since v4.4.0 of the ISPAPI Registrar Module we offer a button to get this covered with a single click. Ensure first to have that module correctly configured and to have it up and running!
+NOTE: Since v4.4.0 of the ISPAPI Registrar Module we offer a button to get this covered with a single click.
 ![migrationbttn](https://user-images.githubusercontent.com/229425/93334502-56164580-f825-11ea-846e-e5f09e2be08f.png)
 
 # Create a HEXONET Account
