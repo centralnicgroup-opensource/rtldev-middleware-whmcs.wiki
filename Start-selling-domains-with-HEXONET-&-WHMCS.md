@@ -409,6 +409,10 @@ In any case, the module is able to handle umlauts and special characters in whoi
 
 For registries that don't support umlauts, some characters will be mapped automatically, e.g. é to e, ö to oe and so on.
 
+## WHOIS Servers Configuration
+
+WHMCS comes with a default configuration that is not covering all TLDs. We started gathering such cases, feel free to copy the contents of our [sample configuration file](https://raw.githubusercontent.com/hexonet/whmcs-ispapi-registrar/master/registrars/ispapi/sample_whois.json) to the [whois.json override file](https://docs.whmcs.com/WHOIS_Servers#Customising_WHOIS_Servers). Ensure the final json format is valid using [jsonlint.com](https://jsonlint.com)!
+
 ## .CA Registrant WHOIS Privacy
 
 The new WHOIS Privacy page for .CA domain names looks as follows (protection is enabled in the example):
