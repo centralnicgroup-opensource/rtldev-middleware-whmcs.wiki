@@ -232,6 +232,8 @@ When registering a domain name, a checkbox for this Domain Addon will then be of
 
 ![shoppingcartdns](https://user-images.githubusercontent.com/229425/91323238-f4802f80-e7c0-11ea-9522-0e092bf24bbc.png)
 
+NOTE: If you plan to offer .DK Domains, please ensure to have your custom nameservers registered at DK Hostmaster first. Read [here](https://wiki.hexonet.net/wiki/DK#Nameserver_Validation).
+
 ### White-label DNS
 
 If you want to use your own branded nameservers, but our DNS behind the scenes, modify the A resource records of your custom nameservers to point to our nameserver ip addresses. You can find out our ip addresses by: `ping ns1.ispapi.net`, `ping ns2.ispapi.net` and `ping ns3.ispapi.net`.
