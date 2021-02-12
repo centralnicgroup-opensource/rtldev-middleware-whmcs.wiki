@@ -67,7 +67,7 @@ To initiate usertransfer, please navigate to <your WHMCS admin area> Clients > s
 
 ### 11. I want to transfer a domain from one customer to another in my WHMCS. How can I initiate this transfer from WHMCS?
 
- If it is only one domain to transfer from one user to another (under a reseller account(one HEXONET account)), it's not possible by executing 'TransferDomain' command at WHMCS. It will fail.  A manual work needs to be done to change the contact info. Currently, we do not have a solution for this issue since its a rarely occurred case in WHMCS.
+You can cover this as described [here](https://docs.whmcs.com/Domains_Management#Moving_a_Domain_to_another_Client).
 
 ### 12. I am using WHMCS 7.6.*. I have configured correct credentials in the ISPAPI registrar module config settings. Still, it shows an error: "Disconnected". How can I fix this issue?
 
