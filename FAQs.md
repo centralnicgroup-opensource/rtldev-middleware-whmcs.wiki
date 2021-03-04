@@ -450,6 +450,19 @@ Once create the zone, you will be able to update the nameservers for your domain
 
 There can be several issues for this:
 * Ensure to have the Requirements of our Module fulfilled: curl, php-curl have to be installed and working
+  ```bash
+  curl https://api.ispapi.net/api/call.cgi
+  ```
+
+  You should get something like:
+
+  ```bash
+  Hi
+  You are connecting from ... using SSL!
+  The uri you are requesting: /call/call.cgi
+  You were sending data: []
+  Thats all
+  ```
 * WHMCS 7.6? Check [this FAQ entry](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/FAQs#12-i-am-using-whmcs-76-i-have-configured-correct-credentials-in-the-ispapi-registrar-module-config-settings-still-it-shows-an-error-disconnected-how-can-i-fix-this-issue)!
 * username or password could be wrong
 * you probably mixup using OT&E system (TestMode checked) with using your production system credentials or vice versa. if you use your production account, ensure to have TestMode unchecked (and vice versa).
