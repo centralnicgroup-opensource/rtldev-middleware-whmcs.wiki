@@ -449,6 +449,10 @@ Once create the zone, you will be able to update the nameservers for your domain
 ### 49. Login failed in registrar module
 
 There can be several issues for this:
+* Ensure a ping is going through - otherwise, there's a network or setup error (firewall etc.).
+  ```bash
+  ping api.ispapi.net
+  ```
 * Ensure to have the Requirements of our Module fulfilled: curl, php-curl have to be installed and working
   ```bash
   curl https://api.ispapi.net/api/call.cgi
