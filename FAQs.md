@@ -462,11 +462,19 @@ There can be several issues for this:
   You should get something like:
 
   ```bash
-  Hi
-  You are connecting from ... using SSL!
-  The uri you are requesting: /call/call.cgi
-  You were sending data: []
-  Thats all
+  [RESPONSE]
+  PROPERTY[VAT][0]=19.00
+  PROPERTY[DEPOSIT][0]=1517.62
+  PROPERTY[CREDIT][0]=1000000.00
+  PROPERTY[AMOUNT][0]=9902.03
+  PROPERTY[CURRENCY][0]=EUR
+  DESCRIPTION=Command completed successfully
+  CODE=200
+
+  QUEUETIME=0
+  RUNTIME=0.004
+
+  EOF
   ```
 * WHMCS 7.6? Check [this FAQ entry](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/FAQs#12-i-am-using-whmcs-76-i-have-configured-correct-credentials-in-the-ispapi-registrar-module-config-settings-still-it-shows-an-error-disconnected-how-can-i-fix-this-issue)!
 * username or password could be wrong
