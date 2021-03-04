@@ -453,9 +453,10 @@ There can be several issues for this:
   ```bash
   ping api.ispapi.net
   ```
-* Ensure to have the Requirements of our Module fulfilled: curl, php-curl have to be installed and working
+* Ensure to have the Requirements of our Module fulfilled: curl, php-curl have to be installed and working.
+  You can test it with the following command from Shell:
   ```bash
-  curl https://api.ispapi.net/api/call.cgi
+  curl -k -d 's_login=test.user&s_pw=test.passw0rd&s_entity=1234&command=statusaccount' https://api.ispapi.net/api/call.cgi
   ```
 
   You should get something like:
