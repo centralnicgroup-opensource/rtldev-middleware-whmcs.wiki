@@ -476,6 +476,10 @@ There can be several issues for this:
 
   EOF
   ```
+* php-curl correctly installed? Find a test script [here](https://raw.githubusercontent.com/hexonet/whmcs-ispapi-registrar/master/scripts/test.curl.php). Download and execute it via command line:
+  ```bash
+  php test.curl.php
+  ```
 * WHMCS 7.6? Check [this FAQ entry](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/FAQs#12-i-am-using-whmcs-76-i-have-configured-correct-credentials-in-the-ispapi-registrar-module-config-settings-still-it-shows-an-error-disconnected-how-can-i-fix-this-issue)!
 * username or password could be wrong
 * you probably mixup using OT&E system (TestMode checked) with using your production system credentials or vice versa. if you use your production account, ensure to have TestMode unchecked (and vice versa).
