@@ -480,6 +480,7 @@ There can be several issues for this:
   ```bash
   php test.curl.php
   ```
+  If this works, you should see a similar response as shown in the previous point.
 * WHMCS 7.6? Check [this FAQ entry](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/FAQs#12-i-am-using-whmcs-76-i-have-configured-correct-credentials-in-the-ispapi-registrar-module-config-settings-still-it-shows-an-error-disconnected-how-can-i-fix-this-issue)!
 * username or password could be wrong
 * you probably mixup using OT&E system (TestMode checked) with using your production system credentials or vice versa. if you use your production account, ensure to have TestMode unchecked (and vice versa).
