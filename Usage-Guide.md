@@ -1,1 +1,1 @@
-We merged and reviewed our guides for better user experience. Continue Reading [here](https://github.com/hexonet/whmcs-ispapi-registrar/wiki/Start-selling-domains-with-HEXONET-&-WHMCS).
+We merged and reviewed our guides for better user experience. Continue Reading [here](https://centralnic-reseller.github.io/centralnic-reseller/docs/hexonet/whmcs/whmcs-ispapi-registrar/).
