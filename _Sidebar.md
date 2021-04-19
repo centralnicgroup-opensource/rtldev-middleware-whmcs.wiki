@@ -6,6 +6,3 @@
 * [Usage Guide](https://centralnic-reseller.github.io/centralnic-reseller/docs/hexonet/whmcs/whmcs-ispapi-registrar/)
 * [Release Notes](https://github.com/hexonet/whmcs-ispapi-registrar/releases)
 * [FAQs](https://centralnic-reseller.github.io/centralnic-reseller/docs/hexonet/faqs/whmcs-ispapi-registrar/)
-
-### Contact Us
-* [Support Team](https://hexonet.support)
